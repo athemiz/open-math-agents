@@ -1,0 +1,244 @@
+Classes quadráticas dos dois produtos ímpares
+
+Escreva T(i)=i(i+1)/2 e P(x) para a soma real dos primos até x.
+Suponha T(t)=P(p)=T(b)−P(b), com p primo, t<b, b≥24,
+p>5b. Nas aplicações a uma segunda coincidência, a cobertura e as
+§§24, 26 e 29 do relatório dão, para S=P(p)/P(b),
+
+    S>29,  log b<S+1,52,  p/b>√S.
+
+Defina n=p+1, h=b−t, J=b+t+1. Para i=t,b, α_i é i+1
+se i é par e −i se i é ímpar, ε_i é seu sinal, e m_i=n−α_i.
+Chamamos K_i=|α_i|m_i. Os dois K_i são positivos e ímpares.
+Use a=|α_t|≤b, c=|α_b|≤b+1, ε=ε_t, η=ε_b.
+
+1. Orientação e fatoração unitária
+
+Se K_t e K_b têm a mesma parte livre de quadrados, r=a m_b
+e s=c m_t têm produto quadrado. Com g=mdc(r,s) ímpar,
+escreva r=g x² e s=g y², com x,y ímpares positivos e coprimos.
+A identidade ε r−η s=n(ε a−η c) mostra que sinais opostos
+dariam r+s=n(a+c), impossível módulo 4: o lado esquerdo é
+2 módulo 4 e o direito é 0. Logo t,b têm a mesma paridade,
+η=ε, c−a=h é par, e s−r=h n. Assim y>x, e
+
+    u=(y−x)/2, v=(y+x)/2,  0<u<v,
+    mdc(u,v)=1,  uv=h n/(4g),  v²<y²=c(n−ε a)/g≤c(n+a)/g.       (1)
+
+Em particular j+r₂≥3 onde j=v₂(n), r₂=v₂(h), pois u,v têm
+paridades opostas. Se r₂=1, a condição é j≥2. Se p≡1 (mod 4),
+a igualdade das classes obriga 4|h.
+
+2. Parte ímpar M de p+1
+
+Ponha n=2^j M. Pela coprimalidade em (1), 2^(j+r₂−2)
+divide um único fator u ou v. Dessa forma
+
+    n²·2^(2r₂−4)/M² ≤ v² < c(n+a)/g.
+
+Como a/n<1/5, c/b≤1+1/b≤25/24 e p<n, segue
+
+    p/b < 5 M²/[g·2^(2r₂−2)],
+    log b < 25 M⁴/[g²·2^(4r₂−4)]+1,52.                         (2)
+
+Isto produz um limite efetivo para cada parte ímpar fixa M,
+inclusive com r₂=1. Por exemplo, escrevendo F=25 M⁴+1,52,
+temos 2^j M < 5 M² exp(F)+1. Para M=1, a própria cota de p/b
+contradiz p/b>√29. A cobertura contínua conhecida até b=33·10¹²
+não alcança o limite genérico de (2) para M=3. A obtenção de
+um intervalo finito para M fixo não invoca a infinitude de
+nenhuma família de primos.
+
+3. Parte prima dominante em p+1
+
+Escreva n=d ℓ^k, onde ℓ é primo ímpar, ℓ∤d e k≥1. Suponha
+A=v_ℓ(a)<k e C=v_ℓ(c)<k. Temos v_ℓ(m_t)=A e v_ℓ(m_b)=C;
+portanto v_ℓ(g)=A+C. Como v_ℓ(h)≥min(A,C), obtemos
+
+    v_ℓ(uv)≥k−max(A,C)>0.
+
+Esse limite é exato se A≠C. A potência ℓ^(k−max(A,C)) divide
+um dos fatores de (1). Aplicando a cota para v² de (1) e depois
+g≥ℓ^(A+C), segue, com Δ=|A−C|,
+
+    ℓ^Δ > n²/[d² c(n+a)],
+    p/b < (5/4)d² ℓ^Δ,
+    log b < (25/16)d⁴ ℓ^(2Δ)+1,52.                               (3)
+
+No caso d=2, as hipóteses A,C<k são automáticas, pois a,c<n/2.
+A cota p/b<5ℓ^Δ mostra que A≠C, ℓ≤b+1 e ℓ^Δ>√S/5. Para k=1
+então A=C=0, logo o caso (p+1)/2 primo está excluído para a
+igualdade das classes. A prova de (3) com d geral aplica-se
+somente sob A,C<k.
+
+4. A segunda fatoração com a soma real em b
+
+Para os mesmos sinais, a diferença direta das duas quantidades
+é K_b−K_t=h n', onde
+
+    n'=n−ε(a+c)=p−εJ,  J=2P(b)/h,  3p/5<n'<7p/5.
+
+A última cota usa J≤2b. A identidade J=2P(b)/h usa a igualdade
+de somas. Com g'=mdc(K_t,K_b), há outra fatoração unitária
+u'v'=h n'/(4g'), obtida da mesma forma, e
+
+    (v')²<c(n−εc)/g'≤c(n+c)/g'.
+
+Se n'=2^{j'}M' com M' ímpar, então também j'+r₂≥3 e
+
+    p/b < 15 M'²/[g'·2^(2r₂−2)].                                (4)
+
+De fato n+c=p+1+c≤p+b+2<73p/60, c≤25b/24 e n'>3p/5.
+Comparar os quadrados de n'·2^(r₂−2)/M' e v' dá uma constante
+4·(73/60)·(25/24)·(25/9)<15. Para t,b ímpares c=b e n+c<n',
+de modo que a constante 15 pode ser substituída por 4. Em
+particular, para t,b ímpares a igualdade das classes exclui
+que p+J seja potência de dois, qualquer que seja p+1.
+
+Se 4|h, então a+c≡2 (mod 4) e exatamente um entre j,j' é 1.
+Se h≡2 (mod 4), então a+c≡0 (mod 4) e tanto j quanto j' são
+≥2. As duas fatorações, portanto, também restringem os mesmos
+índices em escalas 2-ádicas complementares.
+
+Por outro lado, módulo p, K_i≡−2 ε_i W_i, onde W_t=P(p) e
+W_b=P(p)+P(b). Os resíduos são não nulos porque 2W_i=i(i+1)
+e i+1<p. Assim classes iguais exigem que P(p)/(P(p)+P(b))
+seja quadrado módulo o próprio primo terminal p. Este teste
+usa os prefixos reais, mas não fornece por si só um sinal
+uniforme para esse símbolo quadrático.
+
+5. Quando uma classe individual não é trivial
+
+Se K_i for quadrado, com a_i=|α_i| e d_i=mdc(a_i,n) ímpar,
+existem u_i,v_i positivos, ímpares e coprimos, tais que
+
+    a_i=d_i u_i², m_i=d_i v_i², n/d_i=v_i²+ε_i u_i².
+
+Para i par isto exige j=1, pela soma dos quadrados ímpares
+módulo 8. Ademais, toda potência exata ℓ^k∥n com ℓ≡3 (mod 4)
+divide d_i: caso contrário ℓ dividiria a soma de dois
+quadrados coprimos. Para i ímpar a diferença de quadrados exige
+j≥3. Como ((v_i−u_i)/2)((v_i+u_i)/2)=n/(4d_i) é uma
+fatoração coprima em inteiros positivos, 2^(j−2) divide um de
+seus fatores e
+
+    n²/(16M²) ≤ ((v_i+u_i)/2)² < (n+a_i)/d_i < 6n/(5d_i).
+
+Logo i ímpar com classe trivial exige n<(96/5)M²/d_i.
+As duas classes são não triviais para todo p≡3 (mod 8).
+Também são não triviais se j≥2, b>33·10¹² e M≤2 900 000,
+pois então n>165·10¹²>(96/5)M². Em qualquer desses casos, uma
+exclusão da igualdade de classes implica independência das duas
+classes em ℚ*/ℚ*².
+Para n=2ℓ^k e ℓ≡3 (mod 4), a trivialidade de uma classe
+de índice par exigiria ℓ^k|a_i, impossível pois a_i<n/2.
+A classe de índice ímpar também é não trivial pois j=1.
+Isto dá independência em particular para (p+1)/2 primo
+congruente a 3 módulo 4.
+
+6. Limite de aproximações das somas, com p primo verdadeiro
+
+Para todo A>0 há p primos arbitrariamente grandes e t<b pares
+com b não primo, p>5b e ambas as classes triviais, satisfazendo
+
+    |P(b)−(T(b)−T(t))| + |P(p)−T(t)| = O_A(b²/(log b)^A).        (5)
+
+Perturbar t em uma unidade dá classes distintas e preserva
+(5). O resultado aplica-se aos prefixos reais P, mas a margem
+em (5) permanece muito maior que um degrau da soma. A construção
+não fixa t ou b aos cortes canônicos do prefixo P(p).
+
+Prova. Para w par positivo, escolha u,v positivos ímpares e
+u>wv. Ponha
+
+    a₀=(u−wv)², c₀=(u+wv)², n₀=(1+w²)(u²+v²).
+
+Então n₀−a₀=(wu+v)² e n₀−c₀=(wu−v)². Se p=λn₀−1 é
+primo com λ ímpar, os índices t=λa₀−1 e b=λc₀−1 são pares
+e os dois produtos K_i são quadrados. Resta ajustar as escalas.
+
+Defina I(x)=∫₂ˣ z/log z dz, F(L)=2I(e^L)/e^(2L). Por uma
+integração por partes F(L)∼1/L. Dado L no intervalo
+[w⁴/2,2w⁴], escolha o real z=u/v com σ(z)^2=1−F(L), onde
+
+    σ(z)=((z−w)/(z+w))²,  ρ(z)=(1+w²)(z²+1)/(z+w)².
+
+Explicitamente z=w(1+(1−F(L))^(1/4))/(1−(1−F(L))^(1/4)),
+logo z∼8wL e ρ(z)∼w² uniformemente no intervalo. A função
+
+    H(L)=ρ(z)^2 F(L+log ρ(z))−σ(z)^2
+
+é contínua. Seus valores nos extremos tendem a 1 e −1/2,
+respectivamente. Tome um zero L*=L*(w), e z* seu valor de z.
+Desta maneira, para b*=e^{L*}, t*=σ(z*)b* e p*=ρ(z*)b*,
+temos exatamente (b*²−t*²)/2=I(b*) e t*²/2=I(p*).
+
+Fixe K inteiro grande em função de A. Tome v ímpar entre
+w^K e 2w^K e escolha u ímpar com |u/v−z*|≤1/v. Por fórmulas
+explícitas, para z≥2w, os módulos das derivadas de σ e ρ
+são O(w³). Logo |σ(u/v)−σ(z*)|+|ρ(u/v)−ρ(z*)|=O(w^{3−K}).
+Como u/v=O(w⁵), o módulo q=2n₀ é O_K(w^{2K+12}), uma potência
+fixa de log p*. O resíduo n₀−1 é coprimo com q, pois n₀ é par.
+
+Pelo teorema incondicional de Siegel–Walfisz, há um primo
+p≡n₀−1 (mod q) em [p*,p*(1+w^(−K))] para w suficientemente
+grande. De fato, a diferença de ψ nas duas pontas tem termo
+principal p*w^(−K)/φ(q); os erros são O_K(p* exp(−c√log p*)),
+e retirar potências de expoente ≥2 custa O(√p* log²p*).
+A constante ou fronteira efetiva de Siegel–Walfisz é dispensável
+para esta existência. Referência original: Walfisz, Zur additiven
+Zahlentheorie II, https://link.springer.com/article/10.1007/BF01218882.
+A forma uniforme usada é o Corolário 11.19 de Montgomery–Vaughan,
+https://personal.science.psu.edu/rcv4/personal/Publications/MNTI/15.0_pp_358_396_Primes_in_arithmetic_progressions_II.pdf.
+
+Então λ=(p+1)/n₀ é inteiro positivo ímpar. As identidades
+b+1=(p+1)/ρ(u/v) e t+1=σ(u/v)(b+1) dão
+|b−b*|+|t−t*|=O(b* w^{3−K}+1), pois ρ(u/v)∼ρ(z*)∼w².
+Nas vizinhanças consideradas, I'(x)=x/log x=O(p*) e
+p*∼w² b*. O erro ao trocar I(b*), I(p*) e os quadrados ideais
+pelos seus correspondentes em b,t,p é, portanto,
+O(b*² w^{4−K}+b*). Por somação por partes da mesma estimativa
+de Siegel–Walfisz com q=1, P(x)=I(x)+O_C(x²/(log x)^C) para
+todo C fixo. Como log b*≍w⁴, bastam K≥4A+8 e C≥A+2 para (5).
+Trocar t por t−1 altera cada diferença em O(b) e muda o sinal
+de α_t. A obstrução módulo 4 da primeira parte dá classes
+distintas. Em ambos os casos b é par e maior que 2.
+
+7. Exclusão completa de classes iguais quando M=3
+
+As duas classes de qualquer segunda coincidência com
+p+1=3·2^j são independentes. Pela seção 2 e pela fronteira
+conhecida para b, temos j≥46, p<45b e log b<2026,52. Logo
+n<46b, log n<2030,52 e j≤3000 (log 2>0,69).
+
+Na fatoração de (1), u=hn/[2g(y+x)]. Como t>b/2,
+g(y+x)>g y=√(g c(n−ε a))>2b e 3h<3b/2. Portanto
+u<n/(2M), tornando v o fator divisível por n/(2M). Escreva
+v=k n/(2M) com k inteiro positivo. Em particular o real
+
+    W=9(√[(a/n)(1−ε c/n)]+√[(c/n)(1−ε a/n)])²
+
+deve ser o inteiro gk². A verificação dirigida reproduzível é
+
+    node auditar_classes_M3.js
+
+Ela usa só as cotas Axler de §20 para D(x)=2P(x)/x². Dado
+n=3·2^j, p=n−1, escreve e=1/n e R=(p/n)²D(p). O número t/n
+resolve x²+ex=R. Para B=b/n, a igualdade das somas dá
+(1−D(b))B²+eB=R. A raiz positiva da quadrática cresce com R
+e decresce com cada um dos outros coeficientes não negativos.
+Começando por t_lower≤B≤1/5 e B≥33·10¹²/n, a caixa para B
+é refinada cinco vezes, avaliando D em log n+log B e tomando
+interseções. Então a/n,c/n são t/n,B quando ε=−1 e recebem
+e quando ε=+1. Avaliar W por intervalos certifica que nenhuma
+das 5910 caixas contém um inteiro, sem teste de primalidade.
+
+Cada extremo aritmético é arredondado para fora em unidades
+de 10^(−45). As raízes são limitadas por raízes quadradas
+inteiras, e os logaritmos usam log x=k log 2+log(x/2^k).
+Para x/2^k∈[1,2), com z=(x/2^k−1)/(x/2^k+1), a série
+2Σ z^(2i+1)/(2i+1) é computada de i=0 a 63; a cauda é menor
+que 2·3^(−129)/(1−1/9)<10^(−45). O caso x<1 usa o recíproco.
+A menor distância a um inteiro ocorre em j=241, ε=−1, e é
+pelo menos 0,000014788164449884104469703850939129305129298.
+As duas classes são também não triviais pela seção 5.

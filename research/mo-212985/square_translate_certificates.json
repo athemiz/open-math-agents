@@ -1,0 +1,1299 @@
+[
+  {
+    "p": 5,
+    "prime_sum": 10,
+    "B": 6,
+    "C_B": 11,
+    "P_B": 10,
+    "offsets": [
+      0,
+      80,
+      120,
+      160
+    ],
+    "translations": {
+      "variable_count": 13,
+      "equation_count": 37,
+      "inconsistent_rows": [
+        2,
+        3,
+        13,
+        22
+      ],
+      "witness": [
+        {
+          "equation": [
+            "real",
+            2,
+            3
+          ],
+          "mask": "0x820",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "mask": "0xd",
+          "bit": 1
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            2,
+            1
+          ],
+          "mask": "0x21",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            2,
+            4
+          ],
+          "mask": "0x80c",
+          "bit": 0
+        }
+      ]
+    },
+    "prime_anchor": {
+      "variable_count": 13,
+      "equation_count": 40,
+      "inconsistent_rows": [
+        2,
+        3,
+        13,
+        22
+      ]
+    },
+    "integer_centers": {
+      "variable_count": 13,
+      "equation_count": 52,
+      "inconsistent_rows": [
+        2,
+        3,
+        13,
+        22
+      ]
+    }
+  },
+  {
+    "p": 11,
+    "prime_sum": 28,
+    "B": 9,
+    "C_B": 28,
+    "P_B": 17,
+    "offsets": [
+      0,
+      224,
+      360,
+      528
+    ],
+    "translations": {
+      "variable_count": 15,
+      "equation_count": 67,
+      "inconsistent_rows": null
+    },
+    "prime_anchor": {
+      "variable_count": 15,
+      "equation_count": 70,
+      "inconsistent_rows": null
+    },
+    "integer_centers": {
+      "variable_count": 15,
+      "equation_count": 83,
+      "inconsistent_rows": null
+    }
+  },
+  {
+    "p": 1327,
+    "prime_sum": 133386,
+    "B": 564,
+    "C_B": 133530,
+    "P_B": 25800,
+    "offsets": [
+      0,
+      1067088,
+      1273488,
+      7049024
+    ],
+    "translations": {
+      "variable_count": 22,
+      "equation_count": 103,
+      "inconsistent_rows": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        11
+      ],
+      "witness": [
+        {
+          "equation": [
+            "real",
+            1,
+            2
+          ],
+          "mask": "0x1020",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "mask": "0xff",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "mask": "0xce",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            4
+          ],
+          "mask": "0xb01f",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            8
+          ],
+          "mask": "0xe00e",
+          "bit": 1
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            5,
+            8
+          ],
+          "mask": "0x4000",
+          "bit": 0
+        }
+      ]
+    },
+    "prime_anchor": {
+      "variable_count": 22,
+      "equation_count": 106,
+      "inconsistent_rows": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        11
+      ]
+    },
+    "integer_centers": {
+      "variable_count": 22,
+      "equation_count": 118,
+      "inconsistent_rows": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        11
+      ]
+    }
+  },
+  {
+    "p": 8539,
+    "prime_sum": 4218060,
+    "B": 3115,
+    "C_B": 4219678,
+    "P_B": 633492,
+    "offsets": [
+      0,
+      33744480,
+      38812416,
+      291692240
+    ],
+    "translations": {
+      "variable_count": 25,
+      "equation_count": 115,
+      "inconsistent_rows": [
+        0,
+        3,
+        4,
+        7,
+        10,
+        13,
+        31,
+        32,
+        47
+      ],
+      "witness": [
+        {
+          "equation": [
+            "real",
+            1,
+            2
+          ],
+          "mask": "0x8040",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "mask": "0xfb",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "mask": "0xb6",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            3,
+            1
+          ],
+          "mask": "0x275",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            5,
+            5
+          ],
+          "mask": "0x30180",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            7,
+            7
+          ],
+          "mask": "0x383c8",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            2,
+            1
+          ],
+          "mask": "0x543b",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            2,
+            2
+          ],
+          "mask": "0x6836",
+          "bit": 1
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            23,
+            1
+          ],
+          "mask": "0x3c3d",
+          "bit": 0
+        }
+      ]
+    },
+    "prime_anchor": {
+      "variable_count": 25,
+      "equation_count": 120,
+      "inconsistent_rows": [
+        0,
+        3,
+        4,
+        7,
+        10,
+        13,
+        31,
+        32,
+        47
+      ]
+    },
+    "integer_centers": {
+      "variable_count": 25,
+      "equation_count": 134,
+      "inconsistent_rows": [
+        0,
+        3,
+        4,
+        7,
+        10,
+        13,
+        31,
+        32,
+        47
+      ]
+    }
+  },
+  {
+    "p": 1207429,
+    "prime_sum": 54047322253,
+    "B": 343101,
+    "C_B": 54047412573,
+    "P_B": 4811907078,
+    "offsets": [
+      0,
+      432378578024,
+      470873834648,
+      5831543989880
+    ],
+    "translations": {
+      "variable_count": 28,
+      "equation_count": 139,
+      "inconsistent_rows": [
+        2,
+        3,
+        4,
+        7,
+        34,
+        35,
+        38,
+        76,
+        77,
+        81,
+        84,
+        90
+      ],
+      "witness": [
+        {
+          "equation": [
+            "real",
+            2,
+            3
+          ],
+          "mask": "0x800080",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "mask": "0x37",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "mask": "0x42",
+          "bit": 1
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            3,
+            1
+          ],
+          "mask": "0x11",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            2,
+            1
+          ],
+          "mask": "0xe87",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            2,
+            2
+          ],
+          "mask": "0x1102",
+          "bit": 1
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "mask": "0x581",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            2,
+            4
+          ],
+          "mask": "0x3800030",
+          "bit": 1
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            2,
+            8
+          ],
+          "mask": "0xd000040",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            5,
+            6
+          ],
+          "mask": "0xb000160",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            7,
+            7
+          ],
+          "mask": "0x9801fa0",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            47,
+            6
+          ],
+          "mask": "0xc800450",
+          "bit": 0
+        }
+      ]
+    },
+    "prime_anchor": {
+      "variable_count": 28,
+      "equation_count": 145,
+      "inconsistent_rows": [
+        2,
+        3,
+        4,
+        7,
+        34,
+        35,
+        38,
+        76,
+        77,
+        81,
+        84,
+        90
+      ]
+    },
+    "integer_centers": {
+      "variable_count": 28,
+      "equation_count": 157,
+      "inconsistent_rows": [
+        2,
+        3,
+        4,
+        7,
+        34,
+        35,
+        38,
+        76,
+        77,
+        81,
+        84,
+        90
+      ]
+    }
+  },
+  {
+    "p": 767241479,
+    "prime_sum": 14756071005948636,
+    "B": 176637805,
+    "C_B": 14756071094363819,
+    "P_B": 844386071564096,
+    "offsets": [
+      0,
+      118048568047589088,
+      124803656620101856,
+      2354637951461395680
+    ],
+    "translations": {
+      "variable_count": 35,
+      "equation_count": 187,
+      "inconsistent_rows": null
+    },
+    "prime_anchor": {
+      "variable_count": 35,
+      "equation_count": 193,
+      "inconsistent_rows": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        13,
+        16,
+        26,
+        28,
+        31,
+        34,
+        43,
+        55,
+        57,
+        59,
+        65,
+        74,
+        192
+      ],
+      "witness": [
+        {
+          "equation": [
+            "real",
+            1,
+            2
+          ],
+          "mask": "0x100200",
+          "bit": 0
+        },
+        {
+          "equation": [
+            "real",
+            1,
+            3
+          ],
+          "mask": "0x2004000",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "mask": "0x1287",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "mask": "0x14aa",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            8
+          ],
+          "mask": "0x16000aa",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            13,
+            7
+          ],
+          "mask": "0x601808",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            17,
+            5
+          ],
+          "mask": "0xc02400",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            37,
+            9
+          ],
+          "mask": "0x400cb8",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            41,
+            7
+          ],
+          "mask": "0x1a02040",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            61,
+            6
+          ],
+          "mask": "0xc004b4",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            769,
+            4
+          ],
+          "mask": "0x14000ac",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            3931,
+            6
+          ],
+          "mask": "0x1b0110f",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            2,
+            1
+          ],
+          "mask": "0xac087",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            2,
+            4
+          ],
+          "mask": "0x4e000087",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            3,
+            4
+          ],
+          "mask": "0xba0001f1",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            7,
+            7
+          ],
+          "mask": "0xf605c004",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            23,
+            1
+          ],
+          "mask": "0x74095",
+          "bit": 0
+        },
+        {
+          "equation": [
+            "anchor",
+            0,
+            3,
+            767241479
+          ],
+          "mask": "0x80000",
+          "bit": 1
+        }
+      ]
+    },
+    "integer_centers": {
+      "variable_count": 35,
+      "equation_count": 205,
+      "inconsistent_rows": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        13,
+        16,
+        26,
+        28,
+        31,
+        34,
+        43,
+        55,
+        57,
+        59,
+        65,
+        74,
+        192
+      ]
+    }
+  },
+  {
+    "p": 37,
+    "prime_sum": 197,
+    "B": 24,
+    "C_B": 200,
+    "P_B": 100,
+    "offsets": [
+      0,
+      1576,
+      2376,
+      5624
+    ],
+    "translations": {
+      "variable_count": 16,
+      "equation_count": 79,
+      "inconsistent_rows": null
+    },
+    "prime_anchor": {
+      "variable_count": 16,
+      "equation_count": 82,
+      "inconsistent_rows": [
+        0,
+        2,
+        4,
+        5,
+        10,
+        19,
+        41,
+        51,
+        80
+      ],
+      "witness": [
+        {
+          "equation": [
+            "real",
+            1,
+            2
+          ],
+          "mask": "0x104",
+          "bit": 0
+        },
+        {
+          "equation": [
+            "real",
+            2,
+            3
+          ],
+          "mask": "0x2020",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "mask": "0x1a",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            4
+          ],
+          "mask": "0x101",
+          "bit": 1
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            5,
+            1
+          ],
+          "mask": "0xa",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            2,
+            1
+          ],
+          "mask": "0x61",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            2,
+            8
+          ],
+          "mask": "0x8018",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            19,
+            4
+          ],
+          "mask": "0xa00c",
+          "bit": 0
+        },
+        {
+          "equation": [
+            "anchor",
+            0,
+            3,
+            19
+          ],
+          "mask": "0x40",
+          "bit": 0
+        }
+      ]
+    },
+    "integer_centers": {
+      "variable_count": 16,
+      "equation_count": 94,
+      "inconsistent_rows": [
+        0,
+        2,
+        4,
+        5,
+        10,
+        19,
+        41,
+        51,
+        80
+      ]
+    }
+  },
+  {
+    "p": 107,
+    "prime_sum": 1371,
+    "B": 60,
+    "C_B": 1390,
+    "P_B": 440,
+    "offsets": [
+      0,
+      10968,
+      14488,
+      46224
+    ],
+    "translations": {
+      "variable_count": 17,
+      "equation_count": 79,
+      "inconsistent_rows": [
+        0,
+        4,
+        5,
+        14,
+        29
+      ],
+      "witness": [
+        {
+          "equation": [
+            "real",
+            1,
+            2
+          ],
+          "mask": "0x108",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "mask": "0x12",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            4
+          ],
+          "mask": "0x503",
+          "bit": 1
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            11,
+            9
+          ],
+          "mask": "0x41d",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            13,
+            1
+          ],
+          "mask": "0x4",
+          "bit": 0
+        }
+      ]
+    },
+    "prime_anchor": {
+      "variable_count": 17,
+      "equation_count": 82,
+      "inconsistent_rows": [
+        0,
+        4,
+        5,
+        14,
+        29
+      ]
+    },
+    "integer_centers": {
+      "variable_count": 17,
+      "equation_count": 94,
+      "inconsistent_rows": [
+        0,
+        4,
+        5,
+        14,
+        29
+      ]
+    }
+  },
+  {
+    "p": 832747,
+    "prime_sum": 26446430802,
+    "B": 240309,
+    "C_B": 26446458866,
+    "P_B": 2427869029,
+    "offsets": [
+      0,
+      211571446416,
+      230994398648,
+      2773873595024
+    ],
+    "translations": {
+      "variable_count": 22,
+      "equation_count": 115,
+      "inconsistent_rows": null
+    },
+    "prime_anchor": {
+      "variable_count": 22,
+      "equation_count": 119,
+      "inconsistent_rows": null
+    },
+    "integer_centers": {
+      "variable_count": 22,
+      "equation_count": 132,
+      "inconsistent_rows": null
+    }
+  },
+  {
+    "p": 967,
+    "prime_sum": 71208,
+    "B": 414,
+    "C_B": 71208,
+    "P_B": 14697,
+    "offsets": [
+      0,
+      569664,
+      687240,
+      3744224
+    ],
+    "translations": {
+      "variable_count": 23,
+      "equation_count": 109,
+      "inconsistent_rows": [
+        1,
+        3,
+        4,
+        26,
+        27,
+        52,
+        53,
+        66
+      ],
+      "witness": [
+        {
+          "equation": [
+            "real",
+            1,
+            3
+          ],
+          "mask": "0x10200",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "mask": "0x1bf",
+          "bit": 1
+        },
+        {
+          "equation": [
+            0,
+            1,
+            2,
+            2,
+            2
+          ],
+          "mask": "0x16a",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            2,
+            2
+          ],
+          "mask": "0x40a",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            1,
+            3,
+            2,
+            4
+          ],
+          "mask": "0x1000f",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            2,
+            4
+          ],
+          "mask": "0x7801b0",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            2,
+            8
+          ],
+          "mask": "0x400160",
+          "bit": 0
+        },
+        {
+          "equation": [
+            0,
+            2,
+            3,
+            23,
+            5
+          ],
+          "mask": "0x380600",
+          "bit": 0
+        }
+      ]
+    },
+    "prime_anchor": {
+      "variable_count": 23,
+      "equation_count": 112,
+      "inconsistent_rows": [
+        1,
+        3,
+        4,
+        26,
+        27,
+        52,
+        53,
+        66
+      ]
+    },
+    "integer_centers": {
+      "variable_count": 23,
+      "equation_count": 127,
+      "inconsistent_rows": [
+        1,
+        3,
+        4,
+        26,
+        27,
+        52,
+        53,
+        66
+      ]
+    },
+    "individually_solvable_triples": [
+      {
+        "omitted": 0,
+        "roots": [
+          "8009579759191/3666745875",
+          "8107661821691/3666745875",
+          "10336121490809/3666745875"
+        ]
+      },
+      {
+        "omitted": 1,
+        "roots": [
+          "1",
+          "829",
+          "1935"
+        ]
+      },
+      {
+        "omitted": 2,
+        "roots": [
+          "22119373041511929135301106989139486256171021254772033434527561708397659481981096211520047979100369234031844925354857334215453654388667246628334721551/25740317324700856190304605281035926536564783087431461314945080370553301421177044479450446077042650591008044369726813418826367085349827829524140285",
+          "29439862190125225342847419430884419701473041973108703441401886269186131493098972931546884430262330236084544764383940466912953742920145805790039002001/25740317324700856190304605281035926536564783087431461314945080370553301421177044479450446077042650591008044369726813418826367085349827829524140285",
+          "54498205973834331528718662471350873573627493711213353667637641224691586204135490598269201785760468768799577686397082587613896707645429560784111820001/25740317324700856190304605281035926536564783087431461314945080370553301421177044479450446077042650591008044369726813418826367085349827829524140285"
+        ]
+      },
+      {
+        "omitted": 3,
+        "roots": [
+          "89295060707740997410594960266101881/14599046891786464809734067736085",
+          "89972337923245447122356972076557081/14599046891786464809734067736085",
+          "90111491050875749580561089485034869/14599046891786464809734067736085"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,109 @@
+Primos próximos do extremo inferior numa coincidência isolada
+
+Escreva T(x)=x(x+1)/2 e P(x)=Σ_{p≤x}p. Se
+Y=P(p)=T(t)=T(b)−U, U=P(b), e b>36·10¹², ponha
+w=log b, h=b−t, J=b+t+1. Valem
+
+   b/(2w)<h<7b/(10w),      hJ=2U.
+
+De fato, os teoremas 1.1 e 1.2 de Axler dão
+b²/w<2P(b)<(21/20)b²/w para w>31. Temos t>b/2,
+pois T(t)=T(b)−P(b)>T(b/2), e t<b. Portanto
+3b/2<J≤2b. Dividindo as cotas de 2P(b) por J se
+obtêm as duas cotas de h.
+
+1. Uma faixa de primos excluída dos fatores dos dois prefixos
+
+Se r é primo e |r−b|≤b/(5w), então
+
+   0<h<r,    0<t<t+1<r,    r<J<2r.
+
+Por exemplo, 2r−J≥h−2b/(5w)−1>b/(10w)−1>0.
+Assim r não divide nenhum dos dois prefixos U,Y, por
+2U=hJ e 2Y=t(t+1). Se r≤b, também não divide Y+U=T(b):
+como b é não primo, r<b<b+1<2r.
+
+Em particular, isso vale para q, o último primo ≤b,
+que é uma parcela verdadeira comum aos dois prefixos.
+Para ver que q está na faixa, aplique a proposição 6.8
+de Dusart em x=b(1−1/(50w)). Temos log x>w−1 e
+1/(25(log x)²)<1/(50w), pois (w−1)²>2w.
+Dusart fornece q>x com q<b. Também p>2b+1, pois
+P(2b+1)<(2b+1)²/log(2b+1)<9b²/w,
+ao passo que Y>(1/2−1/w)b². Então
+
+   mdc(pq,U·Y·(U+Y))=1.
+
+Isso exclui qualquer candidato isolado em que q divida
+um dos dois prefixos ou a sua soma. O critério vale
+independentemente do tamanho e da fatoração do cofator.
+
+Mais geralmente, se r≥4·10¹³ é primo e r|P(r), ambas
+as lacunas de primos imediatamente vizinhas a r não
+contêm acerto T=C. Dusart, aplicado abaixo de r como
+acima e no próprio r, dá distância menor que r/(50 log r)
+de cada extremo dessas lacunas a r. Para qualquer b
+interno, b>36·10¹² e essa distância é menor que b/(5 log b).
+Na lacuna anterior P(b)=P(r)−r, na seguinte P(b)=P(r).
+Ambas implicam r|P(b), em contradição com a faixa
+excluída. Isso dá uma exclusão analítica em torno de
+todo primo r que divide seu prefixo. Ela se restringe
+às duas lacunas, enquanto a janela computacional da
+seção 182 é maior. A infinitude dos próprios r não é
+necessária para essa implicação.
+
+2. Reconstrução pelas duas somas e um fator primo grande de U
+
+Se r>b/w é primo e divide U, então r tem de dividir J.
+Como (b/w)²>2b, não pode ocorrer um segundo primo desse
+tamanho em U, nem r²|U. Mais ainda, h é o resto de 2b+1
+módulo r, porque 2b+1=J+h e 0<h<r. Logo é possível
+rejeitar qualquer b dessa família quando o resto viola
+as cotas acima ou não passa nas duas igualdades exatas
+
+   2P(b)=h(2b+1−h),    P(p)=T(b−h).
+
+A segunda igualdade determina no máximo um primo p.
+O teste independe de restrições sobre o cofator de r.
+Os mesmos fatores também mostram que U tem no máximo
+dois fatores primos >√(2b), contando multiplicidade.
+
+Se um primo r>h+1 dividisse ambos U e Y, dividiria
+J e b(b+1). Se r|b, então r|t+1 e r|h−1; se r|b+1,
+então r|t e r|h+1. Ambas são impossíveis para
+0<h−1<h+1<r. Portanto o primo r>b/w, se existir em U,
+não é cancelado em U/mdc(U,Y). Em particular essa
+fração reduzida tem denominador inferior U/mdc(U,Y)>b/w.
+
+3. O que a soma das parcelas deslocadas acrescenta
+
+Para qualquer t≤q≤b inteiro, seja j_n=n−π(n) e
+A_q=Σ_{q<n≤b, n não primo}(n−q). A identidade exata
+
+   P(q)+T(q−t−1)−A_q
+       = q(q−t+j_b−j_q)+T(t)−C(b)
+
+segue de T(q)+T(q−t−1)−T(t)=q(q−t). Assim a
+congruência obtida ao deslocar o intervalo a partir
+do primo q mede o excesso original. Escolher vários
+primos nessa fórmula não fornece por si só uma
+contradição para uma igualdade exata.
+
+Cilleruelo e Luca provam densidade zero para os
+prefixos primos quadrados e distribuição módulo 1
+de suas raízes. Matomäki melhora a discrepância para
+a média dos primeiros primos. Nenhum dos enunciados
+fornece o controle aritmético conjunto nos primos
+móveis próximos de b ou de p. A co-primalidade
+acima exclui candidatos específicos, mas não força
+um divisor proibido em todo candidato.
+
+Fontes primárias
+Christian Axler, On the sum of the first n prime numbers,
+teoremas 1.1 e 1.2. https://www.numdam.org/item/JTNB_2019__31_2_293_0.pdf
+Pierre Dusart, Estimates of Some Functions Over Primes without R.H.,
+proposição 6.8. https://arxiv.org/pdf/1002.0442
+Cilleruelo e Luca, On the sum of the first n primes.
+https://doi.org/10.1093/qmath/ham055
+Matomäki, A note on the sum of the first n primes.
+https://doi.org/10.1093/qmath/han026

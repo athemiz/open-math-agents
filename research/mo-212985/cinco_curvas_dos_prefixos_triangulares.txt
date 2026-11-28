@@ -1,0 +1,153 @@
+Cinco curvas e uma obstrução do posto um
+
+Para Y=P(p), B mínimo com C(B)≥Y, e U=P(B), ponha
+
+   a=8Y,   d=8(Y+U),   f=4p(p+1).
+
+A coincidência exigiria os quatro deslocados de X=1,
+isto é, X, X+a, X+d, X+f, quadrados inteiros. As quatro
+triplas fornecem curvas E_{A,D}: y²=x(x+A)(x+D), onde
+A,D são diferenças relativas ao menor deslocamento da tripla.
+
+1. Sexto prefixo primo triangular
+
+Para p=767241479, LMO e Deleglise–Rivat refizeram os
+seguintes valores exatos.
+
+   Y=P(p)=14756071005948636,    t=171790983,
+   B=176637805,                 U=844386071564096,
+   C(B−1)=14756070917726014,   C(B)=14756071094363819,
+   C(B)−Y=88415183.
+
+B é múltiplo de 5 e C(B−1)<Y<C(B), de modo que é o
+extremo canônico. Os quatro deslocamentos são
+
+   0, 118048568047589088, 124803656620101856, 2354637951461395680.
+
+Numerando os deslocamentos de 1 a 4, os pares e as
+saídas de posto de PARI 2.19.1 são
+
+   omissão     A                   D                      (r1,r2,s)
+   1           6755088572512768    2236589383413806592     (0,0,2)
+   2           124803656620101856  2354637951461395680     (1,1,0)
+   3           118048568047589088  2354637951461395680     (2,2,0)
+   4           118048568047589088  124803656620101856      (0,0,0)
+
+Nas quatro curvas a torção é (ℤ/2ℤ)². Nas omissões 1 e 4,
+posto zero implica ausência de representação racional
+por três quadrados, inclusive com uma parcela nula.
+Com efeito, x≥0 e a única abscissa de torção não negativa
+é 0. Ali as parcelas A e D têm valorações ímpares em 2
+(9 nas duas da omissão 1 e 5 na omissão 4).
+
+Há que distinguir integralidade e existência racional.
+As duas triplas de posto zero já não têm representações
+inteiras módulo 5, pois (A,D)≡(3,2) ou (3,1) e os
+quadrados módulo 5 são 0,1,4. Contudo ambas têm
+representações em ℝ e em todo ℚ_l. Em ℚ_l tome x=l^(−2m)
+com m suficientemente grande; 1+A l^(2m) e 1+D l^(2m)
+são quadrados locais.
+
+As duas triplas de posto positivo têm infinitas
+representações racionais pelos dobros de pontos racionais.
+A omissão 2 não tem representação inteira módulo 9.
+A≡1 e D≡0 módulo 3 obrigam x≡0, e v₃(D)=1 impede
+que x e x+D sejam ambos quadrados módulo 9.
+A omissão 3 tem o próprio X=1 como representação
+inteira, com raízes 1,343581967 e 1534482959.
+O termo 1+d tem piso da raiz 353275609 e não é quadrado.
+
+2. Uma quinta curva para p=1207429
+
+A quarta condição também dá o quártico
+
+   W²=X(X+a)(X+d)(X+f).
+
+Em X≠0, a transformação u=adf/X+ad, v=adfW/X²
+produz
+
+   v²=u(u+A)(u+D),   A=a(f−d),   D=d(f−a).
+
+O limite X=∞ dá o ponto racional P∞=(ad,adf).
+Se os quatro deslocados de X são quadrados, as
+classes quadradas de u,u+A,u+D são ad,af,df, pois os
+quocientes (X+f)/X, (X+d)/X, (X+a)/X são quadrados.
+São exatamente as classes de P∞. Portanto o ponto
+exigido pertence ao coset P∞+2E(ℚ).
+
+Usamos aqui o critério clássico de 2-descida para
+uma cúbica com as três raízes e_i racionais.
+As classes [x−e_i] dão um homomorfismo de núcleo 2E.
+Em uma raiz e_i, substitua a componente nula por
+[(e_i−e_j)(e_i−e_k)]. A propriedade de homomorfismo
+vem de avaliar em e_i a cúbica menos o quadrado da
+reta por três pontos colineares. Para o núcleo
+em um ponto P=(x,y), escolha as raízes r_i de x−e_i
+com r₁r₂r₃=−y. Ponha s₁=r₁+r₂+r₃ e
+s₂=r₁r₂+r₂r₃+r₃r₁. A reta de inclinação −s₁ por
+−P tem interseção dupla no ponto de abscissa x+s₂,
+pois a diferença entre a cúbica e o quadrado da
+reta, na variável z=X−x, é z(z−s₂)². Logo P é um
+dobro. Aplicar isso à diferença dos dois pontos
+justifica a afirmação sobre o coset.
+
+Para p=1207429, Y=54047322253, U=4811907078. Os parâmetros
+da quinta curva são
+
+   A=2317838938974907503821568,  D=2542325721379482962786688.
+
+O modelo mínimo usado por PARI é y²=x³+x²+cx+e, com
+
+   c=−5970992344277661553044038069345554908002361,
+   e=−5455590854096451632757958371706502242690072884837221987220043065.
+
+A mudança em u é u=24² x−1620054886784796822202560.
+PARI dá posto exato 1, com saída [1,1,2,[P]], onde P
+é a imagem de P∞ no modelo mínimo. A torção é (ℤ/2ℤ)².
+Também se confere a torção sem essa chamada, pois os
+bons primos 13 e 17 têm ordens 20 e 12, respectivamente.
+
+P∞ tem índice ímpar no grupo livre de posto um.
+Isso se verifica por ellsaturation, ou só pelas
+classes quadradas. A primeira classe de P∞ é ad
+positivo. As duas torções com u negativo têm
+primeira classe negativa. Para O a classe é 1
+e para (0,0) é AD=ad(f−d)(f−a). Os números ad
+e (f−d)(f−a) são não quadrados. Assim P∞ não
+coincide com nenhuma torção módulo 2E(ℚ), logo
+seu coeficiente em um gerador livre é ímpar.
+
+3. Obstrução genuína no bom primo l=271
+
+Em X=1 os quatro deslocados são todos quadrados
+não nulos módulo l. Seus restos são [1,228,74,213],
+com raízes [1,109,133,22]. A curva mínima reduz a
+y²=x³+x²+150x+8, de ordem 280=8·35. O ponto P∞
+reduz a (241,207); seu múltiplo [35] é (192,0).
+
+Multiplicar por 35 mata a parte ímpar da curva finita.
+Se P∞=mG+T, m é ímpar e T tem
+ordem a dividir 2. No subgrupo de ordem 2-potência,
+m é invertível, de modo que [70]G=O, pois [70]P∞=O.
+Portanto todo ponto do coset P∞+2E(ℚ) reduz, após
+multiplicação por 35, ao ponto (192,0).
+
+A abscissa mínima prescrita por X=1 é
+2061245876870013801051532556576722. Em F_l suas duas
+possíveis ordenadas dão (60,56) e (60,215), cujos
+múltiplos por 35 são ambos (69,0). Contradição.
+Assim o posto um e a redução do coset excluem o
+candidato mesmo em um primo auxiliar onde todos os
+testes usuais de quadratura passam.
+
+4. Reprodução
+
+Inicie gp -q -f auditar_curvas_sexto_prefixo.gp e invoque
+check(767241479,14756071005948636,844386071564096,[1,2,3,4],0).
+Inicie gp -q -f excluir_1207429_quartica.gp e invoque certify120().
+conferir_projecao_quartica.py confere independentemente as contas
+de F271, F13, F17, as classes necessárias e a mudança de
+coordenadas apenas com aritmética inteira ou racional.
+
+Catálogo oficial de PARI sobre ellrank e ellsaturation
+https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank

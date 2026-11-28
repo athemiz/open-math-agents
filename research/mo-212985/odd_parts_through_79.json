@@ -1,0 +1,321 @@
+[
+  {
+    "odd_part": 1,
+    "intervals": 2,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 3,
+    "intervals": 146,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 5,
+    "intervals": 346,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 7,
+    "intervals": 612,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 9,
+    "intervals": 852,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 11,
+    "intervals": 1160,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 13,
+    "intervals": 1534,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 15,
+    "intervals": 1912,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 17,
+    "intervals": 2292,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 19,
+    "intervals": 2528,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 21,
+    "intervals": 3108,
+    "singleton_candidates": [
+      [
+        48,
+        -1,
+        347,
+        5
+      ],
+      [
+        78,
+        -1,
+        267,
+        17
+      ]
+    ]
+  },
+  {
+    "odd_part": 23,
+    "intervals": 3410,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 25,
+    "intervals": 3894,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 27,
+    "intervals": 4326,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 29,
+    "intervals": 4826,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 31,
+    "intervals": 5210,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 33,
+    "intervals": 5678,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 35,
+    "intervals": 6260,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 37,
+    "intervals": 6696,
+    "singleton_candidates": [
+      [
+        66,
+        -1,
+        901,
+        3
+      ]
+    ]
+  },
+  {
+    "odd_part": 39,
+    "intervals": 7238,
+    "singleton_candidates": [
+      [
+        135,
+        1,
+        557,
+        "Fermat base 2"
+      ]
+    ]
+  },
+  {
+    "odd_part": 41,
+    "intervals": 7750,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 43,
+    "intervals": 8264,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 45,
+    "intervals": 8694,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 47,
+    "intervals": 9304,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 49,
+    "intervals": 9918,
+    "singleton_candidates": [
+      [
+        44,
+        -1,
+        1951,
+        3
+      ],
+      [
+        213,
+        1,
+        719,
+        367
+      ]
+    ]
+  },
+  {
+    "odd_part": 51,
+    "intervals": 10356,
+    "singleton_candidates": [
+      [
+        78,
+        -1,
+        1561,
+        13
+      ]
+    ]
+  },
+  {
+    "odd_part": 53,
+    "intervals": 10812,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 55,
+    "intervals": 11318,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 57,
+    "intervals": 12190,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 59,
+    "intervals": 12582,
+    "singleton_candidates": [
+      [
+        47,
+        -1,
+        2724,
+        3
+      ]
+    ]
+  },
+  {
+    "odd_part": 61,
+    "intervals": 13278,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 63,
+    "intervals": 13762,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 65,
+    "intervals": 14318,
+    "singleton_candidates": [
+      [
+        48,
+        -1,
+        3265,
+        "Fermat base 2"
+      ],
+      [
+        62,
+        -1,
+        2855,
+        7
+      ],
+      [
+        83,
+        -1,
+        2448,
+        3
+      ],
+      [
+        79,
+        1,
+        1929,
+        3
+      ]
+    ]
+  },
+  {
+    "odd_part": 67,
+    "intervals": 15056,
+    "singleton_candidates": [
+      [
+        47,
+        1,
+        2501,
+        5
+      ]
+    ]
+  },
+  {
+    "odd_part": 69,
+    "intervals": 15768,
+    "singleton_candidates": [
+      [
+        109,
+        1,
+        1904,
+        59
+      ]
+    ]
+  },
+  {
+    "odd_part": 71,
+    "intervals": 16176,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 73,
+    "intervals": 16770,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 75,
+    "intervals": 17318,
+    "singleton_candidates": []
+  },
+  {
+    "odd_part": 77,
+    "intervals": 17844,
+    "singleton_candidates": [
+      [
+        109,
+        -1,
+        2971,
+        3
+      ]
+    ]
+  },
+  {
+    "odd_part": 79,
+    "intervals": 18590,
+    "singleton_candidates": [
+      [
+        49,
+        -1,
+        4757,
+        11
+      ],
+      [
+        51,
+        -1,
+        4659,
+        "Fermat base 2"
+      ],
+      [
+        81,
+        1,
+        2817,
+        97
+      ]
+    ]
+  }
+]

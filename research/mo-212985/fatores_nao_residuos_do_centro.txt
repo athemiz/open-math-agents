@@ -1,0 +1,130 @@
+Fatores não resíduos do centro 2p+1
+
+Denote T(n)=n(n+1)/2, P(x)=soma dos primos até x e C(x)=T(x)−P(x).
+Fixe um primo ímpar p e, em um acerto triplo, escreva
+
+    Y=P(p)=T(t)=C(b),    U=P(b),    h=b−t>0,
+    S=2p+1,              d₁=2Y,      d₂=2(Y+U),
+    H₁=p(p+1)−d₁=2C(p), H₂=p(p+1)−d₂=2(C(p)−U).
+
+Os Hᵢ são positivos em um acerto. Para qualquer candidato já se pode
+calcular H₁,H₂ usando os dois prefixos e p. As identidades essenciais são
+
+    (2t+1)²=S²−4H₁,  (2b+1)²=S²−4H₂.
+
+Fixe ℓ≡3 (mod 4) e ℓ^f||S. Chame testemunha para ℓ um primo r≠ℓ
+com (r/ℓ)=−1 e expoente ímpar em pelo menos um dos Hᵢ.
+Se não houver testemunha para ℓ, então ℓ^f divide h.
+Em particular, se ℓ^f>h, existe uma testemunha.
+
+Prova local. Considere um Hᵢ, ponha e=vℓ(Hᵢ) e escreva
+Rᵢ=2t+1 ou 2b+1, conforme o lado. Se e<2f, a identidade dá
+vℓ(Rᵢ²)=e, logo e é par. Dividindo por ℓ^e e reduzindo módulo ℓ,
+deduz-se que −4 Hᵢ/ℓ^e é quadrado não nulo. Como ℓ≡3 (mod 4),
+Hᵢ/ℓ^e é não resíduo. A fatoração desse inteiro contém um primo
+r≠ℓ com (r/ℓ)=−1 em expoente ímpar. Na ausência de uma
+testemunha em cada um dos Hᵢ, ambos os expoentes e são ao menos
+2f. Logo ℓ^f divide R₁,R₂ e também (R₂−R₁)/2=h.
+
+Produto. Seja G o produto de ℓ^f sobre TODOS os primos ℓ≡3 (mod 4)
+com ℓ^f||S e sem testemunha em nenhum Hᵢ. Se o conjunto estiver vazio,
+use G=1. Então
+
+    G | gcd(S,2t+1,2b+1),    G | h,    G² | H₁,H₂.
+
+Também vale G²|2U, seja pela diferença H₁−H₂, seja porque G
+divide h e b+t+1. Isso combina as restrições de primos distintos.
+Em particular, ainda que cada potência de G seja pequena separadamente,
+o produto pode ser grande demais para entrar em h.
+
+Testemunha 2. Para ℓ≡7 (mod 8), (2/ℓ)=1, de modo que a
+testemunha é necessariamente ímpar. Para ℓ≡3 (mod 8), (2/ℓ)=−1.
+O primo 2 é então testemunha no lado i precisamente quando v₂(Hᵢ)
+é ímpar. Se as duas valorações forem pares, o enunciado combinado
+pode exigir testemunhas ímpares também para esses ℓ. Mais precisamente,
+no caso e<2f, uma testemunha ímpar é garantida se (2/ℓ)=1
+ou v₂(Hᵢ) for par. Caso contrário, a contribuição de 2 pode
+ser a única contribuição negativa.
+
+O próprio primo 2 como lugar do centro não dá uma conclusão análoga.
+O centro S é ímpar, f=0 e Hᵢ é par, portanto S²−4Hᵢ vale
+1 módulo 8 e já é quadrado em Q₂. Restrições envolvendo as classes
+dos meios-somas módulo 8 são uma condição diferente.
+
+Comparação com a altura. Pelo teorema dos números primos e somação
+parcial, em qualquer sequência ilimitada de acertos, com L=log p,
+
+    t ~ b ~ p/√L,    U ~ b²/(2 log b),
+    h = 2U/(b+t+1) ~ p/(2 L^(3/2)),    S ~ 2p.
+
+De fato T(t)=P(p) dá o primeiro equivalente em t. A relação
+C(b)~b²/2 e C(b)=T(t) dá b~t e por isso log b~L.
+Consequentemente
+
+    S/G ≥ S/h = (4+o(1)) L^(3/2).
+
+Se a parte de S composta por todos os primos ℓ≡3 (mod 4) excede h,
+algum desses ℓ tem uma testemunha. Para usar somente testemunhas
+ímpares, aplique a mesma afirmação à parte de S composta pelos
+primos ℓ≡7 (mod 8), ou acrescente ℓ≡3 (mod 8) quando ambas
+as valorações em 2 dos Hᵢ forem pares. As desigualdades valem
+para qualquer altura. A forma assintótica não afirma que a razão
+S/G seja assintoticamente igual ao limite inferior.
+
+Exemplos reais. No acerto 28, p=11, t=7, b=9 e U=17. Temos S=23,
+H₁=76=2²·19 e H₂=42=2·3·7. Os símbolos (19/23) e (7/23)
+são −1. No primeiro lado do par T(4)=P(5)=10, S=11 e H₁=10.
+A testemunha para 11 é somente 2, pois (2/11)=−1 e (5/11)=1.
+
+Verificação amostral com inteiros. O programa ao lado
+verificar_fatores_nao_residuos_do_centro.py calcula P(p) por
+Eratóstenes até 1207429. Ele encontra os prefixos triangulares
+p=5,11,1327,8539,1207429, confere a identidade do primeiro lado e
+as testemunhas por exponenciação modular. Em p=11 ele verifica
+ambos os lados, inclusive o cálculo independente de P(9)=17.
+Os cinco resultados para ℓ e testemunha(s) são:
+
+    p=5       ℓ=11             2
+    p=11      ℓ=23            19 no primeiro lado e 7 no segundo
+    p=1327    ℓ=3,   f=2     461
+              ℓ=59,  f=1     811
+    p=8539    ℓ=3,   f=1       5, 23, 2861
+    p=1207429 ℓ=3,   f=1   24407, 26951
+
+A obstrução em cada ℓ é uma consequência de quadratura local na
+unidade obtida ao remover a valoração. O ganho do enunciado é
+a localização da testemunha entre fatores dos prefixos e a
+combinação geométrica das potências de todos os primos sem
+testemunha. Não se usou um símbolo de Rédei, nem uma hipótese
+de distribuição dos resíduos dos fatores dos prefixos.
+
+Limite da composição por reciprocidade. Para um dos lados,
+suponha gcd(H,S)=1. Os dois fatores positivos de H são m ímpar
+e n=2^v n₀ par, com m+n=S e n₀ ímpar. Multiplicar os símbolos
+em fatores de H dá exatamente
+
+    (S/(m n₀)) = (2/m)^v · (−1)^(((m−1)/2)((n₀−1)/2)).
+
+Isso segue de S≡n (mod m), S≡m (mod n₀) e reciprocidade.
+O lado direito só usa as classes 2-ádicas já impostas pelo
+meio-soma. Para S≡3 (mod 4), outra aplicação de reciprocidade
+identifica o teste com (−H/S)=1. Para verificar o sinal, ponha
+ε(a)=(a−1)/2 (mod 2) e ω(a)=(a²−1)/8 (mod 2) para a ímpar.
+A diferença dos expoentes é
+
+    (1+ε(m))(1+ε(n₀)) + v(ω(m)+ω(S)).
+
+Se v≥2, ε(m)=1, e, quando v é ímpar, m≡S (mod 8).
+Se v=1, m=1+4a e n₀=1+2b (nas respectivas classes módulo 8 e 4).
+Então S=3+4(a+b) (mod 8) e ω(m)+ω(S)=1+b. A diferença é
+zero nos dois casos. Portanto o teste agregado é consequência
+dos testes locais nos primos de S.
+
+Quanto a Rédei, a dupla de classes −p e p+1 é compatível porque
+p+1=N(1+√−p) em Q(√−p). Isso não dá uma terceira classe do
+prefixo automaticamente admissível. No acerto 28, por exemplo,
+(−11,76)₁₉=−1 e (−11,42)₇=−1. A definição usual de Rédei
+exige símbolos de Hilbert triviais para cada par de argumentos,
+além da condição sobre os três discriminantes. Veja Stevenhagen,
+Rédei reciprocity, governing fields and negative Pell, Def. 7.8,
+https://arxiv.org/pdf/1806.06250.
