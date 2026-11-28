@@ -112,3 +112,23 @@ done
 ```
 
 The final theorem is `OMA.S_mo_212985.TerminalPrimePower.terminal_prime_power_two_endpoints`. Its only axioms are `propext`, `Classical.choice`, and `Quot.sound`. The table of 221 integer Selberg weights can be reproduced with `python3 gerar_pesos_de_selberg.py --check`.
+
+## An unconditional classification checked by Lean
+
+`OMA.S_mo_212985.TerminalPrimePower.triangular_prime_power_iff` proves for every prime p and natural t that P(p) = T(t) and C(p) is a prime power if and only if p = 5 and t = 4. The corollary `triple_excludes_prime_power` rules out this entire class in the original three-way intersection. Lean uses no analytic estimate from Axler. It verifies a Selberg bound, a triangular-prefix sieve and the two remaining prime-count parities. The final axiom checks list only `propext`, `Classical.choice` and `Quot.sound`. [Short independent proof](TriangularPrimePowers.md)
+
+After building the previously listed modules including CertificadoOito and DoisExtremosDaPotenciaPrima, run
+
+```bash
+for module in PotenciasPrimasNaJanela ParidadeDosParesCoprimos ParidadeDaContagemPrima ReindexacaoDeDivisores MascaraDosQuadrados CertificadoDaMascaraQuadrada SomaDosParesEmBlocos AvaliacaoDosParesEmBlocos ContagemDosParesCertificada ParidadeDasPotenciasPrimas ParidadeDosExtremos ClassificacaoDaPotenciaPrima PotenciasDoisPrimoNoExtremo; do
+  lake env lean -j 4 -R "$study" -o "$lib/$module.olean" "$study/$module.lean" || exit 1
+done
+```
+
+To reproduce the squarefree mask, run `python3 gerar_mascara_quadrados.py 485137 CertificadoDaMascaraQuadrada.lean`. To reproduce both block certificates, run `python3 gerar_contagem_dos_pares_certificada.py ContagemDosParesCertificada.lean` in the same directory.
+
+## An arithmetic condition satisfied by 28
+
+If a prime prefix is triangular, its nonprime complement has at most one distinct odd prime divisor, and the complement is not divisible by 2^21, the only possible prime endpoints are 5 and 11. Their prime sums are 10 and 28. Only 28 is a three-way intersection. This extension uses published explicit estimates and finite computation. Its proof and reproduction instructions are in [DyadicPrimePowers.md](DyadicPrimePowers.md).
+The factorization and congruence reduction for every a ≥ 1 are checked in
+`OMA.S_mo_212985.TerminalPrimePower.terminal_two_pow_odd_prime_structure`.

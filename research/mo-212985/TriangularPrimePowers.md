@@ -40,3 +40,7 @@ An odd-only Eratosthenes sieve lists the 6,309,821 primes below 110,118,925. At 
 The last four values of $C(p)$ are each twice an odd integer greater than 1. Only the first row survives. The cumulative sum over the entire sieve is 336,819,549,016,546.
 
 Run `python3 prime_power_prefix_check.py` with Python 3.10 or later. The checker also verifies the six divisors and both logarithm bounds using rational arithmetic and $e<68/25$. A separate enumeration with the segmented primesieve library gave the same five rows and cumulative sum.
+
+## Verification in Lean
+
+The theorem `OMA.S_mo_212985.TerminalPrimePower.triangular_prime_power_iff` checks the entire classification for every prime endpoint. The corollary `triple_excludes_prime_power` applies it to the original three sums. For the two endpoints left by the Selberg and dyadic bounds, the kernel counts coprime factor pairs and corrects for higher prime powers to obtain the parity of the prime sums. Both sums are even while the required triangular values are odd. [Final Lean module](ClassificacaoDaPotenciaPrima.lean) · [Build instructions](README.md#an-unconditional-classification-checked-by-lean)
