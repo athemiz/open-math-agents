@@ -1,0 +1,296 @@
+Uma obstrução gaussiana para dois produtos de prefixos
+
+Seja p primo e T(i)=i(i+1)/2. Suponha uma segunda coincidência
+Y=P(p)=T(t)=C(b), e escreva U=P(b), Z=Y+U=T(b),
+W=T(p), V=W−Y=C(p), N=W−Z=V−U. Temos p>5b, t<b e b≥23.
+O objetivo aqui é excluir que YV e ZN sejam quadrados simultâneos
+em certas classes de p, sem restrição sobre a parte ímpar de p+1.
+
+Para p≡3 (mod 4), ambos os produtos são não quadrados. Com
+efeito p∤YZ, p|W, e os resíduos são −Y², −Z², respectivamente.
+Para p≡1 (mod 4) o argumento seguinte substitui este sinal local.
+
+1. Representações primitivas e orientação
+
+Suponha que S(W−S) seja quadrado para S=Y ou S=Z. Ponha
+d=mdc(S,W). Existem inteiros positivos coprimos a,b tais que
+
+    S=d a², W−S=d b², W/d=a²+b².
+
+De fato, depois de dividir S e W−S por d, os inteiros resultantes
+são coprimos e têm produto quadrado. Além disso v_p(W/d)=1 pois
+W=p(p+1)/2 e p∤S. Trabalhamos em ℤ[i], euclidiano pela norma
+(arredonde cada coordenada no quociente complexo). Fixe um dos
+primos gaussianos π de norma p. Exatamente um de a+i b e a−i b
+é divisível por π, pois o produto é múltiplo de p mas de valoração
+unitária em p. A imagem de i no corpo ℤ[i]/(π) é uma raiz ι de
+−1 módulo p; como p∤ab, a escolha sem conjugação vale se e só se
+a/b≡−ι (mod p).
+
+Multiplique o gaussiano escolhido por −i se a escolha foi a+i b,
+e por +i se foi a−i b. Isso coloca a coordenada grande e positiva
+no eixo real. O resultado ζ é b−i a ou b+i a e tem argumento
+
+    ε θ_S,   θ_S=arcsin √(S/W),   ε∈{−1,+1}.
+
+A igualdade de orientações para Y e Z equivale à igualdade, em
+F_p, das duas raízes a/b de −1 fornecidas pelas representações
+positivas. A conjugação simultânea de π e π̄ troca os dois sinais,
+de modo que igualdade ou oposição das orientações independe da
+escolha inicial de π. Para os índices em questão, S/W<1/20 e
+b>a. Uma troca das coordenadas mantendo a menor como positiva
+equivale às rotações e conjugações já tratadas.
+
+Escreva ζ=π γ, γ gaussiano inteiro, e ponha
+
+    K=∏_{ℓ≡1 (mod 4)} ℓ^{v_ℓ((p+1)/2)}.
+
+Então a norma de γ divide K. O quociente é (W/d)/p, um divisor
+de (p+1)/2. Este inteiro é ímpar pois p≡1 (mod 4). Um primo
+ℓ≡3 (mod 4) não divide a²+b² com mdc(a,b)=1, pela inexistência
+de raiz de −1 módulo ℓ. Isso deixa apenas o suporte de K.
+
+2. Limite explícito de separação
+
+Se ambos os produtos forem quadrados, θ_Y<θ_Z<π/8. Portanto
+a diferença de argumentos de ζ_Y e ζ_Z tem módulo exatamente
+θ_Z−θ_Y quando as orientações coincidem, ou θ_Z+θ_Y quando
+são opostas. Ambos os ângulos são positivos e menores que π/4.
+Os argumentos de γ_Y e γ_Z têm a mesma diferença, pois o fator
+π é comum. A parte imaginária do inteiro gaussiano
+γ_Z conjugado(γ_Y) é um inteiro não nulo. Logo
+
+    1/K ≤ 1/√(Norm(γ_Y) Norm(γ_Z)) ≤ S_±,
+
+onde + corresponde a orientações opostas, − a orientações iguais e
+
+    S_± = [√(Z(W−Y)) ± √(Y(W−Z))]/W.
+
+São os senos de θ_Z±θ_Y. Assim K<1/S_+ exclui os dois quadrados
+simultâneos, independentemente da orientação. Em particular basta
+
+    K ≤ √(W/Z)/2,
+
+pois S_+< 2√(Z/W). Isto inclui toda parte (p+1)/2 sem primos
+congruentes a 1 módulo 4. Em caso de orientações iguais há a
+condição mais forte, escrita sem diferença de radicais,
+
+    K ≥ 1/S_- = [√(Z(W−Y))+√(Y(W−Z))]/U.
+
+Na escala de uma coincidência grande, com L=log b, valem
+Y∼Z∼b²/2, W∼p²/2, p/b∼√L, U∼b²/(2L), pelas estimativas
+de somas de primos. As duas condições inferiores para K têm
+ordem √L/2 e 2L^(3/2), respectivamente. As desigualdades exatas
+acima servem sem essas aproximações.
+
+3. Um único primo dividido no quociente
+
+Se K=ℓ^e, e≥1, fixe π_ℓ=A+iB, A>B>0, de norma ℓ. O inteiro
+γ de cada representação é, salvo unidade, uma potência de
+π_ℓ ou de π̄_ℓ de expoente entre 0 e e. De fato, se os dois
+primos gaussianos dividissem γ, ℓ dividiria as duas coordenadas
+de ζ, contra a primitividade de a,b. As direções disponíveis,
+módulo π/2, são portanto m arg(π_ℓ), −e≤m≤e.
+
+Uma diferença não nula de direções no par Y,Z deve ter a
+forma k arg(π_ℓ), módulo π/2, com 1≤|k|≤2e. O menor seno
+de uma diferença reduzida possível admite o cálculo exato
+
+    s_e=min_{1≤k≤2e} min(|Re(π_ℓ^k)|,|Im(π_ℓ^k)|)/ℓ^(k/2).
+
+Cada termo é positivo. Uma potência com coordenada nula faria
+π_ℓ^k e π̄_ℓ^k associados, impossível pela fatoração única.
+Como os ângulos exigidos são menores que π/4, os dois quadrados
+implicam s_e≤S_± para a orientação correspondente. Basta
+s_e>S_+ para excluir os dois em qualquer orientação. O teste
+usa no máximo 2e potências gaussianas, com comparações exatas
+de inteiros e radicais. Para excluir um emparelhamento concreto
+pode-se testar igualdade ao seno exigido em vez do limite mínimo.
+
+No caso e=1, s_1=min(B/√ℓ,(A²−B²)/ℓ)≥1/√ℓ. Aqui o termo
+2AB/ℓ que viria de π_ℓ² é maior que B/√ℓ, e
+A²−B²≥A+B≥√ℓ. Logo, quando a parte de primos 1 módulo 4
+de (p+1)/2 é um primo ℓ, dois quadrados exigem
+
+    ℓ ≥ 1/S_±²,    em particular ℓ>W/(4Z).
+
+Um limite sem cálculo de ângulos para e geral é
+s_e≥ℓ^{−e+1/2}. Para k ímpar a coordenada menor não nula
+é pelo menos 1 e k≤2e−1. Para k=2m par, escreva
+π_ℓ^m=D+iE. Como DE≠0 e |D|≠|E|, cada coordenada de
+π_ℓ^{2m} tem módulo pelo menos √(D²+E²). Assim o seno
+normalizado é pelo menos ℓ^{−m/2}≥ℓ^{−e+1/2}.
+
+4. Aplicação adicional a p−1
+
+Como p é primo, C(p−1)=C(p)=V e T(p−1)=W−p. Ponha
+W_+=W, W_−=W−p. A seção 1 também se aplica a S(W_−−S)
+e então use K_−=2 vezes a parte dos primos 1 módulo 4 de
+(p−1)/2 (o fator 2 pode entrar no máximo uma vez em uma
+soma de quadrados coprimos). Ponha K_+=K. Os quatro produtos
+disponíveis são YV, Y(V−p), ZN, Z(N−p). Para uma escolha σ
+no índice t e τ no índice b, as quatro razões obedecem
+
+    Y/W_+ < Y/W_− < Z/W_+ < Z/W_− < 1/20.
+
+A desigualdade central equivale a U/Z>2/(p+1), e segue de
+U/Z=(b−t)(b+t+1)/(b(b+1))>(b−t)/b≥1/b. Assim os ângulos
+continuam distintos, inclusive após a escolha de orientações.
+Se os dois produtos escolhidos forem quadrados, repetindo o
+mesmo determinante obtemos
+
+    √(K_σ K_τ) ≥ 1/sin(θ_b ± θ_t),
+    θ_b=arcsin √(Z/W_τ), θ_t=arcsin √(Y/W_σ).
+
+Os argumentos ficam menores que π/8 porque
+Z/W_−=b(b+1)/(p(p−1))<(b+1)/(25b)<1/20.
+Em particular K_σ K_τ≤W_−/(4 Z) exclui a dupla. Quando
+σ≠τ, as partes ímpares dos limites gaussianos vêm de
+(p+1)/2 e (p−1)/2, que são coprimos.
+
+Esta obstrução dá condições necessárias para uma relação de
+quadratura entre produtos dos prefixos. A coincidência original
+não exige que esses produtos sejam quadrados.
+
+5. Extensão a uma classe quadrática comum arbitrária
+
+A condição análoga vale para a própria relação YV·ZN quadrado,
+permitindo que nenhum dos fatores seja quadrado. Seja D a parte
+livre de quadrados positiva comum a YV e ZN. Ponha S_t=Y e
+S_b=Z. Para i=t,b, use d_i=mdc(S_i,W) e escreva
+
+    S_i/d_i=A_i x_i²,  (W−S_i)/d_i=B_i y_i²,  A_i B_i=D,
+    q_i=W/(p d_i),  mdc(A_i x_i²,B_i y_i²)=1.
+
+A e B são os núcleos livres de quadrados dos dois inteiros
+coprimos. Em particular D é livre de quadrados e todos os
+numeradores e denominadores dos quocientes seguintes são
+unidades módulo p. Pois p∤S_i(W−S_i) e p∤d_i. Reduzindo
+
+    A_i x_i²+B_i y_i²=p q_i,
+
+encontramos (A_i x_i/y_i)²=−D em F_p. Isso força
+(−D/p)=1 e permite admitir p≡3 (mod 4) quando D≠1.
+
+Fixe uma raiz ζ_0 de −D módulo p e escolha ε_i para zerar
+A_i x_i+ε_i y_i ζ_0 módulo p. Em ℤ[√(−D)] defina
+
+    α_i=A_i x_i+ε_i y_i√(−D),   α_i conjugado(α_i)=A_i p q_i.
+
+O produto α_t conjugado(α_b) é nulo nas duas avaliações
+√(−D)↦ζ_0 e √(−D)↦−ζ_0 em F_p. A primeira avaliação anula
+α_t e a segunda anula o conjugado de α_b. Como p é ímpar e
+ζ_0≠0, coeficiente real e coeficiente de √(−D) são ambos
+divisíveis por p. Não se usa fatoração única nesta extensão.
+
+No plano complexo a parte real de α_i, dividida por seu
+módulo, vale √(S_i/W). Os argumentos são ε_i(π/2−θ_i), com
+θ_i=arcsin √(S_i/W). Portanto o módulo do seno da diferença
+é S_- se ε_t=ε_b, e S_+ se são opostos, com S_± da seção 2.
+São ambos não nulos, de modo que a parte imaginária do produto
+tem módulo pelo menos p√D. Comparar com o módulo do produto
+vezes o seno dá
+
+    √D ≤ S_± √(A_t A_b q_t q_b).
+
+Podemos também iniciar de B_i y_i+ε'_i x_i√(−D). Sua raiz
+local muda de sinal pois B_i y_i/x_i≡−A_i x_i/y_i (mod p),
+logo a escolha de orientação inverte ambos os sinais. Os
+argumentos agora têm módulo θ_i, e a comparação usa o mesmo
+S_±. Assim
+
+    √(q_t q_b) ≥ [√(D/min(A_t A_b,B_t B_b))]/S_± ≥ 1/S_±.
+
+A última passagem usa (A_t A_b)(B_t B_b)=D². A desigualdade
+mais fina ganha um fator √D se toda a parte quadrática D
+estiver do mesmo lado nas duas decomposições. Quando D=1
+recupera a cota principal da seção 2.
+
+Limite explícito para q_i. Ponha R=(p+1)/2 e defina
+
+    K_D = 2^min(v₂(R),e₂(D)) · ∏_{ℓ|R, ℓ∤2D, (−D/ℓ)=1} ℓ^{v_ℓ(R)},
+
+com e₂(D)=0 se D é par, e₂(D)=1 se D≡1 (mod 4), e₂(D)=2
+se D≡3 (mod 8), e₂(D)=+∞ se D≡7 (mod 8). Então q_i divide
+K_D. De fato, q_i=R/d_i e nenhum primo ℓ|D divide q_i,
+pois um dos dois termos da forma é zero módulo ℓ, e a
+coprimalidade dos termos impede que o outro seja zero.
+Um primo ímpar ℓ∤D que divide q_i fornece raiz de −D na
+mesma forma primitiva considerada módulo ℓ. Para D ímpar,
+soma par exige x_i,y_i ímpares; então o resíduo módulo 8
+é A_i+B_i≡A_i(1+D), fornecendo os limites declarados.
+O p externo à forma é ímpar.
+
+Concluímos que K_D≥1/S_± para qualquer classe comum, e
+vale a variante com o fator √(D/min(A_t A_b,B_t B_b)).
+Em particular, se os dois produtos têm a mesma parte livre
+de quadrados D então K_D>√(W/Z)/2. Para os prefixos reais
+isto implica p/b<2√(25/24) K_D e
+
+    log b < (25/6)K_D²+1,52,
+
+pelas §§24, 26 e 29 do relatório (p/b>√(Y/U),
+log b<Y/U+1,52 e b≥24). Isto dá horizonte efetivo para
+K_D fixado, ainda que o complemento de K_D em (p+1)/2 seja
+arbitrariamente grande. A mesma prova vale para os quatro
+produtos da seção 4. Basta trocar q_i por
+(p+σ_i)/(2·mdc(S_i,W_{σ_i})) e, na cota de cada q_i,
+usar R_i=(p+σ_i)/2.
+
+6. Uma fatoração unitária para os produtos dos prefixos deslocados
+
+Mesmo sem conhecer a classe comum D, é possível restringir uma
+igualdade entre as classes de V(V−p) e N(N−p). Cada produto
+é não quadrado. De fato, p∤VN e o mdc entre cada inteiro e
+ele próprio menos p é 1. Se o produto fosse quadrado, teríamos
+dois quadrados positivos de diferença p. Isso obrigaria
+V ou N a ser (p+1)²/4, abaixo da faixa real, pois
+N−p>9p²/20. Esta última cota segue de Z<p²/40 e p>5b≥115.
+
+Para classes iguais, cruze r=N(V−p), s=V(N−p), de forma que
+r−s=pU. Escreva r=g u², s=g v² com u,v positivos coprimos e
+g=mdc(r,s). Como p∤g, segue
+
+    g=mdc(U,V(V−p))=mdc(U,V) mdc(U,V−p).
+
+A igualdade usa que r,s são congruentes a V(V−p) módulo U
+e g divide U (por r−s=pU). A última fatoração usa
+mdc(V,V−p)=1. Agora p|(u−v)(u+v); além disso
+
+    0<u−v=pU/[√g(√r+√s)]<p,
+
+pois U<Z<p²/40 e √r+√s>9p²/10. Logo u+v=p k com k
+inteiro positivo. Denote d=u−v. Temos
+
+    U=g k d, mdc(k,d)|2,  9p/(10√g)<k<(p+1)/√g.
+
+A última desigualdade vem de √r+√s<2W. Note ainda k>5
+pois g≤U<p²/40. Isso força um divisor não trivial k de
+U/g quase unitário (a possível exceção é o fator 2) na
+janela exibida. Por exemplo, para g=1 o produto está excluído
+se U não tem divisor entre 0,9p e p+1.
+
+O caso em que U é semiprimo está todo excluído na faixa
+real, sem restringir a parte ímpar de p+1. Com L=log b,
+os dois fatores primos de U=hJ/2 estão em [b/(4L),2b]:
+cada um é h ou h/2, J ou J/2, e h≥b/(2L) pela cota inferior
+de P(b) da §20 e J≤2b. Eles são distintos porque h<b/2 e
+J/2>b/2. Também p<2b√L, pois p²/log p<t(t+1), p≤P(p)<b²
+e t<b. Se g=1, os divisores primos de U são menores que
+0,9p e U≥b²/(2L)>p+1. Se g é um dos dois primos, k>5
+obriga k a ser o outro, logo
+k√g≥(b/(4L))^(3/2)>p+1, outra contradição. As duas últimas
+comparações seguem de L>31, p+1<3b√L e e^(L/2)>24L².
+Este último limite decorre do sétimo termo da exponencial
+para L≥31. O caso g=U dá k=1, já excluído.
+
+Para p≡3 (mod 4), cada classe de YV,Y(V−p),ZN,Z(N−p) tem
+símbolo de Legendre −1. Os dois pares, de t e b, possuem
+dois elementos distintos cada, pois V(V−p),N(N−p) são
+não quadrados. Se as quatro classes gerassem espaço de
+dimensão apenas 2 sobre F₂, os dois pares coincidiriam
+como conjuntos (são as duas classes com símbolo −1),
+forçando [V(V−p)]=[N(N−p)]. Assim, qualquer exclusão pela
+janela unitária, inclusive U semiprimo, dá dimensão pelo
+menos 3 entre os produtos reais. O próprio W acrescenta
+uma dimensão por sua valoração unitária em p.

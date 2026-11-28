@@ -39,4 +39,6 @@ Each separate triple nevertheless has a rational translate with odd unit roots. 
 
 ## Varying the spacings
 
+The [full Lean proof](CasoEliptico967.lean) derives the contradiction for arbitrary rational input, including denominators divisible by 23. The [joint theorem](QuatroTriplasDoPrimo967.lean) also checks the four independent triples by integer identities.
+
 Keep \(G_1,G_2\) fixed and replace \(G_0\) by \(G_0\,967^{2n}\) for any integer \(n\ge0\). Recover the four offsets as \(0,4(G_0-G_1),4(G_0-G_2),4G_0\), using the new \(G_0\). Their ordering, the three odd prime supports, and all required residues modulo eight and 23 are preserved because \(967\equiv1\bmod23\). The obstruction holds throughout. The ratio \(G_0/G_1\) strictly increases, so these examples have distinct spacing ratios even up to rational square scaling. The example at \(n=0\) comes from the actual prime prefixes.

@@ -65,3 +65,5 @@ python -c "import sys,subprocess; subprocess.run([sys.executable,'squareclass_od
 ~~~
 
 Compare the parsed JSON with the published file. Run the independent \(M=3\) check with \(\texttt{node auditar_classes_M3.js}\).
+
+The elementary proof that either individual class is nontrivial also compiles in Lean. Its hypotheses are \(p+1=2^jM\), \(16M^2\le p+1\), \(5b<p\), and an odd signed index of absolute value at most \(b+1\). It rules out a rational square for that factor. [Individual square-class theorem](ClasseIndividualDosCentros.lean).
