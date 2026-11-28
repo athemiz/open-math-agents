@@ -1,0 +1,110 @@
+{
+  "start_inclusive": 201648873037097,
+  "end_inclusive": 201678873037097,
+  "verified_end_inclusive": 201678873037097,
+  "complete": true,
+  "prime_count": 910815110,
+  "first_prime": 201648873037097,
+  "last_prime": 201678873037087,
+  "P_start_minus_one": "626931566870117875357616295",
+  "P_at_verified_end": "627115245372838337261172863",
+  "lower_anchor": 36001000000000,
+  "P_lower_anchor": "21104433629804421107097516",
+  "pi_lower_anchor": 1192918054745,
+  "first_B": 36001000000003,
+  "P_first_B": "21104433629804421107097516",
+  "last_B": 36006270511247,
+  "P_last_B": "21110512691717467785294241",
+  "pi_last_B": 1193086900526,
+  "C_last_B_minus_last_Y": 9847465536024,
+  "upper_batch_width": 100000000,
+  "lower_batch_width": 100000000,
+  "triangular_minimum": {
+    "distance": 16695,
+    "witnesses": [
+      {
+        "p": 201669179174993,
+        "Y": "627055890117659754969442960",
+        "P_B": "21108548255068778206247289",
+        "T": {
+          "previous_index": 35413440672084,
+          "upper_index": 35413440672085,
+          "previous_value": "627055890117624341528787570",
+          "upper_value": "627055890117659754969459655",
+          "Y_minus_previous": 35413440655390,
+          "upper_minus_Y": 16695,
+          "distance": 16695
+        },
+        "C": {
+          "previous_index": 36004567442831,
+          "upper_index": 36004567442832,
+          "previous_value": "627055890117632231304121407",
+          "upper_value": "627055890117668235871564239",
+          "Y_minus_previous": 27523665321553,
+          "upper_minus_Y": 8480902121279,
+          "distance": 8480902121279
+        },
+        "max_distance": 8480902121279
+      }
+    ]
+  },
+  "nonprime_minimum": {
+    "distance": 9885,
+    "witnesses": [
+      {
+        "p": 201668069645293,
+        "Y": "627049096557327330865394879",
+        "P_B": "21108323477362517780485037",
+        "T": {
+          "previous_index": 35413248835917,
+          "upper_index": 35413248835918,
+          "previous_value": "627049096557306084419033403",
+          "upper_value": "627049096557341497667869321",
+          "Y_minus_previous": 21246446361476,
+          "upper_minus_Y": 14166802474442,
+          "distance": 14166802474442
+        },
+        "C": {
+          "previous_index": 36004372513200,
+          "upper_index": 36004372513201,
+          "previous_value": "627049096557291326492891563",
+          "upper_value": "627049096557327330865404764",
+          "Y_minus_previous": 36004372503316,
+          "upper_minus_Y": 9885,
+          "distance": 9885
+        },
+        "max_distance": 14166802474442
+      }
+    ]
+  },
+  "joint_minimum": {
+    "distance": 355448157,
+    "witnesses": [
+      {
+        "p": 201675410559013,
+        "Y": "627094044632643045721191634",
+        "P_B": "21109811032469759885116190",
+        "T": {
+          "previous_index": 35414518057785,
+          "upper_index": 35414518057786,
+          "previous_value": "627094044632607631558582005",
+          "upper_value": "627094044632643046076639791",
+          "Y_minus_previous": 35414162609629,
+          "upper_minus_Y": 355448157,
+          "distance": 355448157
+        },
+        "C": {
+          "previous_index": 36005662212077,
+          "upper_index": 36005662212078,
+          "previous_value": "627094044632643045408316813",
+          "upper_value": "627094044632679051070528891",
+          "Y_minus_previous": 312874821,
+          "upper_minus_Y": 36005349337257,
+          "distance": 312874821
+        },
+        "max_distance": 355448157
+      }
+    ]
+  },
+  "elapsed_seconds": 40.0549247
+}

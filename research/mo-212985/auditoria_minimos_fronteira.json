@@ -1,0 +1,85 @@
+{
+  "start_inclusive": 201648873037097,
+  "target_end_inclusive": 201678873037097,
+  "verified_end_inclusive": 201678873037097,
+  "complete": true,
+  "P_start_minus_one": "626931566870117875357616295",
+  "pi_start_minus_one": 6320491489766,
+  "P_at_verified_end": "627115245372838337261172863",
+  "pi_at_verified_end": 6321402304876,
+  "primes_in_interval": 910815110,
+  "first_prime": 201648873037097,
+  "last_prime": 201678873037087,
+  "lower_anchor": 36001000000000,
+  "P_lower_anchor": "21104433629804421107097516",
+  "pi_lower_anchor": 1192918054745,
+  "last_C_right_index": 36006270511247,
+  "P_last_C_right_index": "21110512691717467785294241",
+  "pi_last_C_right_index": 1193086900526,
+  "upper_sieve_batch_width": 137000003,
+  "lower_sieve_batch_width": 53000011,
+  "minimum_triangular_distance": {
+    "value": 16695,
+    "frequency": 1,
+    "witnesses": [
+      {
+        "prime": 201669179174993,
+        "prime_index": 6321107992037,
+        "prime_prefix": "627055890117659754969442960",
+        "T_floor_index": 35413440672084,
+        "Y_minus_T_floor": 35413440655390,
+        "T_next_minus_Y": 16695,
+        "C_floor_index": 36004567442831,
+        "C_next_index": 36004567442832,
+        "Y_minus_C_floor": 27523665321553,
+        "C_next_minus_Y": 8480902121279,
+        "distance_to_T": 16695,
+        "distance_to_C": 8480902121279,
+        "maximum_distance": 8480902121279
+      }
+    ]
+  },
+  "minimum_nonprime_distance": {
+    "value": 9885,
+    "frequency": 1,
+    "witnesses": [
+      {
+        "prime": 201668069645293,
+        "prime_index": 6321074305288,
+        "prime_prefix": "627049096557327330865394879",
+        "T_floor_index": 35413248835917,
+        "Y_minus_T_floor": 21246446361476,
+        "T_next_minus_Y": 14166802474442,
+        "C_floor_index": 36004372513200,
+        "C_next_index": 36004372513201,
+        "Y_minus_C_floor": 36004372503316,
+        "C_next_minus_Y": 9885,
+        "distance_to_T": 14166802474442,
+        "distance_to_C": 9885,
+        "maximum_distance": 14166802474442
+      }
+    ]
+  },
+  "minimum_maximum_distance": {
+    "value": 355448157,
+    "frequency": 1,
+    "witnesses": [
+      {
+        "prime": 201675410559013,
+        "prime_index": 6321297182699,
+        "prime_prefix": "627094044632643045721191634",
+        "T_floor_index": 35414518057785,
+        "Y_minus_T_floor": 35414162609629,
+        "T_next_minus_Y": 355448157,
+        "C_floor_index": 36005662212077,
+        "C_next_index": 36005662212078,
+        "Y_minus_C_floor": 312874821,
+        "C_next_minus_Y": 36005349337257,
+        "distance_to_T": 355448157,
+        "distance_to_C": 312874821,
+        "maximum_distance": 355448157
+      }
+    ]
+  },
+  "elapsed_seconds": 60.7717291
+}

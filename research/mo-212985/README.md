@@ -230,3 +230,7 @@ For each fixed 0 < δ < 1/5, apart from a proportion O(X⁻ᶜ) of starting prim
 At a possible later match with canonical lower cutoff B, holding the upper prime sum fixed and moving the lower cutoff by at most 18,600,000 integers in either direction gives only one triangular value, T(B), with the possible additional value T(B+1) when B+1 is prime. A separate divisibility restriction excludes a lower prime sum that is a prime power dividing the preceding upper prime sum. [Fixed upper sum](NearbyMixedCutoffs.md) · [Cofactors and Lean certificate](AnteriorCofactors.md).
 
 A uniform bound for the multiplicity of each squarefree part also gives lower bounds for the number of distinct classes in both sequences. [Multiplicity estimates and rational exponent checks](MultiplicityOfPrimePrefixSquareclasses.md).
+
+## Minimum simultaneous distance in the last two search intervals
+
+For every one of the 910,815,110 prime sums in the interval, at least one of its distances to the triangular and positive-nonprime prefix sums is at least 355,448,157. The unique minimum of the larger of the two distances occurs at prime 201,675,410,559,013. Its prime sum is 355,448,157 below the nearest triangular number and 312,874,821 above the nearest nonprime sum. [Exact minima, witnesses and reproduction](margem_inteira_da_fronteira.md).
