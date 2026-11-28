@@ -1,5 +1,7 @@
 # Continuous computation through 36 trillion nonprime endpoints
 
+A later computation covers another billion lower endpoints and then tests the next 303,607,101 prime sums. The updated inclusive upper bound on the common value is 626,992,790,417,932,180,626,012,992. The Lean certificate reaches 103,572,246,995,362. [Extended finite search](RationalCrossings.md) · [Lean certificate](HundredTrillion.md)
+
 For every integer value $1\le Y\le626{,}896{,}719{,}621{,}498{,}971{,}437{,}630{,}595$, the only common value of the triangular, prime-prefix and positive-nonprime-prefix sums is 28. Here 1 counts as a nonprime. This is a finite computation. The companion Lean theorem covers all values through 8,729,068,693,022. [Combined computational record](cobertura_36t.json), [Lean certificate](CertificadoDezesseis.lean)
 
 Let $C(b)=b(b+1)/2-P(b)$, where $P(b)$ sums all primes through $b$. The record has a gap-free list of search intervals beginning at zero. In the entire range there are 21 distinct positive values $C(b)$ equal to a triangular number. For each, the record gives the last term of the first prime prefix reaching the value, together with its distances to the two enclosing prime prefixes. Only the row for 28 has zero upper distance. The three witnesses are $t=7$, $b=9$, $p=11$. The known positive pairs begin with $C(1)=1$ and $C(9)=28$. [Intervals and all 21 pairs](cobertura_36t.json)

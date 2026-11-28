@@ -1,0 +1,170 @@
+{
+  "start_exclusive": 36000000000000,
+  "end_inclusive": 36001000000000,
+  "prime_sum_at_end": "21104433629804421107097516",
+  "prime_count_at_end": 1192918054745,
+  "nonprime_sum_at_end": "626931566870213579392902484",
+  "previous_record": "cobertura_36t.json",
+  "python_crossings": {
+    "start_exclusive": 36000000000000,
+    "end_inclusive": 36001000000000,
+    "start_sum": "21103280378519028562369405",
+    "start_count": 1192886020432,
+    "end_sum": "21104433629804421107097516",
+    "end_count": 1192918054745,
+    "end_nonprime_sum": "626931566870213579392902484",
+    "first_cycle": 601831772078,
+    "cycles": 16157498,
+    "min_index_denominator": 222431,
+    "min_count": 1,
+    "min_example": {
+      "cycle": 601836835626,
+      "h": 591059223370,
+      "b_num": 8007585706819818907,
+      "b_den": 222431,
+      "y_num": "31016600147582824526561954920462611658",
+      "y_den": 49475549761
+    },
+    "retained_through": 32,
+    "small_denominators": []
+  },
+  "go_crossings": {
+    "start_exclusive": 36000000000000,
+    "end_inclusive": 36001000000000,
+    "primes_in_interval": 32034313,
+    "prime_preceding_start": 35999999999989,
+    "prime_following_end": 36001000000013,
+    "prime_count_at_end": 1192918054745,
+    "prime_sum_at_end": "21104433629804421107097516",
+    "levels": 16157498,
+    "first_level": 601831772078,
+    "last_level": 601847929575,
+    "gaps_by_number_of_levels": {
+      "0": 17818098,
+      "1": 12496534,
+      "2": 1522913,
+      "3": 174632,
+      "4": 19718,
+      "5": 2169,
+      "6": 228,
+      "7": 19,
+      "8": 3
+    },
+    "minimum_b_denominator": 222431,
+    "minimum_b_denominator_frequency": 1,
+    "minimum_b_denominator_witnesses": [
+      {
+        "level": 601836835626,
+        "h": 591059223370,
+        "r": 36000313386187,
+        "s": 36000313386293,
+        "pi_r": 1192896058996,
+        "P_r": "21103641768396021939537125",
+        "b_numerator": "8007585706819818907",
+        "b_denominator": 222431,
+        "Y": "31016600147582824526561954920462611658/49475549761",
+        "Y_denominator": "49475549761"
+      }
+    ],
+    "b_denominator_counts_at_most_1_1e6_1e7_1e8": [
+      0,
+      16,
+      176,
+      1674
+    ]
+  },
+  "gap_scan": {
+    "start_exclusive": 36000000000000,
+    "end_inclusive": 36001000000000,
+    "radius": 0,
+    "primes_in_interval": 32034313,
+    "nonprime_sum_at_end": "626931566870213579392902484",
+    "hits": []
+  },
+  "boundaries": {
+    "start_exclusive": 36000000000000,
+    "end_inclusive": 36001000000000,
+    "anchors": [
+      {
+        "n": 36000000000000,
+        "prime_sum": "21103280378519028562369405",
+        "prime_count": 1192886020432,
+        "nonprime_sum": "626896719621498971437630595",
+        "triangular_state": {
+          "index": 35408945751646,
+          "excess": "23388991099886"
+        }
+      },
+      {
+        "n": 36001000000000,
+        "prime_sum": "21104433629804421107097516",
+        "prime_count": 1192918054745,
+        "nonprime_sum": "626931566870213579392902484",
+        "triangular_state": {
+          "index": 35409929874831,
+          "excess": "28605235674212"
+        }
+      }
+    ],
+    "primes_in_interval": 32034313,
+    "prime_sum_in_interval": "1153251285392544728111",
+    "prime_sum_algorithms": [
+      "Deleglise-Rivat",
+      "Lagarias-Miller-Odlyzko"
+    ],
+    "prime_count_algorithms": [
+      "Deleglise-Rivat",
+      "Gourdon"
+    ],
+    "gap_scan": "auditoria_lacunas_36t_mais_1bi.json",
+    "gap_scan_sha256": "2adce2b2cd3b694cd7b3d22f31f6819261fdad0c0c49af29858910cf0e28aea2",
+    "radius": 0,
+    "triangular_hits": [],
+    "prime_bracket": {
+      "target": "626931566870213579392902484",
+      "preceding_index": 201648873037096,
+      "preceding_prime_count": 6320491489766,
+      "preceding_prime_sum": "626931566870117875357616295",
+      "first_prime_above": 201648873037097,
+      "first_prime_count_above": 6320491489767,
+      "first_prime_sum_above": "626931566870319524230653392",
+      "distance_below": "95704035286189",
+      "distance_above": "105944837750908",
+      "preceding_prime": 201648873037049
+    },
+    "gap_scan_c_sha256": "b0b07815f09c9b1120b2dff75cc03af392fe73094157cb4d63f86de557868b85",
+    "gap_scan_dll_sha256": "c2b6d62ad638dd7d28430f7411443c560a1e2ff88a63aef8166a3bd3acd0e2b9"
+  },
+  "upper_prime_scan": {
+    "start_inclusive": 201648873037097,
+    "target_end_inclusive": 201658873037097,
+    "verified_end_inclusive": 201658873037097,
+    "complete": true,
+    "anchor_index": 201648873037096,
+    "anchor_prime_sum": "626931566870117875357616295",
+    "anchor_prime_count": 6320491489766,
+    "anchor_triangular_ceiling": 35409929874828,
+    "anchor_triangular_slack": 18079481335911,
+    "first_prime_in_interval": 201648873037097,
+    "first_prime_sum_in_interval": "626931566870319524230653392",
+    "last_prime_in_interval": 201658873037093,
+    "prime_sum_at_end": "626992790417932180626012992",
+    "prime_count_at_end": 6320795096867,
+    "primes_in_interval": 303607101,
+    "triangular_ceiling_at_end": 35411658826379,
+    "triangular_slack_at_end": 18393036526018,
+    "triangular_advances_of_five": 92691055,
+    "triangular_advances_of_six": 210916046,
+    "other_triangular_advances": 0,
+    "triangular_hits": []
+  },
+  "independent_upper_prime_scan": {
+    "end_inclusive": 201658873037097,
+    "primes_examined": 303607101,
+    "start_exclusive": 201648873037096,
+    "sum_at_end": "626992790417932180626012992",
+    "sum_at_start": "626931566870117875357616295",
+    "triangular_prime_sums": []
+  },
+  "max_common_value_checked": "626992790417932180626012992"
+}

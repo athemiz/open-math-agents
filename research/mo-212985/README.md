@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only value at most 8,729,068,693,022** shared by the three prefix sums. The bound includes the final value. The witness is the sum of the integers through 7, the positive nonprimes through 9, and the primes through 11. Uniqueness above the bound remains open. [Problem statement](https://lefttosolve.com/p/mo-212985)
+Lean proves that **28 is the only value at most 103,572,246,995,362** shared by the three prefix sums. The bound includes the final value. The witness is the sum of the integers through 7, the positive nonprimes through 9, and the primes through 11. Two independent finite computations extend uniqueness through **626,992,790,417,932,180,626,012,992**. Unrestricted uniqueness remains open. [Extended finite search](RationalCrossings.md) and [Lean certificate](HundredTrillion.md). [Problem statement](https://lefttosolve.com/p/mo-212985)
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -10,7 +10,7 @@ The extended theorem `OMA.S_mo_212985.BitSieve.Certified.Eight.closed_range` che
 
 The theorem `OMA.S_mo_212985.BitSieve.Certified.Sixteen.closed_range` checks the prime prefix through 16,777,216. Its extension from 8,388,608 adds 513,708 primes. The kernel checks the packed prime gaps against the segmented sieve and checks the square-residue filters against exact square testing. A separate import proves that the intersection of the three official sets with this closed range is precisely the singleton containing 28.
 
-The [independent direct search](ContinuousCoverage.md) covers all common values through 626,896,719,621,498,971,437,630,595. Its combined record includes all 21 triangular nonprime-prefix candidates, with the prime prefixes bracketing each value.
+The earlier [direct search](ContinuousCoverage.md) covers all common values through 626,896,719,621,498,971,437,630,595. Its combined record includes all 21 triangular nonprime-prefix candidates, with the prime prefixes bracketing each value.
 
 ## Reproduce
 
@@ -196,3 +196,11 @@ At the prime endpoint 967, Lean verifies all four individually soluble triples a
 If a further coincidence exists with natural logarithm of its last prime at least 10^36, two explicitly constructed rational points on its quartic elliptic curve must be independent modulo torsion. The Jacobian of its genus-five curve must have rational rank at least six. The proof uses an unconditional height bound and the different rates at which the two points approach the origin on the real elliptic curve. [Mathematical proof](TwoIndependentQuarticPoints.md).
 
 For any further coincidence, two adjacent prime prefix sums multiplied by the same nonprime prefix have distinct square classes. Two products formed by shifting the lower indices by one also have independent classes. The real angles of two primitive norm representations give a further necessary condition for products of complementary prefixes to have the same square class. [Adjacent prefixes](centros_separados_pelo_primo.md) · [Angle and divisor conditions](angulo_gaussiano_dos_produtos_dos_prefixos.txt). The individual nontriviality theorem for signed indices also has a [Lean proof](ClasseIndividualDosCentros.lean).
+
+## Exact divisor tests and a further 303,607,101 prime prefixes
+
+At the actual prime 34,059,983 the candidate index difference divides twice the lower prime sum, satisfies the parity and size requirements, and passes the quartic congruence modulo the terminal prime. Both original equalities fail. Lean verifies the two prefix sums, both strict brackets, and the failure modulo the square of the prime. [Exact test and counterexample](TerminalGapFilter.md).
+
+For every prime at least 2^23, the divisor test modulo the square of the last prime is equivalent to a genuine coincidence. A first-power test also suffices when the reconstructed lower endpoint lies in a certified window. Both implications are checked in Lean. For unbounded primes there are constructed inputs with errors o(B) that preserve the two true cutoff indices while passing the first-power test one step outside its symmetric window. [Squared-modulus theorem](ExatidaoDaLacuna.lean) · [First-power window, its proof and limitations](FirstPowerWindow.md).
+
+For an integral target, rationality of the difference of the two real inverse triangular indices is equivalent to both lower prefix conditions. In the next billion lower endpoints above 36 trillion, the corresponding increasing function crosses 16,157,498 integer levels, all at nonintegral heights. Starting at the first prime sum above this interval, two sieves checked another 303,607,101 prime sums and found none triangular. The common value 28 is unique through **626,992,790,417,932,180,626,012,992** inclusive by finite computation. The Lean certificate of bounded uniqueness reaches 103,572,246,995,362. [Derivation, data and reproduction](RationalCrossings.md) · [Lean rationality equivalence](FaseDosDoisRadicais.lean).

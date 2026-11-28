@@ -49,7 +49,7 @@ Toda janela de comprimento ρ na circunferência é visitada
 pelos primeiros O(1/ρ) deslocamentos dessa rotação, uniformemente
 na origem. Com efeito, √2−1=[0;2,2,…]; denominadores consecutivos
 dos convergentes têm razão no máximo 3. Escolha um convergente
-c/q com q entre 8/ρ e 24/ρ. Os primeiros q pontos de jc/q
+c/q com q entre 12/ρ e 36/ρ. Os primeiros q pontos de jc/q
 constituem a malha de passo 1/q. Os de j(√2−1) diferem dela por
 menos de 1/q e por isso encontram até o terço médio da janela
 de comprimento ρ. Essa prova dá a mesma conclusão para o passo
