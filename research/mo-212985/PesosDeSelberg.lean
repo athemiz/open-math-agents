@@ -134,9 +134,9 @@ private theorem main_bound : sieveMain support weight ≤ (1157 / 100 : ℚ) := 
   have hscaled : (scaledTotal : ℚ) ≤ 1157000000 := by exact_mod_cast scaled_bound
   linarith only [hsum, hscaled]
 
-/-- A certified Selberg upper bound for the prime prefix sum above `2^23`. -/
-theorem prime_sum_bound_two_pow_23 (p : ℕ) (hp : 2 ^ 23 ≤ p) :
-    18 * Progress.primes (p : ℤ) ≤ (p : ℤ) ^ 2 := by
+private theorem prime_sum_majorant (p : ℕ) :
+    (Progress.primes (p : ℤ) : ℚ) ≤
+      500500 + ((4 / 35 : ℚ) * (1157 / 100) / 25) * (p : ℚ)^2 + 20808 * (p : ℚ) := by
   have hdisc (l : ℕ) (hl : 0 < l) := wheel_discrepancy_sum p l hl
   have hSieve := prime_sum_le_weighted_sieve p 1000 support weight 5 (by decide)
     (by decide +kernel) (by decide) (by decide)
@@ -145,9 +145,11 @@ theorem prime_sum_bound_two_pow_23 (p : ℕ) (hp : 2 ^ 23 ≤ p) :
   rw [norm_exact] at hSieve
   have hmain := mul_le_mul_of_nonneg_left main_bound
     (show (0 : ℚ) ≤ (4 / 35 : ℚ) * (p : ℚ)^2 by positivity)
-  have hmajorant : (Progress.primes (p : ℤ) : ℚ) ≤
-      500500 + ((4 / 35 : ℚ) * (1157 / 100) / 25) * (p : ℚ)^2 + 20808 * (p : ℚ) := by
-    nlinarith only [hSieve, hmain]
+  nlinarith only [hSieve, hmain]
+
+/-- A certified Selberg upper bound for the prime prefix sum above `2^23`. -/
+theorem prime_sum_bound_two_pow_23 (p : ℕ) (hp : 2 ^ 23 ≤ p) :
+    18 * Progress.primes (p : ℤ) ≤ (p : ℤ) ^ 2 := by
   have hpN : 8388608 ≤ p := by simpa using hp
   have hpQ : (8388608 : ℚ) ≤ (p : ℚ) := by exact_mod_cast hpN
   have hp₀ : (0 : ℚ) ≤ p := Nat.cast_nonneg _
@@ -159,10 +161,28 @@ theorem prime_sum_bound_two_pow_23 (p : ℕ) (hp : 2 ^ 23 ≤ p) :
   have hcoeff : (500500 : ℚ) / 8388608^2 + (4 / 35) * (1157 / 100) / 25 +
       20808 / 8388608 ≤ 1 / 18 := by norm_num
   have hfinal : (18 : ℚ) * (Progress.primes (p : ℤ) : ℚ) ≤ (p : ℚ)^2 := by
-    nlinarith only [hmajorant, hconstant, hlinear,
+    nlinarith only [prime_sum_majorant p, hconstant, hlinear,
+      mul_le_mul_of_nonneg_right hcoeff (sq_nonneg (p : ℚ))]
+  exact_mod_cast hfinal
+
+/-- The same weights give a bound from four million with coefficient `5/86`. -/
+theorem prime_sum_bound_four_million (p : ℕ) (hp : 4000000 ≤ p) :
+    86 * Progress.primes (p : ℤ) ≤ 5 * (p : ℤ) ^ 2 := by
+  have hpQ : (4000000 : ℚ) ≤ (p : ℚ) := by exact_mod_cast hp
+  have hp₀ : (0 : ℚ) ≤ p := Nat.cast_nonneg _
+  have hsq := mul_le_mul hpQ hpQ (by norm_num) hp₀
+  have hconstant : (500500 : ℚ) ≤ (500500 / (4000000 : ℚ)^2) * (p : ℚ)^2 := by
+    nlinarith only [hsq]
+  have hlinear : (20808 : ℚ) * (p : ℚ) ≤ (20808 / 4000000 : ℚ) * (p : ℚ)^2 := by
+    nlinarith only [mul_le_mul_of_nonneg_left hpQ hp₀]
+  have hcoeff : (500500 : ℚ) / 4000000^2 + (4 / 35) * (1157 / 100) / 25 +
+      20808 / 4000000 ≤ 5 / 86 := by norm_num
+  have hfinal : (86 : ℚ) * (Progress.primes (p : ℤ) : ℚ) ≤ 5 * (p : ℚ)^2 := by
+    nlinarith only [prime_sum_majorant p, hconstant, hlinear,
       mul_le_mul_of_nonneg_right hcoeff (sq_nonneg (p : ℚ))]
   exact_mod_cast hfinal
 
 end OMA.S_mo_212985.TerminalBound
 
 #print axioms OMA.S_mo_212985.TerminalBound.prime_sum_bound_two_pow_23
+#print axioms OMA.S_mo_212985.TerminalBound.prime_sum_bound_four_million

@@ -156,3 +156,15 @@ done
 python3 "$study/gerar_certificado_por_lacunas.py" "$stage/CertificadoDezesseis.lean"
 cmp "$stage/CertificadoDezesseis.lean" "$study/CertificadoDezesseis.lean"
 ```
+
+## The minimum cofactor checked in Lean
+
+Lean classifies every common value whose normalized product leaves a cofactor at most 37 after division by any power of a prime. The endpoints are exactly t=7, b=9, p=11, and the factorization is 646 = 19 × 34. Thus the global minimum of the cofactor is exactly 34. The theorem uses the original three prefix-sum definitions. The kernel checks the small value range through 8,729,068,693,022, a weighted sieve for larger endpoints, the normalization by the gcd of the odd centers, and the finite set of surviving factor shapes. The proof requires no external numerical data or prime-sum estimates from the literature. [The formal classification](ClassificacaoDoCofatorMinimo.lean)
+
+To reproduce after building the larger kernel certificate, compile the updated PesosDeSelberg module and then run
+
+```bash
+for module in FatoresPrimitivos ParteLivreDoProduto EnumeraCofatorMinimo GeometriaDoCofatorMinimo ClassificacaoDoCofatorMinimo VerificarMenorCofator; do
+  lake env lean -j 4 -R "$study" -o "$lib/$module.olean" "$study/$module.lean" || exit 1
+done
+```
