@@ -238,3 +238,7 @@ For every one of the 910,815,110 prime sums in the interval, at least one of its
 ## An unconditional counting bound for three-way coincidences
 
 For a common positive value s, count its terminal prime once. In a dyadic range of terminal primes [X,2X], the count is O(X^(2/3) exp(−0.001 V)), where V=(log X)^(3/5)/(log log X)^(1/5). In particular, the sum of s^(−1/3) over all three-way coincidences converges. The argument applies even beyond every finite search interval; isolated coincidences are compatible with this estimate. [Proof and analytic inputs](ThreeWayCurvatureBound.md) · [Exact verification of the exponent choices](check_three_sequence_exponents.py).
+
+## Changing both indices near an exact intersection
+
+At any potential further intersection, none of the 118 adjacent triangular indices at distance 1 through 59 can give a triangular mixed sum at any lower cutoff within 2,300,000 integers. Two implementations independently enumerate the corresponding rectangles at ten known triangular prime sums. A separate proof shows why simultaneous proportional reduction of the three endpoints, including substitution of the ordinal of the terminal prime, cannot descend to a smaller positive coincidence. [The integer exclusion and its Lean proof](TwoIndexTriangularWindow.md) · [Proportional scaling of the actual prefixes](DescidaProporcionalDosPrefixos.md).
