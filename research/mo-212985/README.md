@@ -38,3 +38,23 @@ To regenerate the numerical certificate, run
 python3 "$study/gerar_janela_lean.py" "$stage/CertificadoQuatro.lean" --end 4194304 --block 2048 --reverse
 cmp "$stage/CertificadoQuatro.lean" "$study/CertificadoQuatro.lean"
 ```
+
+## Divisibility at the last prime
+
+Let P(p) be the sum of primes through p. Choose A and B as the first endpoints where the triangular sum and the positive nonprime sum, respectively, reach or exceed P(p). Denote their combined excess by R. The theorem `terminal_test_at_prime` proves for every prime p that p divides R exactly when R is zero, p is 2, or p is 13. At 2, 11 and 13 the excess is respectively 4, 0 and 13. The theorem `exact_iff_hits` shows that a zero excess gives an exact match in both other sequences.
+
+The theorem `terminal_primes` proves that the original conjecture is equivalent to 2, 11 and 13 being the only primes dividing their own excess. Excluding another zero in the unverified range remains open. These two terminal-prime theorems are in the namespace `OMA.S_mo_212985.TerminalRemainder`.
+
+For p greater than 2000, the two excesses sum to less than p. To prove this bound, a wheel modulo 2310 bounds the prime sum by 27n²/250 for n at least 1000. For smaller p the kernel checks a finite certificate. Each terminal-prime theorem uses only `propext`, `Classical.choice`, and `Quot.sound`.
+
+There is also an exact test when P(p) is already known to equal the triangular number T(t). For the same B above, the nonprime sum equals P(p) exactly when 2P(B) is congruent to (B−t)² modulo 2t+1. The proof uses B at most 2t and checks the specific residue given by B−t. See `OMA.S_mo_212985.PrescribedRoot.prescribed_root_at_prime`.
+
+To reproduce, run the following after the environment setup and compilation of `BaseDaProva` above.
+
+```bash
+for module in DoisQuadradosPorPrimo CorteDoFatorMaior CotaFinaDaRoda \
+              RestoNoUltimoPrimo RestosPequenos PrimosDoResto RaizPrescrita
+do
+    lake env lean -j 4 -R "$study" -o "$lib/$module.olean" "$study/$module.lean" || exit 1
+done
+```
