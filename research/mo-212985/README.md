@@ -220,3 +220,13 @@ The prime step from 501 to 568 supplies an integral obstruction which congruence
 At a potential triple hit, if the preceding discriminants have the same squarefree part, their common part restricts the prime factors of the lower prime sum. In particular this sum cannot be a prime power in this case above the verified range. Two triple hits must be separated by at least (2−o(1))√log p prime indices. Two partitions of a 910,815,110-prime interval checked every pair of upper discriminants at distances through 100. All 91,081,505,950 pairs had different squarefree parts. [Equal classes at a single step](EqualClassesBeforeTheJump.md) · [Spacing and moving cutoffs](DistinctSquareclassesOfConsecutivePrefixes.md) · [Finite comparison](NearbyPrimePrefixPairs.md).
 
 Two independent prime-prefix scans extend continuous uniqueness through 627,115,245,372,838,337,261,172,863 inclusive. Lean separately classifies the five positive triangular prime prefixes through 103,572,246,995,362. [Verified endpoints and reproduction](UpperPrimeSearchContinuation.md).
+
+## Blocks of primes and changes of the lower cutoff
+
+Among 910,815,110 successive primes, each series of discriminants has different squarefree parts in all 91,081,505,950 pairs within 100 steps. The second scanner follows the least nonprime cutoff at every step. It added 168,845,781 lower primes. [Lower scan, both partitions and controls](NearbyLowerCutoffPairs.md) · [Upper scan](NearbyPrimePrefixPairs.md).
+
+For each fixed 0 < δ < 1/5, apart from a proportion O(X⁻ᶜ) of starting primes between X and 2X (for some c > 0), any two distinct upper prime indices among the next ⌊X^δ⌋ steps yield disjoint sets of squarefree parts, even when the two lower cutoffs can be chosen independently from the whole block. For the upper prime sum alone one may take any δ < 1/4. [Proof for polynomial-length blocks](PolynomialPrimeBlocks.md).
+
+At a possible later match with canonical lower cutoff B, holding the upper prime sum fixed and moving the lower cutoff by at most 18,600,000 integers in either direction gives only one triangular value, T(B), with the possible additional value T(B+1) when B+1 is prime. A separate divisibility restriction excludes a lower prime sum that is a prime power dividing the preceding upper prime sum. [Fixed upper sum](NearbyMixedCutoffs.md) · [Cofactors and Lean certificate](AnteriorCofactors.md).
+
+A uniform bound for the multiplicity of each squarefree part also gives lower bounds for the number of distinct classes in both sequences. [Multiplicity estimates and rational exponent checks](MultiplicityOfPrimePrefixSquareclasses.md).

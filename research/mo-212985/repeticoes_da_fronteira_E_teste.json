@@ -1,0 +1,78 @@
+[
+  {
+    "start": 2,
+    "end": 25,
+    "primes": 9,
+    "pairs": 30,
+    "first_B": 4,
+    "last_B": 18,
+    "added_lower_primes": 7,
+    "collisions": [
+      {
+        "left_prime": 3,
+        "right_prime": 11,
+        "left_B": 4,
+        "right_B": 9,
+        "distance": 3,
+        "lower_primes_between": 2,
+        "squarefree_class": 1,
+        "root_half_gap": 5,
+        "crosses_proof_block": true
+      }
+    ]
+  },
+  {
+    "start": 100,
+    "end": 253,
+    "primes": 29,
+    "pairs": 406,
+    "first_B": 56,
+    "last_B": 124,
+    "added_lower_primes": 14,
+    "collisions": [
+      {
+        "left_prime": 101,
+        "right_prime": 251,
+        "left_B": 56,
+        "right_B": 124,
+        "distance": 28,
+        "lower_primes_between": 14,
+        "squarefree_class": 73,
+        "root_half_gap": 8,
+        "crosses_proof_block": true
+      }
+    ]
+  },
+  {
+    "start": 850,
+    "end": 1150,
+    "primes": 43,
+    "pairs": 438,
+    "first_B": 371,
+    "last_B": 488,
+    "added_lower_primes": 20,
+    "collisions": [
+      {
+        "left_prime": 967,
+        "right_prime": 983,
+        "left_B": 414,
+        "right_B": 423,
+        "distance": 3,
+        "lower_primes_between": 2,
+        "squarefree_class": 1,
+        "root_half_gap": 9,
+        "crosses_proof_block": true
+      }
+    ]
+  },
+  {
+    "start": 40000,
+    "end": 41600,
+    "primes": 146,
+    "pairs": 9550,
+    "first_B": 13350,
+    "last_B": 13835,
+    "added_lower_primes": 50,
+    "collisions": []
+  }
+]
