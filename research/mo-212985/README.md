@@ -97,3 +97,18 @@ For indices p ≥ 1000, the theorem `OMA.S_mo_212985.TerminalPrimePower.terminal
 ```bash
 lake env lean -j 4 -R "$study" -o "$lib/RazoesDaPotenciaPrima.olean" "$study/RazoesDaPotenciaPrima.lean"
 ```
+
+
+## Classification of triangular prime sums with a prime-power complement
+
+The only prime endpoint with both properties is 5, where P(5) = T(4) = 10 and C(5) = 5. Consecutive nonprime prefixes at 4 and 6 rule out 10 in the original conjecture. The proof combines an explicit bound due to Axler with a short reproducible sieve. [Proof and finite certificate](TriangularPrimePowers.md)
+
+Lean independently restricts every prime endpoint above 2^23 satisfying these properties to 35,872,267 and 235,357,947,067, with prime base 3 and p = 5t + 2. The exact classification in the linked note covers these two endpoints as well. To reproduce this formal reduction, compile the previously listed certificates including CertificadoQuatro, CotaFinaDaRoda and RazoesDaPotenciaPrima, then run
+
+```bash
+for module in CotaPonderadaDosPrimos DiscrepanciaDaRoda MajoranteDosPrimos PesosDeSelberg CotaDiadicaDosPrimos RamosFinitosDaPotenciaPrima DoisExtremosDaPotenciaPrima; do
+  lake env lean -j 4 -R "$study" -o "$lib/$module.olean" "$study/$module.lean" || exit 1
+done
+```
+
+The final theorem is `OMA.S_mo_212985.TerminalPrimePower.terminal_prime_power_two_endpoints`. Its only axioms are `propext`, `Classical.choice`, and `Quot.sound`. The table of 221 integer Selberg weights can be reproduced with `python3 gerar_pesos_de_selberg.py --check`.
