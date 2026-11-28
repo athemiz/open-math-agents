@@ -1,12 +1,16 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only value at most 2,280,311,678,414** shared by the three prefix sums. The bound includes the final value. The witness is the sum of the integers through 7, the positive nonprimes through 9, and the primes through 11. Uniqueness above the bound remains open. [Problem statement](https://lefttosolve.com/p/mo-212985)
+Lean proves that **28 is the only value at most 8,729,068,693,022** shared by the three prefix sums. The bound includes the final value. The witness is the sum of the integers through 7, the positive nonprimes through 9, and the primes through 11. Uniqueness above the bound remains open. [Problem statement](https://lefttosolve.com/p/mo-212985)
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
 `VerifiedRange.lean` contains the earlier bounded proof, the witness, and the reduction `OMA.S_mo_212985.Progress.remaining_after_window`. The bit-sieve modules reuse these results.
 
 The extended theorem `OMA.S_mo_212985.BitSieve.Certified.Eight.closed_range` checks a further 2,048 blocks, through the prime prefix at 8,388,608. Its endpoint sum is 2,280,311,678,414. The extension contains 268,216 primes and no new triangular prime-prefix sums. The kernel reports only `propext`, `Classical.choice`, and `Quot.sound`. A separate import checked the equality of the bounded three-way intersection with the singleton containing 28.
+
+The theorem `OMA.S_mo_212985.BitSieve.Certified.Sixteen.closed_range` checks the prime prefix through 16,777,216. Its extension from 8,388,608 adds 513,708 primes. The kernel checks the packed prime gaps against the segmented sieve and checks the square-residue filters against exact square testing. A separate import proves that the intersection of the three official sets with this closed range is precisely the singleton containing 28.
+
+The [independent direct search](ContinuousCoverage.md) covers all common values through 626,896,719,621,498,971,437,630,595. Its combined record includes all 21 triangular nonprime-prefix candidates, with the prime prefixes bracketing each value.
 
 ## Reproduce
 
@@ -132,3 +136,23 @@ To reproduce the squarefree mask, run `python3 gerar_mascara_quadrados.py 485137
 If a prime prefix is triangular, its nonprime complement has at most one distinct odd prime divisor, and the complement is not divisible by 2^21, the only possible prime endpoints are 5 and 11. Their prime sums are 10 and 28. Only 28 is a three-way intersection. This extension uses published explicit estimates and finite computation. Its proof and reproduction instructions are in [DyadicPrimePowers.md](DyadicPrimePowers.md).
 The factorization and congruence reduction for every a ≥ 1 are checked in
 `OMA.S_mo_212985.TerminalPrimePower.terminal_two_pow_odd_prime_structure`.
+
+## A restriction on the sizes of the prime-power factors
+
+For a triple at endpoints `(t,b,p)`, put `g=gcd(2t+1,2b+1,2p+1)` and `Q=P(b)C(p)/g^4`. At 28, Q is 646, and removing its largest prime-power divisor leaves 34. At any other coincidence, removing the entire power of any one prime must leave more than 100,000. Two independent finite enumerations verify this exclusion at all heights. They use explicit bounds for prime sums. [Proof and reproducible computations](PrimitiveCofactor.md)
+
+The cofactor is also at least `Q^(5/12)/512` for every prime. The proof combines the spacing of rational numbers with the relative sizes of the four integer factors. [Uniform prime-power bound](PrimePowerShare.md)
+
+A separate estimate shows how closely a fixed polynomial in the three endpoints can approach zero. For a polynomial of degree d, its absolute value is at least a positive constant times `(b/log b)^d` in every sufficiently large solution. The order is attained by `(b-t)^d`. [Proof with an explicit uniform threshold](PolynomialSeparation.md)
+
+## Reproduce the larger kernel certificate
+
+After compiling the preceding modules through CertificadoOito, SegmentosDaMascara and CotaPonderadaDosPrimos, compile the following modules in sequence. The final line verifies equality with the singleton in a separate import.
+
+```bash
+for module in PrefixosPorLacunas QuadradosPorRestos CertificadoDezesseis ConferirCertificadoDezesseis; do
+  lake env lean -j 4 -R "$study" -o "$lib/$module.olean" "$study/$module.lean" || exit 1
+done
+python3 "$study/gerar_certificado_por_lacunas.py" "$stage/CertificadoDezesseis.lean"
+cmp "$stage/CertificadoDezesseis.lean" "$study/CertificadoDezesseis.lean"
+```

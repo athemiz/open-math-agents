@@ -1,0 +1,33 @@
+{
+  "start_exclusive": 32000000000000,
+  "end_inclusive": 33000000000000,
+  "primes_in_interval": 32141648758,
+  "prime_count_at_end": 1096644814079,
+  "prime_sum_at_end": "17783026006154162251344348",
+  "nonprime_sum_at_end": "526716973993862337748655652",
+  "first_prime_above": 184578511895039,
+  "preceding_prime_sum": "526716973993808567249649819",
+  "first_prime_sum_above": "526716973993993145761544858",
+  "minimum_k": 5801540318797,
+  "parts": [
+    {
+      "start_exclusive": 32000000000000,
+      "end_inclusive": 33000000000000,
+      "width": 2048,
+      "workers": 2,
+      "primes_in_interval": 32141648758,
+      "nonprime_sum_at_end": "526716973993862337748655652",
+      "rejected_blocks": 488275223,
+      "inspected_blocks": 6027,
+      "hits": []
+    }
+  ],
+  "minimum_t": 32456647208049,
+  "minimum_j": 31903355185922,
+  "hits": [],
+  "triple_hits": [],
+  "prime_gap_check": {
+    "primes_visited": 32141648758,
+    "hits": []
+  }
+}

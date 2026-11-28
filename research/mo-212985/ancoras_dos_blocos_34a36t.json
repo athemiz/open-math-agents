@@ -1,0 +1,59 @@
+{
+  "start": {
+    "endpoint": 33000000000000,
+    "prime_count": 1096644814079,
+    "prime_sum": "17783026006154162251344348",
+    "nonprime_sum": "526716973993862337748655652",
+    "upper_triangular_index": 32456647208049,
+    "triangular_residual": 31363920141573
+  },
+  "prime_sum_algorithms": [
+    "Deleglise-Rivat",
+    "Lagarias-Miller-Odlyzko"
+  ],
+  "prime_count_algorithms": [
+    "Deleglise-Rivat",
+    "Gourdon"
+  ],
+  "intervals": [
+    {
+      "block_report": "cobertura_34t_blocos.json",
+      "start_exclusive": 33000000000000,
+      "primes_in_interval": 32110430766,
+      "end": {
+        "endpoint": 34000000000000,
+        "prime_count": 1128755244845,
+        "prime_sum": "18858722862783881111039044",
+        "nonprime_sum": "559141277137233118888960956",
+        "upper_triangular_index": 33440731963796,
+        "triangular_residual": 7340804385750
+      }
+    },
+    {
+      "block_report": "cobertura_35t_blocos.json",
+      "start_exclusive": 34000000000000,
+      "primes_in_interval": 32080116680,
+      "end": {
+        "endpoint": 35000000000000,
+        "prime_count": 1160835361525,
+        "prime_sum": "19965484399501314392586070",
+        "nonprime_sum": "592534515600516185607413930",
+        "upper_triangular_index": 34424831607446,
+        "triangular_residual": 7602929711251
+      }
+    },
+    {
+      "block_report": "cobertura_36t_blocos.json",
+      "start_exclusive": 35000000000000,
+      "primes_in_interval": 32050658907,
+      "end": {
+        "endpoint": 36000000000000,
+        "prime_count": 1192886020432,
+        "prime_sum": "21103280378519028562369405",
+        "nonprime_sum": "626896719621498971437630595",
+        "upper_triangular_index": 35408945751646,
+        "triangular_residual": 23388991099886
+      }
+    }
+  ]
+}

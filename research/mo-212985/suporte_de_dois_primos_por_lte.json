@@ -1,0 +1,20 @@
+{
+  "cutoff": 100000,
+  "counts": {
+    "odd_primes": 9591,
+    "ordered_shapes_after_geometry": 21,
+    "after_lower_bound_on_r": 4
+  },
+  "max_m": 46,
+  "wieferich": [
+    [
+      1093,
+      1194649
+    ],
+    [
+      3511,
+      12327121
+    ]
+  ],
+  "survivors": []
+}

@@ -1,0 +1,157 @@
+{
+  "verifier": "auditar_cofator_da_forma_primitiva.py",
+  "verifier_sha256": "2877fdb33c8e8152b5bbef0b2fb36d5e26c14d133a4a1f4fc1e881acd83b5f35",
+  "method": "Enumeration by unit positions at a prime, followed by integer tests and directed rational intervals",
+  "hypotheses": "Sections 20, 24, 26 and 162 of resultado-parcial.txt",
+  "python_dependency": "Python 3.9 or later, standard library only",
+  "runs": [
+    {
+      "limit": 1000,
+      "b_floor": 33000000000000,
+      "geometry_and_cofactor_count": 168,
+      "rough_delta_count": 1,
+      "exact_delta_count": 1,
+      "gap_scale": 1000000000000,
+      "smallest_certified_gap_scaled": 1435612075983,
+      "coarse_scale_survivors": [],
+      "final_scale_survivors": [],
+      "comparison": {
+        "reference_count": 2,
+        "additional_rough_forms": [],
+        "reference_forms_excluded_before_rough_delta": [
+          {
+            "h": 1,
+            "J": 194,
+            "D": 579,
+            "E": 772,
+            "reason": "delta_nonpositive",
+            "K": 37249,
+            "K_squared_minus_16hJDE": 37249,
+            "g_min": 338461538462
+          }
+        ]
+      }
+    },
+    {
+      "limit": 10000,
+      "b_floor": 33000000000000,
+      "geometry_and_cofactor_count": 5353,
+      "rough_delta_count": 106,
+      "exact_delta_count": 98,
+      "gap_scale": 1000000000000,
+      "smallest_certified_gap_scaled": 1029868059,
+      "coarse_scale_survivors": [],
+      "final_scale_survivors": [],
+      "comparison": {
+        "reference_count": 108,
+        "additional_rough_forms": [],
+        "reference_forms_excluded_before_rough_delta": [
+          {
+            "h": 1,
+            "J": 194,
+            "D": 579,
+            "E": 772,
+            "reason": "delta_nonpositive",
+            "K": 37249,
+            "K_squared_minus_16hJDE": 37249,
+            "g_min": 338461538462
+          },
+          {
+            "h": 1,
+            "J": 674,
+            "D": 4038,
+            "E": 4711,
+            "reason": "delta_nonpositive",
+            "K": 452929,
+            "K_squared_minus_16hJDE": 452929,
+            "g_min": 97777777778
+          }
+        ]
+      }
+    },
+    {
+      "limit": 100000,
+      "b_floor": 33000000000000,
+      "geometry_and_cofactor_count": 116315,
+      "rough_delta_count": 1599,
+      "exact_delta_count": 1443,
+      "gap_scale": 1000000000000,
+      "smallest_certified_gap_scaled": 21721540,
+      "coarse_scale_survivors": [
+        {
+          "h": 1,
+          "J": 298,
+          "D": 1156,
+          "E": 1453,
+          "cofactor": 86122,
+          "prime": 1453,
+          "exponent": 1,
+          "rough": true,
+          "exact": true,
+          "delta_status": "admissible",
+          "scale_possible": false,
+          "coarse_possible": true,
+          "coarse_gap_scaled": -80181624,
+          "scale_gap_scaled": 260657423
+        }
+      ],
+      "final_scale_survivors": [],
+      "comparison": {
+        "reference_count": 1604,
+        "additional_rough_forms": [],
+        "reference_forms_excluded_before_rough_delta": [
+          {
+            "h": 1,
+            "J": 194,
+            "D": 579,
+            "E": 772,
+            "reason": "delta_nonpositive",
+            "K": 37249,
+            "K_squared_minus_16hJDE": 37249,
+            "g_min": 338461538462
+          },
+          {
+            "h": 1,
+            "J": 322,
+            "D": 1284,
+            "E": 1605,
+            "reason": "delta_nonpositive",
+            "K": 103041,
+            "K_squared_minus_16hJDE": 103041,
+            "g_min": 204334365326
+          },
+          {
+            "h": 1,
+            "J": 674,
+            "D": 4038,
+            "E": 4711,
+            "reason": "delta_nonpositive",
+            "K": 452929,
+            "K_squared_minus_16hJDE": 452929,
+            "g_min": 97777777778
+          },
+          {
+            "h": 1,
+            "J": 1154,
+            "D": 9224,
+            "E": 10377,
+            "reason": "delta_nonpositive",
+            "K": 1329409,
+            "K_squared_minus_16hJDE": 1329409,
+            "g_min": 57142857143
+          },
+          {
+            "h": 1,
+            "J": 2114,
+            "D": 23243,
+            "E": 25356,
+            "reason": "delta_nonpositive",
+            "K": 4464769,
+            "K_squared_minus_16hJDE": 4464769,
+            "g_min": 31205673759
+          }
+        ]
+      }
+    }
+  ]
+}

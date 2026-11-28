@@ -1,0 +1,258 @@
+Exclusão efetiva do suporte comum {2,ℓ}
+
+Em toda solução positiva Y=T(t)=P(p)=C(b), o produto
+P(b)C(p) tem pelo menos dois fatores primos ímpares distintos.
+A demonstração reúne a cobertura integral até b=33·10^12,
+uma enumeração exata de 9 591 primos ímpares ℓ até 100 000,
+cotas explícitas para os demais e a busca publicada de
+Dorais e Klyve para primos de Wieferich na base 2.
+
+1. Redução e cotas comuns
+
+Para b≤33·10^12, a cobertura acumulada no relatório, estendida
+em cobertura_33t.json, dá apenas Y=28. Nesse caso P(b)=17 e
+C(p)=38=2·19. Suponha agora b maior e escreva U=P(b), V=C(p),
+s=Y/U e r=V/Y. Se os fatores primos de UV pertencem a {2,ℓ},
+os quatro inteiros
+
+    h₀=b−t, J₀=b+t+1, D₀=p−t, E₀=p+t+1
+
+têm esse mesmo suporte, pois h₀J₀=2U, D₀E₀=2V. Divida todos
+pelo seu mdc ímpar g e chame os resultados h,J,D,E. Escreva
+R=J/h, A=(J−h)²−g^(−2) e δ=r−s. Nas seções 24 e 26 do
+relatório, s>29 e 0<δ<0,52 log s. Pela identidade
+p(p+1)/(b(b+1))=s(1+δ/(1+s)), temos √s<p/b<2√s.
+Como E₀/J₀<p/b e R>4s, obtemos
+
+    h<J<D<E,  E−D=J−h,  E/J<√R,  E/D<3/2,
+    29<s=A/(4hJ)<R/4,  r=4DE/A,  0<δ<0,52 log s.
+
+Em particular R>116. Para E/D<3/2, temos p>b√s>5b, logo
+D₀>4b, J₀≤2b e E₀−D₀<J₀. Todos os logaritmos sem base
+são naturais. Como J²−2hJ≤A≤J², segue
+
+    16hDE=A²/J+4hAδ,       |16hDE−J³|≤3hJ² log R.       (1)
+
+A cota inferior 16DE/J²≥R−4 e a superior R+3 log R dão
+
+    √R/8 ≤ D/J < E/J ≤ √R/4+1.
+
+De fato, resolvendo E−D≤J e aplicando as cotas para DE,
+D/J≥√(R−4)/4−1/2 e E/J≤√(R+3 log R+4)/4+1/2. Use
+√(R−4)≥√R−1 e 3 log R≤4√R para R≥116. Para qualquer das
+duas parcelas superiores, chamada L, a diferença |L²−DE|
+é ≤EJ. Portanto
+
+    |16hL²/J³−1| ≤ 4/√R+(16+3 log R)/R < 7/√R.         (2)
+
+Na última desigualdade, (16+3 log R)/√R decresce e é menor
+que 3 em R=116, pois log 116<5 e √116>31/3. A razão entre
+as duas parcelas superiores difere de 1 por no máximo 8/√R
+em qualquer orientação.
+
+Defina Bℓ=2^v₂(ℓ²−1) e Wℓ=ℓ^vℓ(2^(ℓ−1)−1). Para n≥1, o
+levantamento de expoente dá partes 2-primárias de ℓ^n±1
+no máximo Bℓn e partes ℓ-primárias de 2^n±1 no máximo Wℓn.
+Para a primeira cota, use ℓ^n±1 | ℓ^(2n)−1. Para a segunda,
+use 2^n±1 | 2^(2n)−1. Se a ordem m de 2 módulo ℓ divide 2n,
+temos vℓ(2^m−1)=vℓ(2^(ℓ−1)−1) e LTE acrescenta vℓ(n).
+Se m não divide 2n, vℓ(2^(2n)−1)=0. Temos
+Bℓ≤2(ℓ+1)<3ℓ e Wℓ≤2^(ℓ−1).
+
+Cada um dos pares (h,J) e (D,E) tem exatamente uma parcela
+ímpar. Se ambas as ímpares excedem 1, são divisíveis por ℓ.
+Módulo ℓ e por primitividade, as duas pares são potências
+de 2. Assim no caso puro as quatro parcelas são duas
+potências de 2 e duas de ℓ, permitindo a unidade entre estas.
+Seja Δℓ a diferença dos expoentes de ℓ e Δ₂ a diferença dos
+de 2. As menores potências dessas bases são respectivamente
+≤WℓΔ₂ e ≤BℓΔℓ. Isso segue agrupando as duas potências de cada
+base na igualdade h+E=J+D e tomando a valoração exata.
+
+Se uma parcela é mista, h=1 e as outras são ℓ^a, 2^u e
+2^vℓ^w com a,u,v,w positivos. A segunda parcela par deve ser
+pura módulo ℓ. Pela mesma igualdade,
+
+    2^min(u,v)≤Bℓa,       ℓ^min(a,w)≤Wℓu.
+
+Se J é misto, a>w e u>v, então J≤BℓWℓau. Se J=2^u e u≤v,
+temos J≤Bℓa. Se J=2^u, u>v e w≤a, a parcela mista superior
+é ≤BℓWℓau. Se J=2^u, u>v e w>a, a parcela ímpar superior
+é ≤Wℓu. Logo em todos os casos mistos J≤BℓWℓau.
+
+Em ambas as classes E/h<R^(3/2), logo R>ℓ^(2/3), por uma
+potência de ℓ no caso misto ou pela razão das potências de
+ℓ no puro. As diferenças de expoentes no caso puro e os
+expoentes a,u no misto são ≤(3/2)log₂R. Além disso vale
+a≤(3/2)log R/log ℓ. Daí
+
+    R ≤ J ≤ (9/4)BℓWℓ(log₂R)² ≤ 27ℓ·2^ℓ(log R)².
+
+Para cada ℓ fixo, isso limita também a escala g, pois a
+seção 24 dá log b<s+1,52<R/4+1,52 e g≤b. Para ℓ≥10^5,
+temos log R<ℓ. Com efeito, exp(y)/y² cresce para y>2 e
+em y=ℓ a última desigualdade falha, pois
+
+    exp((1−log 2)ℓ) > (0,3ℓ)^4/24 > 27ℓ³.
+
+2. Ramos mistos para todo ℓ≥10^15
+
+Nesta seção 16hL²/J³ e a razão entre as duas parcelas
+superiores ficam entre 0,99 e 1,01, pois R>ℓ^(2/3).
+Também log ℓ>30.
+
+2.1. Parcela J=2^u. As parcelas superiores são L=ℓ^a
+e W=Xℓ^w, X=2^v. Temos X/ℓ^k=W/L em (0,99,1,01), em
+que k=a−w≥1 porque X≥2. Se u≤v, J≤Bℓa<3ℓa e
+ℓ^a<J^(3/2)<(3ℓa)^(3/2). Para a≥2 isso é impossível,
+pois já falha em a=2 para ℓ>216 e ℓ^a/a^(3/2) cresce
+com a. Assim u>v. A igualdade dá X=2^v₂(ℓ^a±1), logo
+
+    X≤Bℓa < 4,5ℓ²/log ℓ < 0,15ℓ².
+
+Concluímos k=1. Temos J−1=ℓ^w|X−ℓ| e, de L≥J^(3/2)/8,
+J≤4ℓ^(2(w+1)/3). Para w≥3, estas cotas exigem
+ℓ^((w−2)/3)<4, impossível. Restam dois casos.
+
+Se w=1 e a=2, W<L dá X=2^v₂(ℓ²+1)=2, impossível pela
+razão W/L. Se W>L, então X=Bℓ. Um de ℓ−1,ℓ+1 tem parte
+2-primária X/2 e seu cofator ímpar (ℓ±1)/(X/2) está em
+(1,9,2,1), também impossível.
+
+Se w=2 e a=3, X é a parte 2-primária de ℓ−1 ou de ℓ+1,
+conforme o sinal, pois a é ímpar. Seu cofator está em
+(0,98,1,03), logo vale 1. Assim |X−ℓ|=1 e J=ℓ²+1. Isso
+contradiz J ser uma potência de 2 maior que 2 e congruente
+a 2 módulo 8.
+
+2.2. Parcela J=Xℓ^w, X=2^v. Temos L=ℓ^a superior, a>w e
+u>v. Pelo levantamento exato em 2, X=2^v₂(ℓ^a±1), logo
+X<4,5ℓ²/log ℓ. Defina N=2a−3w. Por (2),
+
+    0,99 < 16ℓ^N/X³ < 1,01,
+    0 < |X³−16ℓ^N| < 120ℓ^N/√J,   se N≥1.             (3)
+
+A primeira desigualdade força N≥1. Para N<0, a razão é
+≤2/ℓ. Para N=0, é 2 se X=2 e ≤1/4 se X≥4. Também
+X³<0,004ℓ⁶, logo N≤5. O erro inteiro da segunda desigualdade
+é não nulo porque ℓ divide 16ℓ^N e não divide X³. Se w≥11,
+seria <120/√ℓ<1. Então w≤10 e a≤17. Assim X≤51ℓ, o que
+exclui N≥4, pois 16ℓ⁴>1,01·(51ℓ)³.
+
+Para N=3, (3) dá 2,5<X/ℓ<2,6. Por LTE, a hipótese a≤17
+implica X=η·2^v₂(ℓ±1) com η∈{1,2,4,8,16}. Aqui a par
+e sinal + daria X=2 e já está excluído. O cofator ímpar
+m de ℓ±1 satisfaz m<9 e η/m=X/(ℓ±1)∈(2,49,2,61).
+Nenhum m∈{1,3,5,7} e η nessa lista dá tal razão.
+
+Para N=1,2, (3) dá 2ℓ^(N/3)<X<3ℓ^(N/3). O erro inteiro
+fica menor que 120ℓ^(5N/6−w/2). Para N=1, w≥2 é impossível,
+pois 120^6<10^15. Para N=2, w≥4 é impossível pela mesma
+cota. Como N e w têm a mesma paridade, w=N e a=2w.
+
+Escreva a outra parcela superior como L+σ(J−1), σ∈{−1,1}.
+Dividir (1) por ℓ^(3w) dá
+
+    |X³−16ℓ^w−16σX| ≤ 3X² log J/ℓ^w+16/ℓ^w
+       < 27ℓ^(−w/3)(log 3+(4w/3)log ℓ)+16/ℓ^w.         (4)
+
+O último membro decresce para ℓ≥10^15. Em ℓ=10^15, use
+log 3<2 e log ℓ<36 para ver que vale menos que 1 para w=1,2.
+O inteiro à esquerda é zero. Módulo X, isso exigiria
+X|16ℓ^w, impossível pois X é potência de 2 e excede 16.
+
+3. Ramos mistos para ℓ≥10^5 e Wℓ=ℓ
+
+Agora J=R≤(27/2)ℓ²(log R)²/log ℓ. Em R=ℓ³, esta cota
+falha pois (243/2)log ℓ<ℓ para ℓ≥10^5. Basta verificar
+em 10^5 com log(10^5)<12 e usar o crescimento de ℓ/log ℓ.
+Por monotonicidade de R/(log R)², temos R<ℓ³. Assim a≤4
+e u<9 log ℓ<ℓ. A desigualdade ℓ^min(a,w)≤ℓu implica
+min(a,w)=1. Se w≥2, teríamos a=1 e J=2^u, pois J misto
+exigiria a>w. Mas as parcelas superiores seriam ℓ e
+2^vℓ^w, contrariando E/D<3/2. Portanto w=1.
+
+Os limites por posição de J na seção 1 dão J≤Bℓaℓ<12ℓ²,
+logo E<J^(3/2)<42ℓ³ e a≤3.
+
+3.1. Parcela J=2^u. Aqui a≥2 por E/D<3/2. Se u≤v,
+J≤Bℓa<9ℓ implica ℓ²≤E<J^(3/2)<27ℓ^(3/2), impossível.
+Assim u>v e X=2^v≤Bℓa<9ℓ. Se a=3, a razão de Xℓ para ℓ^a
+é menor que 9/ℓ<2/3. Se a=2 e Xℓ<ℓ², então X=2 pela
+valoração de ℓ²+1. Se a=2 e Xℓ>ℓ², então X=Bℓ e
+ℓ<X<(3/2)ℓ. O cofator ímpar (ℓ±1)/(X/2) teria de estar
+entre 1 e 3, impossível.
+
+3.2. Parcela J=Xℓ, X=2^v. Então a=2 ou 3. Para a=3,
+X=2^v₂(ℓ³±1)≤ℓ+1 e 16ℓ⁶/J³≥16(ℓ/(ℓ+1))³>10,
+incompatível com (2). Para a=2, de J≥2ℓ temos 7/√J<0,02.
+Logo 2ℓ^(1/3)<X<3ℓ^(1/3) por (2), e vale (4) com w=1.
+Seu lado direito decresce para ℓ≥10^5. Em ℓ=10^5, use
+ℓ^(1/3)>46, log ℓ<12 e log 3<2 para obter a cota
+27·18/46+16/10^5<16. Todos os termos do inteiro na esquerda
+de (4) são múltiplos de 16, pois X é potência de 2 maior
+que 16. Assim o inteiro vale zero. Então X|16ℓ, impossível.
+
+4. Ramos puros
+
+4.1. Parcela h ímpar, ℓ≥10^5. A menor potência de 2 é J,
+então R≤J≤BℓΔℓ≤4ℓ log R/log ℓ. Comparando em R=8ℓ e
+usando a monotonicidade de R/log R, obtemos R<8ℓ. Assim
+Δℓ<(3/2)logℓ(8ℓ)<2 e Δℓ=1. Logo J≤Bℓ<3ℓ e
+E<J√R<3ℓ√(8ℓ)<ℓ². Portanto as duas potências de ℓ são
+1 e ℓ, e h=1. Se W é a potência superior de 2, por (2)
+o quociente 16W²/J³ é uma potência de 2 no intervalo
+(1/2,3/2), pois R>ℓ^(2/3). Daí 16W²=J³. Mas
+
+    |16DE−J³|=16W(J−1)=4J^(3/2)(J−1)>3J² log J
+
+para J≥128, em contradição com (1). Para a última desigualdade,
+a função √J/log J cresce nessa região, assim como 1−1/J.
+No extremo use log 128<5 e √128>11.
+
+4.2. Parcela h par, ℓ≥10^5 e Wℓ=ℓ. As parcelas ímpares
+são J e L=Jℓ^k com k≥1. Como L≤E<J√R, temos R>ℓ².
+Contudo, R≤J≤ℓΔ₂≤6(ℓ+1)log R. Isso falha em R=ℓ²,
+pois 12(ℓ+1)log ℓ<ℓ² para ℓ≥10^5. A contradição segue
+da monotonicidade de R/log R.
+
+4.3. Parcela h par, ℓ≥10^15. Escreva J=ℓ^a e L=ℓ^(a+k)
+com k≥1. De ℓ^k<√R e log R<ℓ, temos k<ℓ/(2 log ℓ).
+Pelo levantamento, h≤Bℓk<3ℓ²/(2 log ℓ), então
+16h<0,8ℓ². Como 16h/ℓ^(a−2k) está entre 0,99 e 1,01
+por (2), e h≥2, segue a−2k=1. Em particular h<ℓ/15.
+Divida (1) por L² e escreva a outra parcela superior
+como L+σ(J−h). Obtemos
+
+    |16h−ℓ+16σh(J−h)/L|≤3hℓ^(−2k) log R.
+
+Para k≥2, o membro direito e a parcela cruzada somam em
+módulo menos que ℓ^(2−2k)/5+(16/15)ℓ^(1−k)<1, o que
+contradiz 16h−ℓ ser um inteiro não nulo. Portanto k=1 e
+a=3. Agora log R≤3 log ℓ, logo o membro direito é menor
+que (3/5)log ℓ/ℓ<0,01. A parcela positiva 16h(J−h)/L
+difere de 1 por menos de 0,02, pois 16h/ℓ∈(0,99,1,01) e
+h/ℓ³<1/(15ℓ²). Assim 16h−ℓ=−σ. As partes 2-primárias
+de ℓ−1 e ℓ+1 são então 16h e 2. Nenhuma vale h, pois
+h>0,99ℓ/16>2. Com k=1, a igualdade das quatro parcelas
+exige h=2^v₂(ℓ−1) ou h=2^v₂(ℓ+1), um absurdo.
+
+5. Cobertura final dos primos ℓ
+
+A enumeração exata em suporte_de_dois_primos_por_lte.py
+e suporte_de_dois_primos_por_lte.json exclui os 9 591 primos
+ímpares até 100 000. Reproduza com
+
+    python outputs/suporte_de_dois_primos_por_lte.py --limit 100000
+
+O valor Wℓ=ℓ equivale a ℓ não ser Wieferich na base 2.
+Dorais e Klyve encontraram apenas ℓ=1093,3511 com Wℓ>ℓ
+entre todos os primos ℓ<6,7·10^15, incluindo a faixa
+100 000<ℓ<10^15. Ambos os primos excepcionais já estão na
+enumeração local. Para ℓ≥10^15 valem as cotas sem hipótese
+sobre Wℓ. Isso cobre todos os primos ímpares.
+
+François G. Dorais e Dominic Klyve, A Wieferich Prime Search
+up to 6.7 × 10^15, Journal of Integer Sequences 14 (2011),
+art. 11.9.2, resumo e seções 5 e 6.
+https://cs.uwaterloo.ca/journals/JIS/VOL14/Klyve/klyve3.pdf
