@@ -75,3 +75,25 @@ After building `CotaFinaDaRoda` in the preceding instructions, run
 ```bash
 lake env lean -j 4 -R "$study" -o "$lib/PostoDosPrefixos.olean" "$study/PostoDosPrefixos.lean"
 ```
+
+
+## Prime powers at the last prime
+
+Write T for triangular sums, P for prime-prefix sums, and C for positive nonprime-prefix sums including 1. Suppose P(p) = T(t) with t positive. If 5t+3 ≤ p, the complementary sum C(p) cannot be a power of a prime. Every such triangular prime prefix automatically satisfies the separation when p ≥ 2^201. These statements concern an infinite range of indices.
+
+The factorization 2C(p) = (p−t)(p+t+1) is the central step. The factors have opposite parity. Under the separation hypothesis their ratio lies strictly between 1 and 3/2, an interval that rules out a prime power for half their product. The large-index theorem derives the separation from Mathlib's explicit Chebyshev bound for the prime-counting function.
+
+The theorem is `OMA.S_mo_212985.TerminalPrimePower.nonprime_prefix_not_isPrimePow_large`. After compiling `BaseDaProva` above, run
+
+```bash
+lake env lean -j 4 -R "$study" -o "$lib/PotenciaPrimaNoUltimoPrimo.olean" "$study/PotenciaPrimaNoUltimoPrimo.lean"
+```
+
+The axiom report for this theorem lists `propext`, `Classical.choice`, and `Quot.sound`. The remaining cases of the three-way uniqueness conjecture are open.
+
+
+For indices p ≥ 1000, the theorem `OMA.S_mo_212985.TerminalPrimePower.terminal_prime_power_index_trichotomy` restricts all prime-power cases to three explicit index relations. If P(p) = T(t) and C(p) = r^k for a prime r, then either r = 3 and p = 5t+2, or p = 3t+1, or r = 5 and 3p = 7t+2. The same three axioms suffice. After compiling both `PotenciaPrimaNoUltimoPrimo` and `CotaFinaDaRoda`, run
+
+```bash
+lake env lean -j 4 -R "$study" -o "$lib/RazoesDaPotenciaPrima.olean" "$study/RazoesDaPotenciaPrima.lean"
+```
