@@ -1,0 +1,65 @@
+[
+  {
+    "start": 2,
+    "end": 25,
+    "primes": 9,
+    "pairs": 30,
+    "proof_blocks": 5,
+    "cross_block_pairs": 26,
+    "collisions": [
+      {
+        "left_prime": 5,
+        "right_prime": 11,
+        "distance": 2,
+        "squarefree_class": 1,
+        "root_half_gap": 3,
+        "crosses_proof_block": true
+      }
+    ]
+  },
+  {
+    "start": 2,
+    "end": 221,
+    "primes": 47,
+    "pairs": 301,
+    "proof_blocks": 12,
+    "cross_block_pairs": 215,
+    "collisions": [
+      {
+        "left_prime": 5,
+        "right_prime": 11,
+        "distance": 2,
+        "squarefree_class": 1,
+        "root_half_gap": 3,
+        "crosses_proof_block": false
+      }
+    ]
+  },
+  {
+    "start": 3,
+    "end": 493,
+    "primes": 93,
+    "pairs": 1197,
+    "proof_blocks": 12,
+    "cross_block_pairs": 852,
+    "collisions": [
+      {
+        "left_prime": 5,
+        "right_prime": 11,
+        "distance": 2,
+        "squarefree_class": 1,
+        "root_half_gap": 3,
+        "crosses_proof_block": false
+      }
+    ]
+  },
+  {
+    "start": 40000,
+    "end": 41600,
+    "primes": 146,
+    "pairs": 9550,
+    "proof_blocks": 10,
+    "cross_block_pairs": 8497,
+    "collisions": []
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "previous_record": "ciclos_e_fronteira_36001.json",
+  "triangular_ceiling_scan": {
+    "start_inclusive": 201658873037098,
+    "target_end_inclusive": 201678873037097,
+    "verified_end_inclusive": 201678873037097,
+    "complete": true,
+    "anchor_index": 201658873037097,
+    "anchor_prime_sum": "626992790417932180626012992",
+    "anchor_prime_count": 6320795096867,
+    "anchor_triangular_ceiling": 35411658826379,
+    "anchor_triangular_slack": 18393036526018,
+    "first_prime_in_interval": 201658873037119,
+    "first_prime_sum_in_interval": "626992790418133839499050111",
+    "last_prime_in_interval": 201678873037087,
+    "prime_sum_at_end": "627115245372838337261172863",
+    "prime_count_at_end": 6321402304876,
+    "primes_in_interval": 607208009,
+    "triangular_ceiling_at_end": 35415116698180,
+    "triangular_slack_at_end": 33302904832427,
+    "triangular_advances_of_five": 185376253,
+    "triangular_advances_of_six": 421831756,
+    "other_triangular_advances": 0,
+    "triangular_hits": []
+  },
+  "segmented_sieve_scan": {
+    "end_inclusive": 201678873037097,
+    "primes_examined": 607208009,
+    "start_exclusive": 201658873037097,
+    "sum_at_end": "627115245372838337261172863",
+    "sum_at_start": "626992790417932180626012992",
+    "triangular_prime_sums": []
+  },
+  "independent_final_sum_lmo": "627115245372838337261172863",
+  "initial_count_deleglise_rivat": 6320795096867,
+  "final_count_gourdon": 6321402304876,
+  "max_common_value_checked": "627115245372838337261172863"
+}

@@ -1,0 +1,13 @@
+# Squarefree parts in 91,081,505,950 pairs of genuine prime prefixes
+
+For each prime \(p_i\), let \(P_i\) be the sum of all primes up to and including \(p_i\), and put \(D_i=8P_i+1\). In the closed integer range from 201,648,873,037,097 to 201,678,873,037,097 there are 910,815,110 primes. **Every 101 consecutive values of \(D_i\) in this range have distinct squarefree parts.** This also applies to all pairs at distance at most 100 at the edges. The first prime is the left boundary, the last is 201,678,873,037,087, and the initial and final prime sums are recorded in both scan records. [First partition](repeticoes_da_fronteira.json) · [Second partition](repeticoes_da_fronteira_reparticao.json)
+
+For a pair with \(j-i=k\) write \(S=P_j-P_i\). If the squarefree parts are equal, write \(D_i=d u^2,\ D_j=d(u+2h)^2\), where \(h>0\) and \(u\) is odd. Then \(2S=dh(u+h)\). Consequently the positive integer \(N=dh^2\) satisfies
+\[
+ 4S^2/D_j < N < 4S^2/D_i.
+\]
+For a whole block, including its 100 preceding records when available, use its smallest and largest primes and discriminants to bound these ratios for each \(k\). For every integer in the resulting closed interval, factor \(N=dh^2\) uniquely with \(d\) squarefree. Discard \(d\not\equiv1\pmod8\). For each remaining candidate and each specific pair, verify \(dh\mid2S\), set \(u=2S/(dh)-h\), require \(u>0\), and test \(du^2=D_i\) exactly. A positive result also verifies the second square. The integer quotient bounds are corrected using 128-bit arithmetic. [Go source](repeticoes_da_fronteira.go)
+
+Two runs of the same implementation used different partitions. With blocks of four million integers, 37,869,950 pairs crossed a block boundary and 809 pairs and candidates reached the last square test. With blocks of 1,000,003 integers, 151,494,950 pairs crossed a boundary and 204 reached that test. Each run covered exactly \(100\cdot910815110-100\cdot101/2=91081505950\) pairs. Neither found a repeat. A separate sieve and direct factorization of every discriminant checked four small intervals. It recovered the repeat at 5 and 11, where \(D=81,225\), including when both partition boundaries fall between these endpoints. [Independent small-range test](repeticoes_da_fronteira_teste.ps1) · [Small-range results](repeticoes_da_fronteira_teste.json)
+
+Build the source with Go on Windows amd64 and supply the path to libprimesieve with `-dll`. The defaults reproduce the first partition. Add `-batch 137000003 -block 1000003` to reproduce the second. The small-range test accepts `-Executable` and `-Dll`. The [analytic result](DistinctSquareclassesOfConsecutivePrefixes.md) treats both the upper discriminant and the discriminant at the changing lower cutoff.
