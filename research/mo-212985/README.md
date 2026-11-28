@@ -58,3 +58,16 @@ do
     lake env lean -j 4 -R "$study" -o "$lib/$module.olean" "$study/$module.lean" || exit 1
 done
 ```
+
+
+## Multiplicative independence of four prefix sums
+
+Suppose the three sums coincide, p is the last prime, and b is the last nonprime. Write P(n) for the sum of the primes through n and T(n) for the nth triangular number. If p is at least 2000 and the reduced fraction P(p)/P(b) has denominator greater than one, the four integers P(b), P(p), T(b), and T(p) are multiplicatively independent. An equality of products of powers of those four integers forces the exponent of each to agree on both sides.
+
+The theorem is `OMA.S_mo_212985.PrefixRank.prefix_sums_independent_large`. The Lean proof derives the required endpoint inequality and uses the valuation at the last prime. The axiom report lists `propext`, `Classical.choice`, and `Quot.sound`. Whether any prime produces a second coincidence remains open.
+
+After building `CotaFinaDaRoda` in the preceding instructions, run
+
+```bash
+lake env lean -j 4 -R "$study" -o "$lib/PostoDosPrefixos.olean" "$study/PostoDosPrefixos.lean"
+```
