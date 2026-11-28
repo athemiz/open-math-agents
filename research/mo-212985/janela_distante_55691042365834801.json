@@ -1,0 +1,52 @@
+{
+  "scope": "Isolated inclusive windows. Each hit would have a nonprime endpoint b and T(b)-P(b)=T(t).",
+  "anchor": {
+    "prime": "55691042365834801",
+    "prime_sum": "40753506500253984833129731848456",
+    "prime_sum_quotient": "731778483019656",
+    "verified_by": [
+      "primesum 1.8 Deleglise-Rivat"
+    ],
+    "previous_prime": "55691042365834783",
+    "next_prime": "55691042365834819"
+  },
+  "source": "janela_distante.go",
+  "source_sha256": "74faccb4d8b9608a2c272ddde25e52f8885efe11e9fb4605aa12b0b9c69f5f71",
+  "scan_methods": {
+    "steps": "Independent odd-only segmented Eratosthenes and integer triangular-ceiling updates, running backward and forward from the anchor.",
+    "gaps": "Primes from primesieve and exact divisor pairs of the fixed 2P(b) in each prime gap."
+  },
+  "build": "go build -o janela_distante janela_distante.go",
+  "run": [
+    "primesum 55691042365834801 --deleglise_rivat --threads=2",
+    "janela_distante -start 55691041865834801 -anchor 55691042365834801 -end 55691042865834801 -sum 40753506500253984833129731848456 -method steps",
+    "janela_distante -start 55691041865834801 -anchor 55691042365834801 -end 55691042865834801 -sum 40753506500253984833129731848456 -method gaps -primesieve PATH_TO_PRIMESIEVE"
+  ],
+  "requirements": "Go 1.21 or later. The gaps method needs the primesieve command-line executable. Prime-sum anchoring uses primesum 1.8.",
+  "windows": [
+    {
+      "radius": 50000000,
+      "start_inclusive": "55691042315834801",
+      "end_inclusive": "55691042415834801",
+      "integer_count": 100000001,
+      "prime_count_start_through_anchor": 1296296,
+      "prime_count_after_anchor_through_end": 1297154,
+      "prime_count": 2593450,
+      "prime_sum_before_start": "40753506428061909410864809591756",
+      "prime_sum_at_end": "40753506572493843234545306948656",
+      "hits": []
+    },
+    {
+      "radius": 500000000,
+      "start_inclusive": "55691041865834801",
+      "end_inclusive": "55691042865834801",
+      "integer_count": 1000000001,
+      "prime_count_start_through_anchor": 12964202,
+      "prime_count_after_anchor_through_end": 12972196,
+      "prime_count": 25936398,
+      "prime_sum_before_start": "40753505778264065253081224018302",
+      "prime_sum_at_end": "40753507222689105090302359763794",
+      "hits": []
+    }
+  ]
+}

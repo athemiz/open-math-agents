@@ -168,3 +168,13 @@ for module in FatoresPrimitivos ParteLivreDoProduto EnumeraCofatorMinimo Geometr
   lake env lean -j 4 -R "$study" -o "$lib/$module.olean" "$study/$module.lean" || exit 1
 done
 ```
+
+## A kernel proof through the original search range
+
+Lean proves that 28 is the unique common value through 103,572,246,995,362 inclusive, covering the full range reported in the original MathOverflow post. Independent prime counting, summation and enumeration reproduce the endpoint and the five triangular prime-prefix sums in the interval. The generator reproduces seven sources byte for byte. [Proof, data and build instructions](HundredTrillion.md).
+
+For the unrestricted problem there are two further results. If a triangular sum equals a nonprime prefix, subtracting the count of nonprime summands from the triangular index gives an integer. Eleven consecutive such integers cannot all occur. The argument uses exact prime increments, the previous continuous coverage and explicit estimates for prime sums. For primes where the two canonical excesses are close to zero as fractions of their final terms, all four pairs of parities still occur arbitrarily late. [Local spacing proof](ciclos_dos_zeros_exatos.txt) · [Parity and congruence results](CongruencesNearTheThreeSums.md).
+
+A separate Lean module characterizes exact equality by the two residues inside a specified rectangle modulo the last prime. The denominator conditions hold for every prime at least 2^23. Across a single lower prime jump, the smaller factors at two exact triangular matches have greatest common divisor dividing two. [Modular test](DesviosNoUltimoPrimo.lean) · [Single prime jump](UmPrimoEntreExtremos.lean).
+
+Two independent local scans found zero triangular nonprime-prefix sums among 1,000,000,001 consecutive lower endpoints centered on 55,691,042,365,834,801, a prime dividing its own prime-prefix sum. This is a separate interval well beyond the continuous coverage. [Exact endpoints, source hash and reproduction commands](janela_distante_55691042365834801.json).

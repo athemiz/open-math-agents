@@ -1,0 +1,233 @@
+Recorrência simultânea das paridades dos excessos canônicos
+
+Ponhamos T(x)=x(x+1)/2, P(x)=Σ_{p≤x}p e C(b)=T(b)−P(b) em
+índices inteiros. Para um primo p, Y=P(p), A é o primeiro
+índice com T(A)≥Y, B o primeiro índice com C(B)≥Y, e
+E₁=T(A)−Y, E₂=C(B)−Y. B é não primo.
+
+Fixe α=2(√2−1), e tome H=2^n nas oitavas em que n é o inteiro
+mais próximo de (4m+α)²/log 2, com m inteiro positivo tendendo
+ao infinito. Escreva L=log H e X=H/√L. Há constantes absolutas
+c,c₁>0 tais que, para qualquer fixo 0<ε≤1/2, para cada (e₁,e₂)
+em (ℤ/2ℤ)² e para todas essas oitavas suficientemente grandes,
+
+   #{H≤p<2H primo: E_i≡e_i mod 2, 0<E₁<εA, 0<E₂<εB}
+       ≥ c ε² H/L.
+
+O mesmo vale para ε=ε(H) em (0,1/2] com ε²√L→∞. Em
+particular, pode-se usar ε=L^(−σ), 0<σ<1/4. Além disso,
+sem as restrições de tamanho, a proporção inferior de cada
+par de paridades nessas oitavas é pelo menos 1/16. As duas
+conclusões usam o teorema dos números primos e o primeiro
+termo com resto de P(x).
+
+1. As fases reais e o passo no primo superior
+
+Seja p_j o j-ésimo primo na enumeração global e a_j=T⁻¹(P(p_j)).
+Usamos P(x)=x²/(2 log x)(1+O(1/log x)), de Axler, (1.4)
+(ou teoremas 1.1 e 1.2 da mesma fonte). Portanto
+a_j=p_j/√log(p_j)·(1+O(1/L))−1/2 em H≤p_j<2H.
+A identidade exata
+
+   (a_{j+1}−a_j)(a_{j+1}+a_j+1)=2p_{j+1}
+
+dá primeiro a_{j+1}−a_j=O(√L) e depois, substituindo o
+denominador por 2a_{j+1}+1+O(√L),
+
+   a_{j+1}−a_j=√L+O(L^(−1/2)).
+
+O erro é uniforme para os dois primos na oitava. Em particular
+esses pontos crescentes atravessam [5X/4,7X/4], pelo teorema
+dos números primos aplicado também a [H,11H/10] e [19H/10,2H].
+Na subsequência escolhida √L=4m+α+O(L^(−1/2)). Assim, em
+K posições consecutivas, a_j módulo 4 segue a rotação de passo
+α até um erro O(K/√L), descontando o ponto de partida.
+Dentro de uma paridade prescrita de j, o passo módulo 4 é 2α.
+Na circunferência de comprimento 1, ele é α/2=√2−1.
+
+Toda janela de comprimento ρ na circunferência é visitada
+pelos primeiros O(1/ρ) deslocamentos dessa rotação, uniformemente
+na origem. Com efeito, √2−1=[0;2,2,…]; denominadores consecutivos
+dos convergentes têm razão no máximo 3. Escolha um convergente
+c/q com q entre 8/ρ e 24/ρ. Os primeiros q pontos de jc/q
+constituem a malha de passo 1/q. Os de j(√2−1) diferem dela por
+menos de 1/q e por isso encontram até o terço médio da janela
+de comprimento ρ. Essa prova dá a mesma conclusão para o passo
+real de a_j em janela de comprimento ≍ε se K≪1/ε e
+ε²√L→∞. Para ε fixo basta a densidade da rotação irracional.
+
+2. Uma função contínua ao atravessar um primo inferior
+
+Agora a varia continuamente em I=[5X/4,7X/4]. Fora dos pontos
+onde T(a) é uma soma não prima, defina B pela mesma condição
+de teto, b(a)=T⁻¹(T(a)+P(B)) e k(a)=π(B). Então b(a) pertence a
+(B−1,B). Com efeito, C(B−1)<T(a)<C(B) e P(B−1)=P(B), pois B
+é não primo. No ponto em que T(a)=C(B), use os limites pela
+direita para b e k. Quando os dois índices vizinhos são não
+primos, b e k continuam sem salto. Se o índice seguinte é o
+primo q, temos C(q−1)=C(q) e os limites de b são q−1 e q,
+enquanto k aumenta de 1. Primos consecutivos em índices
+inteiros consecutivos não ocorrem nesta altura. Logo
+
+   g(a)=b(a)−a−k(a)
+
+é contínua. Nos trechos diferenciáveis, T(b)−T(a)=P(B),
+b∼a e P(B)∼b²/(2 log b). Assim b−a∼b/(2 log b), e
+
+   g'(a)=(a+1/2)/(b+1/2)−1 ∼ −1/(2L)
+
+uniformemente em I. Para justificar b∼a diretamente,
+C(B)∼B²/2 e C(B−1)<T(a)≤C(B), e b difere de B por no
+máximo uma unidade, inclusive nos limites unilaterais.
+Em cada faixa finita a função g é contínua e tem um número
+finito de trechos suaves. Integrar as cotas uniformes
+para g' mostra que g é estritamente decrescente e que
+|g(a')−g(a)|=(1+o(1))|a'−a|/(2L) uniformemente em I.
+
+3. Contagem de estados admissíveis perto da origem
+
+Para cada real δ com |δ|≤ε/8, percorra em ordem crescente
+os a_v em I com g(a_v)=v+δ, v inteiro. Os v descem de um
+em um, e há N=(1+o(1))|I|/(2L) pontos, uniformemente em δ.
+Nos extremos, a_v difere da respectiva ponta de I por O(L),
+e B(a_v)∼a_v. Pelo teorema dos números primos,
+
+   k(a_último)−k(a_primeiro)=(1+o(1)) |I|/L=(2+o(1))N.
+
+Essa estimativa permanece uniforme em δ, pois os B das
+pontas são 5X/4+o(X) e 7X/4+o(X), respectivamente.
+
+Fixe a diferença de restos s=e₂−e₁ mod 2. Num a com
+g(a)=v+δ, ponha d=v+k(a) e U=P(B(a)). Se a fase frac(a)
+for de (1−ε/2,1−ε/3), então frac(a)+δ fica dentro de
+(1−5ε/8,1−5ε/24), sem passar por inteiro. Nesse caso a
+fase de b é frac(a)+δ e B−A=d. Estamos fora de todos os
+pontos de salto, já que b não é inteiro. As fórmulas exatas
+
+   E₁/A=(A−a)(A+a+1)/(2A),
+   E₂/B=(B−b)(B+b+1)/(2B)
+
+mostram 0<E₁<εA e 0<E₂<εB para X grande. Para esses mesmos
+índices, a identidade T(A+d)−T(A)=dA+T(d) dá
+
+   E₂−E₁ ≡ dA+T(d)−U (mod 2).
+
+Chamamos um estado (v,k) admissível se d é ímpar ou,
+quando d é par, se T(d)−U≡s mod 2. A propriedade depende
+apenas de v,k porque U≡k−1 mod 2, todos os primos após
+2 sendo ímpares. Se um estado for inadmissível, d é par e
+
+   T(d)−U ≡ 1+(v−k)/2 ≠ s (mod 2).
+
+Logo k≡v+c₀ mod 4 para um c₀ fixo e par, determinado por
+s. Entre dois a_v consecutivos com estados inadmissíveis,
+v decresce 1, k não decresce, logo k cresce pelo menos 3.
+Se G dos N estados são admissíveis, existem pelo menos
+N−1−2G pares consecutivos de estados ambos inadmissíveis.
+O crescimento total de k é pelo menos 3(N−1−2G), e a
+cota anterior dá G≥(1/6−o(1))N, uniformemente em δ.
+
+Integre este resultado em −ε/8≤δ≤ε/8 e faça a mudança
+v+δ=g(a). A medida dos a em I com |g(a)−v|≤ε/8 e estado
+admissível é ≫εX, pois 1/|g'|∼2L. O conjunto é união
+de O(X/L) intervalos, partindo nas duas bordas de cada
+faixa de g e nas mudanças de k. Partir nas mudanças
+de k permite supor v,k,U,d constantes em cada componente,
+uma vez que U só muda junto com k. Descarte as componentes
+de comprimento <c₁εL, com c₁ absoluto suficientemente
+pequeno. A perda O(c₁εX) deixa medida total ≫εX.
+
+Em cada componente restante de comprimento ℓ há ≫ℓ/√L
+valores a_j consecutivos, pelo passo da seção 1. Se d é
+ímpar, a condição de diferença de restos prescreve A mod 2.
+Se d é par, a diferença já está correta. Escolha uma classe
+A mod 4 compatível. A identidade P(p_j)≡j−1 mod 2 determina
+uma paridade de j que torna E₁≡e₁ quando A tem essa classe.
+Escolha, portanto, essa paridade e o arco de comprimento ε/6
+em a_j módulo 4 que dá A na classe e frac(a_j) em
+(1−ε/2,1−ε/3). Cada bloco de K=O(1/ε) posições consecutivas
+fornece um ponto, pela rotação da seção 1. Temos
+ℓ/√L ≫ ε√L ≫ K quando ε²√L→∞. Somando os blocos completos
+nas componentes disjuntas, a contagem é
+
+   ≫ (ε/√L) Σℓ ≫ ε² X/√L = ε² H/L.
+
+4. Cota 1/16 para cada par de restos sem restringir os excessos
+
+Nos primos da oitava, escreva a=a_j, b=T⁻¹(Y+U) e d=B−A.
+Como k é inteiro e b e k têm saltos iguais, f=frac(b−a)
+coincide com frac(g(a)) mesmo nas junções. Os argumentos
+das seções 1 e 2 dão, uniformemente em toda a oitava,
+
+  g(a_{j+1})−g(a_j)=−(1+o(1))/(2√L).
+
+De fato, s e b são comparáveis a X em toda a oitava e
+log b~L, que são as únicas condições usadas na estimativa
+uniforme de g'. Integre entre os dois a_j e use o passo da
+seção 1. Em cada passagem completa entre níveis inteiros
+de g há (2+o(1))√L pontos. Para um arco fixo de comprimento
+v em [0,1], a quantidade de pontos da passagem que caem
+no arco é (v+o(1))2√L+O(1), limitando todos os passos
+pelos mesmos extremos uniformes. As duas passagens
+incompletas nas pontas custam O(√L) dos ~H/L primos.
+Portanto f é uniforme no círculo, inclusive em oitavas
+fora da subsequência escolhida para a rotação rápida.
+
+Se U permanece constante entre j e j+i, i≤K fixo, as
+diferenças b_{j+i}−b_j e a_{j+i}−a_j são ambas
+i√L+O_K(L^(−1/2)), pela mesma identidade da seção 1 e
+b/a=1+O(1/L). Logo b−a varia O_K(L^(−1/2)).
+Só O(KX/L) origens cruzam uma mudança de U, pois B cresce
+e há O(X/L) primos inferiores. Esse número é o(H/L)
+para K fixo. Ao transladar a contagem dos últimos primos
+por i posições há ainda O(K) perdas nas pontas.
+
+Congele Δ=b−a, v₀=floor(Δ), f=frac(Δ) no início
+de cada janela curta. Para θ=frac(a) fora das bordas,
+d=v₀ se θ<1−f, e d=v₀+1 se θ>1−f. O ramo de d
+ímpar tem comprimento de fase pelo menos min(f,1−f).
+Dentro desse ramo a diferença de excessos prescreve A
+mod 2. Para cada paridade de j, exatamente uma das
+duas classes de A mod 4 com essa paridade de A dá o
+resto e₁, porque T(A+2)−T(A)=2A+3 é ímpar.
+Para cada paridade de j, a proporção no círculo de
+comprimento 4 é, portanto, pelo menos min(f,1−f)/4.
+
+Aplique a rotação de passo 2α a cada paridade em
+0≤i<K. Para precisão η>0, pode-se escolher K fixo
+com discrepância <η, uniforme na origem e nos
+intervalos (equidistribuição de uma rotação irracional).
+Encolha em η as faixas de θ nas bordas de teto e de
+troca de d. Isso custa O(η) e absorve o erro de avanço
+quando H tende a infinito, mesmo se Δ estiver muito
+perto de inteiro, pois usamos o valor real congelado
+e a margem em θ. A média em i dos indicadores do
+par de restos não altera a proporção global senão
+por o(1). Obtemos a cota inferior
+
+   (1/4) ∫₀¹ min(f,1−f) df = 1/16,
+
+deixando η tender a zero. Esse argumento permite
+uma dependência arbitrária entre o piso de Δ e f.
+Na janela perto da origem, o ramo de d ímpar pode
+ficar do lado inadequado para ambos os excessos.
+A seção 3 é o que assegura a recorrência nessa janela.
+
+5. Alcance da conclusão
+
+Os pontos construídos satisfazem os restos inteiros nos
+próprios A,B canônicos. Inclusive na classe (0,0), ambos
+os excessos são estritamente positivos e pequenos em
+unidades relativas. Continua em aberto excluir R=0.
+Para módulo geral M, a etapa que usa P(p_j)≡j−1 mod 2
+exigiria controle novo dos estados P(p_j) mod M nas
+fases de A prescritas e nas faixas inferiores admissíveis.
+Por exemplo, módulo 3, os incrementos alternados +1,−1
+têm as frequências uniformes nas classes invertíveis
+e seus prefixos visitam somente duas das três classes.
+A distribuição marginal das parcelas permite essa
+falha de recorrência dos prefixos.
+
+Fonte primária do limite para P(x): Christian Axler,
+On the sum of the first n prime numbers, (1.4) e teoremas
+1.1 e 1.2, https://doi.org/10.5802/jtnb.1081 .

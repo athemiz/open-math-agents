@@ -1,0 +1,248 @@
+Dez ciclos consecutivos como limite para uma sequência de zeros exatos
+
+Seja T(x)=x(x+1)/2, P(x)=Σ_{p≤x}p e C(b)=T(b)−P(b).
+Quando T(t)=C(b), tome b como o primeiro índice que atinge
+T(t). Assim b é não primo. Escreva j=b−π(b) para a quantidade
+de parcelas não primas. O ciclo do acerto exato é o inteiro
+
+   d=t−j=t−b+π(b).
+
+Para qualquer t₀≥exp(180), não há onze acertos exatos T(t)=C(b)
+com t≥t₀ em onze ciclos consecutivos. O resultado vale para as
+três sequências como consequência. Com a cobertura de 36
+trilhões e a seção 49, o limite de dez ciclos vale para toda
+a semirreta pela seção 4.
+
+1. Margem para constância do passo triangular
+
+Para s real, seja B o primeiro índice com C(B)≥T(s). Fora dos
+pontos onde T(s) é uma soma não prima, ponha
+
+   b(s)=T⁻¹(T(s)+P(B)),    k(s)=π(B),    g(s)=b(s)−s−k(s).
+
+O valor b(s) pertence a (B−1,B). Nas junções adote limites pela
+direita. Quando se atravessa um primo inferior q, b(s) salta
+de q−1 a q, e k(s) aumenta de uma unidade. Nos outros cortes
+b e k não saltam. Portanto g é contínua. Num acerto exato,
+mesmo se o limite pela direita usa q no lugar de q−1, vale
+−g(t)=t−b+π(b)=d para o b canônico. Entre junções, com
+h(s)=b(s)−s,
+
+   (−g)'(s)=h(s)/(b(s)+1/2),    λ(s)=(b(s)+1/2)/h(s).
+
+Ponha X≥exp(30) e L=log X. Em X≤s≤2X temos b(s)≥s e
+b(s)≤3X. Para a segunda cota, N=floor(3X)≥(5/2)X dá
+C(N)≥(1/2−1/L)N²>T(2X), a partir de P(N)<N²/log N.
+Nas fórmulas unilaterais vale T(b)−T(s)=P(B*) com
+b≤B*≤b+1. Pelos teoremas 1.1 e 1.2 de Axler,
+x²/(2 log x)<P(x)<x²/log x para x≥exp(30). Logo
+
+   h=2P(B*)/(b+s+1) ≥ b²/[(L+2)(2b+1)] ≥ X/(4L).
+   h≤2(b+1)/L,    L/3≤λ(s)<13L.
+
+Para a primeira cota inferior, log(B*)≤L+2 e b≥1. Para a
+cota superior de h, b+s+1≥b+1. Os valores unilaterais
+obedecem às mesmas desigualdades.
+
+Em uma subjanela de largura W dentro de [X,2X], b cresce
+no máximo 2W+2. Entre saltos sua derivada é menor que um.
+Cada salto atravessa um primo ímpar distinto no intervalo
+de b percorrido, com distância pelo menos dois entre eles.
+Se Δb é o aumento total, há no máximo Δb/2+1 saltos. Daí
+Δb≤W+Δb/2+1. A oscilação de h é no máximo 3W+2. Portanto
+
+   oscilação de λ
+   ≤ (2W+2)4L/X + 4X(3W+2)16L²/X²
+   ≤ 200(W+1)L²/X.
+
+Se onze acertos exatos ocuparem ciclos consecutivos, fixe X
+no primeiro t. Antes de 2X, −g avança pelo menos X/(13L)>10,
+logo todos eles estão em [X,2X]. Cada intervalo de um ciclo
+tem comprimento entre L/3 e 13L, pela integração de (−g)'.
+A largura dos onze é no máximo 130L, e
+
+   200(130L+1)L²/X < 1
+
+para L≥30, verificando em 30 e usando o decréscimo em L.
+O comprimento de cada intervalo de um ciclo é a média de
+λ ponderada por d(−g), uma medida de massa um. Todos os
+comprimentos inteiros pertencem, pois, ao mesmo intervalo
+de largura menor que um. São iguais a um passo w. Se
+L≥180, w≥L/3≥60. A prova usa as contagens canônicas e mantém
+os saltos reais do prefixo inferior.
+
+2. Dez transições com passo inteiro comum são impossíveis
+
+Suponha os onze acertos acima, com t_i=t₀+iw, 0≤i≤10.
+Escreva b_i para o extremo não primo, h_i=b_i−t_i,
+r_i=π(b_{i+1})−π(b_i) e D_i=w h_{i+1}−b_i para 0≤i≤9.
+Como a diferença dos ciclos é um,
+
+   h_{i+1}=h_i+r_i−1,    b_{i+1}=b_i+w+r_i−1.
+
+O incremento de P(b_i)=h_i t_i+T(h_i) é exatamente
+D_i+r_i b_i+T(r_i−1). Os r_i primos acrescentados são
+ímpares. Seus deslocamentos positivos a partir de b_i
+têm soma mínima pelo menos r_i². A última parcela b_{i+1}
+é não prima, e os deslocamentos distam pelo menos dois.
+Logo a soma máxima é r_i(b_{i+1}−b_i−r_i)=r_i(w−1).
+Isso também vale para r_i=0, com T(−1)=0. Obtemos
+
+   T(r_i) ≤ D_i ≤ w r_i−T(r_i),
+   D_{i+1}=D_i+w(r_{i+1}−2)−r_i+1.
+
+O valor r_i=1 é impossível. Nesse caso h_i ficaria
+constante e o único primo acrescentado seria w h_i,
+produto de dois inteiros maiores que um. Os padrões
+(0,0), (0,2) e (2,0) são impossíveis pela recorrência,
+usando D=0 para r=0 e 3≤D≤2w−3 para r=2. O padrão (2,2)
+muda h de 2 e t de 2w, de modo que h t preserva paridade
+e T(h) muda de paridade nos dois extremos. Entretanto
+P(b)≡π(b)−1 mod 2 e acrescentamos quatro primos.
+Assim não há dois estados baixos {0,2} adjacentes.
+
+Se r_i=r_{i+m}=0, some a recorrência entre essas posições.
+Com K=Σ_{i<j<i+m}r_j, ela dá
+
+   (w−1)K=(2w−1)m.
+
+Logo (w−1) divide m, e para w≥60 há no máximo um zero
+entre as dez transições.
+
+As duas cotas de D dão r_i≤w−1. Para i≤8 a existência
+de um sucessor dá
+
+   D_i≤2w+r_i−1≤3w,    r_i≤√(6w).
+
+A primeira desigualdade segue de D_{i+1}≤w r_{i+1}.
+Para 1≤i≤8, use ainda D_{i−1}≥0 na recorrência e obtenha
+
+   w(r_i−2)≤2w+r_i+r_{i−1}−2<3w.
+
+A última desigualdade vale para w≥60, logo r_i≤4 nas
+oito transições interiores. Some a recorrência de D_0
+a D_8. Como D_8≤2w+r_8−1, segue
+
+   Σ_{i=1}^8 r_i ≤ 18+(23+√(6w))/w < 19.
+
+Assim a soma é no máximo 18. Como não há dois estados
+baixos adjacentes, pelo menos quatro estados são ≥3.
+Com no máximo um zero, a única distribuição que cabe
+é quatro estados 3, três estados 2 e um estado 0.
+
+Se w é ímpar, um passo r=3 exige h inicial par. Com
+efeito, h avança 2, t avança w, e a diferença de
+h t+T(h) é h+1 mod 2, que deve ser ímpar. O padrão
+(3,2,3) é então impossível, pois o passo r=2 troca
+a paridade de h. Os três estados 2 não podem todos
+estar nas pontas. Qualquer estado 2 interior tem
+vizinhos 3, contradição.
+
+Se w é par, (2,3,2) é impossível. Nos três passos h
+avança 4, t avança 3w e π(b) avança 7. Logo
+h t+T(h) preserva a paridade e P(b) a troca. Resta
+um pequeno argumento de posições. Os quatro estados
+baixos em oito posições têm, sem adjacência, apenas
+as cinco possibilidades
+
+   {1,3,5,7}, {1,3,5,8}, {1,3,6,8},
+   {1,4,6,8}, {2,4,6,8}.
+
+Todo par de estados baixos à distância dois deve
+conter o único zero, pelo padrão vedado (2,3,2).
+Sobram apenas as sequências interiores
+
+   (2,3,0,3,2,3,3,2),    (2,3,3,2,3,0,3,2).
+
+Na primeira, D_3=0. A recorrência dá sucessivamente
+D_4=w+1, D_5=w−1, D_6=2w−2 e D_7=3w−4. Isso
+viola D_7≤2w+r_7−1=2w+2. Na segunda, D_6=0 e
+D_6−D_1=w−8, logo D_1<0. Ambas contradizem as cotas.
+Isso completa a prova sem enumeração computacional.
+
+3. Duas consequências locais
+
+Se dois acertos C=T têm exatamente um primo inferior
+entre seus b, a diferença dos ciclos é pelo menos dois.
+Com diferença um o h seria igual e a cauda do prefixo
+inferior seria hΔt, composta. Pela seção 49, isso dá
+Δt>4 log b₀−3−2/log b₀ para os extremos suficientemente
+grandes. Mais geralmente, se Q é o único primo inferior
+entre as pontas, mdc(h₀,h₁) divide 2Q por
+2P(b_i)=h_i(b_i+t_i+1), e Q>h₀. Logo
+mdc(h₀,h₁)=mdc(h₀,Δd−1) divide 2.
+
+Para as três somas há uma restrição da cauda superior.
+Em uma mesma oitava X≤t≤2X, todos os pares exatos de
+ciclos consecutivos acrescentam o mesmo número de primos
+superiores, para X suficientemente grande. Pela seção 49
+o passo triangular é 2L+O(1). Na interpolação do prefixo
+superior pela contagem de primos, a derivada da contagem
+em função de s é (s+1/2)/p, com p o primo ativo. Como
+P(p)=T(s)+O(p), (1.4) de Axler dá
+p=(s+1/2)√L(1+O(log L/L)). O incremento da contagem
+inteira superior é, pois, 2√L+O(log L/√L), em um
+intervalo uniforme de largura o(1). Se três ciclos
+consecutivos têm acertos das três somas e o passo w
+é ímpar, as duas diferenças triangulares têm paridades
+opostas, mas ambas são somas do mesmo número de primos
+ímpares. Logo não há sequer três acertos consecutivos
+quando o passo comum é ímpar.
+
+Esses resultados controlam o espaçamento e as sequências
+de acertos locais. A cota global O_ε(S^(7/24+ε)) da seção
+79 permanece mais forte para a contagem total, e um
+acerto isolado continua fora do alcance do argumento.
+
+4. Remoção do limiar inicial usando a cobertura de 36 trilhões
+
+Se b₀>36·10¹², a cobertura dá t₀≥35 408 945 751 646 e,
+portanto, L=log t₀>30. Além disso, log b₀>31. As comparações
+numéricas seguem de e<68/25, provado somando a série de e
+até 1/5! e majorando o restante por 7/4320, e das comparações
+inteiras (68/25)³⁰<35 408 945 751 646 e
+(68/25)³¹<36·10¹². A constância do passo na seção 1 já vale
+com L>30. Pela cota da seção 49 de resultado-parcial.txt,
+entre dois acertos de ciclos consecutivos o passo satisfaz
+
+   w > 2 log b₀ − 3/2 − 1/log b₀ > 60.
+
+O d dessa seção coincide com a diferença dos nossos ciclos
+nos acertos exatos, porque a contagem não prima é j=b−π(b).
+Assim toda cadeia acima da cobertura satisfaz a seção 2.
+
+Para a parte finita, os 21 pares T=C de cobertura_36t.json
+dão os seguintes ciclos d=t−b+π(b), em ordem dos índices t.
+
+   0, 2, 6, 20, 88, 130, 220, 1722, 2252, 20240,
+   71839, 91248, 386233, 1284342, 1765295, 2580340,
+   8377464, 11338470, 17484616, 382585619, 326639892962.
+
+Todos os π(b) foram recalculados tanto pelo algoritmo LMO
+como por Deleglise–Rivat de primecount 9.1. Nenhum par
+na lista ocupa dois ciclos consecutivos.
+
+Na fronteira B*=36·10¹², seja s*=T⁻¹(C(B*)). Os dados
+certificados dão π(B*)=1 192 886 020 432 e
+ceil(s*)=35 408 945 751 646. Com efeito, a distância abaixo
+de C(B*) ao triangular anterior é 12 019 954 651 760, e
+a distância acima é 23 388 991 099 886. Pela fórmula
+unilateral, −g(s*)=s*−B*+π(B*), mesmo se B*+1 for
+primo. Como −g é estritamente crescente, todo novo acerto
+tem ciclo inteiro ao menos
+
+   ceil(s*)−B*+π(B*) = 601831772078.
+
+A diferença para o último ciclo conhecido é de
+275191879116. Portanto nenhuma cadeia de ciclos
+consecutivos atravessa a fronteira. O limite de dez
+vale globalmente para T=C e, em particular, para as
+três somas.
+
+Reprodução local
+python auditar_ciclos_da_cobertura.py cobertura_36t.json CAMINHO_PARA_PRIMECOUNT
+
+Fonte primária das cotas para P(x)
+Christian Axler, On the sum of the first n prime numbers,
+teoremas 1.1 e 1.2 e fórmula (1.4),
+https://www.numdam.org/item/JTNB_2019__31_2_293_0.pdf .
