@@ -7,7 +7,7 @@ import json
 from math import isqrt
 import os
 from pathlib import Path
-from subprocess import check_output
+from subprocess import check_output, run
 
 
 HERE = Path(__file__).resolve().parent
@@ -147,8 +147,9 @@ def verify_frontier(artifacts, source, comparison, primesum):
     flags = prime_flags(isqrt(max(targets)))
     primes = [n for n, flag in enumerate(flags) if flag]
     algorithms = ("--deleglise_rivat", "--lmo")
-    version = check_output([str(primesum), "--version"], text=True).splitlines()[0]
-    version = version.split(",", 1)[0].removeprefix("primesum ")
+    version_output = run([str(primesum), "--version"], text=True, capture_output=True, check=False)
+    version = next((line.split(",", 1)[0].removeprefix("primesum ")
+                    for line in version_output.stdout.splitlines() if line.startswith("primesum ")), None)
     result = {
         "scan_sha256": sha256(raw).hexdigest(),
         "go_source_sha256": sha256(source.read_bytes()).hexdigest(),

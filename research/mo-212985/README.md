@@ -234,3 +234,7 @@ A uniform bound for the multiplicity of each squarefree part also gives lower bo
 ## Minimum simultaneous distance in the last two search intervals
 
 For every one of the 910,815,110 prime sums in the interval, at least one of its distances to the triangular and positive-nonprime prefix sums is at least 355,448,157. The unique minimum of the larger of the two distances occurs at prime 201,675,410,559,013. Its prime sum is 355,448,157 below the nearest triangular number and 312,874,821 above the nearest nonprime sum. [Exact minima, witnesses and reproduction](margem_inteira_da_fronteira.md).
+
+## An unconditional counting bound for three-way coincidences
+
+For a common positive value s, count its terminal prime once. In a dyadic range of terminal primes [X,2X], the count is O(X^(2/3) exp(−0.001 V)), where V=(log X)^(3/5)/(log log X)^(1/5). In particular, the sum of s^(−1/3) over all three-way coincidences converges. The argument applies even beyond every finite search interval; isolated coincidences are compatible with this estimate. [Proof and analytic inputs](ThreeWayCurvatureBound.md) · [Exact verification of the exponent choices](check_three_sequence_exponents.py).
