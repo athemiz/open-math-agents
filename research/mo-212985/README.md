@@ -1,10 +1,12 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only value at most 596,946,687,124** shared by the three prefix sums. The bound includes the final value. The witness is the sum of the integers through 7, the positive nonprimes through 9, and the primes through 11. Uniqueness above the bound remains open. [Problem statement](https://lefttosolve.com/p/mo-212985)
+Lean proves that **28 is the only value at most 2,280,311,678,414** shared by the three prefix sums. The bound includes the final value. The witness is the sum of the integers through 7, the positive nonprimes through 9, and the primes through 11. Uniqueness above the bound remains open. [Problem statement](https://lefttosolve.com/p/mo-212985)
 
-The theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and the new bound, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
+The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
 `VerifiedRange.lean` contains the earlier bounded proof, the witness, and the reduction `OMA.S_mo_212985.Progress.remaining_after_window`. The bit-sieve modules reuse these results.
+
+The extended theorem `OMA.S_mo_212985.BitSieve.Certified.Eight.closed_range` checks a further 2,048 blocks, through the prime prefix at 8,388,608. Its endpoint sum is 2,280,311,678,414. The extension contains 268,216 primes and no new triangular prime-prefix sums. The kernel reports only `propext`, `Classical.choice`, and `Quot.sound`. A separate import checked the equality of the bounded three-way intersection with the singleton containing 28.
 
 ## Reproduce
 
@@ -24,7 +26,7 @@ stage=$(mktemp -d)
 cp "$study/VerifiedRange.lean" "$stage/BaseDaProva.lean"
 lake env lean -j 4 -R "$stage" -o "$lib/BaseDaProva.olean" "$stage/BaseDaProva.lean"
 for module in MascaraDeMultiplos CrivoPorBits PrefixosPorBits JanelaPorBits \
-              UnicidadeDaJanela SegmentosDaMascara PrimosDaMascara CertificadoQuatro
+              UnicidadeDaJanela SegmentosDaMascara PrimosDaMascara CertificadoQuatro CertificadoOito
 do
     lake env lean -j 4 -R "$study" -o "$lib/$module.olean" "$study/$module.lean" || exit 1
 done
@@ -37,6 +39,8 @@ To regenerate the numerical certificate, run
 ```bash
 python3 "$study/gerar_janela_lean.py" "$stage/CertificadoQuatro.lean" --end 4194304 --block 2048 --reverse
 cmp "$stage/CertificadoQuatro.lean" "$study/CertificadoQuatro.lean"
+python3 "$study/gerar_janela_lean.py" "$stage/CertificadoOito.lean" --end 8388608 --block 2048 --reverse --extend-quatro
+cmp "$stage/CertificadoOito.lean" "$study/CertificadoOito.lean"
 ```
 
 ## Divisibility at the last prime

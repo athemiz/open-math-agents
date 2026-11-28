@@ -30,14 +30,20 @@ def main():
     parser.add_argument("--block", type=int, default=512)
     parser.add_argument("--large", type=int, default=262144)
     parser.add_argument("--reverse", action="store_true", help="Check prime bits in decreasing order.")
+    parser.add_argument("--extend-quatro", action="store_true", help="Start from the checked CertificadoQuatro endpoint.")
     args = parser.parse_args()
     if not (4096 <= args.end <= 4097**2-1 and 1 <= args.block <= args.large <= 262144):
         raise ValueError("Endpoint or block width outside the certified configuration.")
+    if args.extend_quatro and args.end <= 4194304:
+        raise ValueError("The extended endpoint must exceed 4194304.")
     flags = flags_through(args.end)
     checked_block = "extend_binary_segment" if args.reverse else "extend_segment"
     first_import = "import PrimosDaMascara" if args.reverse else "import SegmentosDaMascara"
-    lines = [first_import, "import UnicidadeDaJanela", "",
-             "namespace OMA.S_mo_212985.BitSieve.Certified", "",
+    namespace = "OMA.S_mo_212985.BitSieve.Certified"
+    if args.extend_quatro:
+        namespace += ".Eight"
+    imports = ["import CertificadoQuatro"] if args.extend_quatro else [first_import, "import UnicidadeDaJanela"]
+    lines = imports + ["", f"namespace {namespace}", "",
              "open OMA.S_mo_212985.Progress OMA.S_mo_212985.BitSieve", "",
              "set_option maxRecDepth 160000", "set_option maxHeartbeats 0", "",
              "-- Construct reflexivity at the expected numerical result. The kernel must",
@@ -49,8 +55,31 @@ def main():
              "  | .app (.app (.app (.const ``Eq us) α) _) rhs =>",
              "    goal.assign (mkApp2 (mkConst ``Eq.refl us) α rhs)",
              "    replaceMainGoal []",
-             '  | _ => throwError "expected an equality"', "",
-             "private theorem initial : Checked allowed 64 501 := by",
+             '  | _ => throwError "expected an equality"', ""]
+    if args.extend_quatro:
+        start, total = 4194304, 596946687124
+        bracket = "previous_bracket"
+        stages = [(isqrt(args.end), args.large, args.end)]
+        lines += ["-- Reuse the exact types of the endpoint and bracket already verified in CertificadoQuatro.",
+                  "-- Older build commands derived the private module name from its source directory.",
+                  'local elab "previous_anchor" suffix:ident : tactic => do',
+                  "  let env ← getEnv",
+                  "  let name := `OMA.S_mo_212985.BitSieve.Certified ++ suffix.getId",
+                  "  let names := [`CertificadoQuatro, `work.CertificadoQuatro, `outputs.CertificadoQuatro].map",
+                  "    (fun modName => mkPrivateNameCore modName name)",
+                  "  let some anchor := names.find? env.contains | throwError \"missing CertificadoQuatro anchor {name}\"",
+                  "  let goal ← getMainGoal",
+                  "  goal.assign (mkConst anchor)",
+                  "  replaceMainGoal []", "",
+                  f"private theorem initial : Checked allowed {start} {total} := by",
+                  f"  previous_anchor checked_{start}", "",
+                  f"private theorem {bracket} : Checked allowed 343100 4811907078 := by",
+                  "  previous_anchor checked_343100", ""]
+    else:
+        start, total = 64, 501
+        bracket = "checked_343100"
+        stages = [(64, 4032, 4096), (4096, args.large, args.end)]
+        lines += ["private theorem initial : Checked allowed 64 501 := by",
              "  have hs : (501 : ℤ) = primes (64 : ℕ) := by decide +kernel",
              "  refine ⟨hs, fun n hn => ?_⟩",
              "  have sub : primes (n : ℤ) ≤ primes (64 : ℤ) := by",
@@ -66,9 +95,7 @@ def main():
              "  rw [show primes (64 : ℤ) = 501 from hs.symm] at sub",
              "  apply decide_eq_true", "  exact Or.inl (by omega)", ""]
     prev = "initial"
-    start = 64
-    total = 501
-    for root, big_width, end in [(64,4032,4096),(4096,args.large,args.end)]:
+    for root, big_width, end in stages:
         if start == end:
             continue
         qs = ",".join(str(p) for p in range(2,root+1) if flags[p])
@@ -103,12 +130,16 @@ def main():
                     prev=f"checked_{last}"
                     start=last
     if args.end >= 343100:
+        if args.extend_quatro:
+            lines += ["/-- Kernel-checked endpoint for a subsequent extension. -/",
+                      f"theorem checked_endpoint : Checked allowed {args.end} {total} := {prev}", ""]
+            prev = "checked_endpoint"
         lines += [f"/-- Includes the upper endpoint P({args.end}). -/",
                   "theorem closed_range (x : ℤ) (mem : x ∈ integerSums ∩ nonprimeSums ∩ primeSums)",
                   f"    (upper : x ≤ {total}) : x = 28 :=",
-                  f"  uniqueness_of_prefixes {args.end} {total} {prev}.1 {prev}.2 checked_343100.1 x mem upper",
+                  f"  uniqueness_of_prefixes {args.end} {total} {prev}.1 {prev}.2 {bracket}.1 x mem upper",
                   "", "#print axioms closed_range"]
-    lines += ["","end OMA.S_mo_212985.BitSieve.Certified",""]
+    lines += ["",f"end {namespace}",""]
     # Match the line endings of the source checked by Lean on every platform.
     args.target.write_bytes("\r\n".join(lines).encode("utf8"))
     print(f"p <= {args.end}, P(p) <= {total}, {args.target.stat().st_size:,} bytes")
