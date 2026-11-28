@@ -1,0 +1,2927 @@
+{
+  "method": "CRT square roots and convergents",
+  "cunningham_table_sha256": "b99680e3b9a5fb8c5988395b9432f2f76c1ad82d5064cbefa11b3a3703357351",
+  "first": 89,
+  "requested_last": 1249,
+  "records": [
+    {
+      "exponent": 89,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 1,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 93,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 97,
+      "positive_small_coordinates": 22,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 22
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 101,
+      "positive_small_coordinates": 1,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 1
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 105,
+      "positive_small_coordinates": 26,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 26
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 109,
+      "positive_small_coordinates": 11,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 11
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 113,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 117,
+      "positive_small_coordinates": 18,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 18
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 121,
+      "positive_small_coordinates": 5,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 5
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 125,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 129,
+      "positive_small_coordinates": 40,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 40
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 133,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 137,
+      "positive_small_coordinates": 7,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 7
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 141,
+      "positive_small_coordinates": 37,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 37
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 145,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 149,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 153,
+      "positive_small_coordinates": 14,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 14
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 157,
+      "positive_small_coordinates": 5,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 5
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 161,
+      "positive_small_coordinates": 6,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 6
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 165,
+      "positive_small_coordinates": 73,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 73
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 169,
+      "positive_small_coordinates": 6,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 6
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 173,
+      "positive_small_coordinates": 3,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 3
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 177,
+      "positive_small_coordinates": 84,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 84
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 181,
+      "positive_small_coordinates": 5,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 5
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 185,
+      "positive_small_coordinates": 8,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 8
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 189,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 193,
+      "positive_small_coordinates": 73,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 73
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 197,
+      "positive_small_coordinates": 20,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 20
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 201,
+      "positive_small_coordinates": 110,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 76,
+        "17": 34
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 205,
+      "positive_small_coordinates": 24,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 24
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 209,
+      "positive_small_coordinates": 7,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 7
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 213,
+      "positive_small_coordinates": 78,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 78
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 217,
+      "positive_small_coordinates": 149,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 3,
+      "coordinate_gcd_counts": {
+        "1": 149
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 221,
+      "positive_small_coordinates": 5,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 5
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 225,
+      "positive_small_coordinates": 74,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 74
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 229,
+      "positive_small_coordinates": 18,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 18
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 233,
+      "positive_small_coordinates": 17,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 17
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 237,
+      "positive_small_coordinates": 35,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 35
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 241,
+      "positive_small_coordinates": 8,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 8
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 245,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 249,
+      "positive_small_coordinates": 1294,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 12,
+      "coordinate_gcd_counts": {
+        "1": 1294
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 253,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 257,
+      "positive_small_coordinates": 141,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 3,
+      "coordinate_gcd_counts": {
+        "1": 141
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 261,
+      "positive_small_coordinates": 75,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 75
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 265,
+      "positive_small_coordinates": 5,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 5
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 269,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 273,
+      "positive_small_coordinates": 10,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 10
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 277,
+      "positive_small_coordinates": 70,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 70
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 281,
+      "positive_small_coordinates": 7,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 7
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 285,
+      "positive_small_coordinates": 38,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 38
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 289,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 293,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 297,
+      "positive_small_coordinates": 166,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 166
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 301,
+      "positive_small_coordinates": 37,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 37
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 305,
+      "positive_small_coordinates": 39,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 39
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 309,
+      "positive_small_coordinates": 34,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 34
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 313,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 317,
+      "positive_small_coordinates": 38,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 38
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 321,
+      "positive_small_coordinates": 2388,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 22,
+      "coordinate_gcd_counts": {
+        "1": 2388
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 325,
+      "positive_small_coordinates": 9,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 9
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 329,
+      "positive_small_coordinates": 6,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 6
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 333,
+      "positive_small_coordinates": 147,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 147
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 337,
+      "positive_small_coordinates": 223,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 151,
+        "17": 72
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 341,
+      "positive_small_coordinates": 1,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 1
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 345,
+      "positive_small_coordinates": 66,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 4,
+      "coordinate_gcd_counts": {
+        "1": 66
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 349,
+      "positive_small_coordinates": 19,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 19
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 353,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 357,
+      "positive_small_coordinates": 292,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 292
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 361,
+      "positive_small_coordinates": 23,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 23
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 365,
+      "positive_small_coordinates": 6,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 6
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 369,
+      "positive_small_coordinates": 152,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 152
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 373,
+      "positive_small_coordinates": 38,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 38
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 377,
+      "positive_small_coordinates": 45,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 45
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 381,
+      "positive_small_coordinates": 7,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 7
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 385,
+      "positive_small_coordinates": 3,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 3
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 389,
+      "positive_small_coordinates": 73,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 73
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 393,
+      "positive_small_coordinates": 595,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 5,
+      "coordinate_gcd_counts": {
+        "1": 595
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 397,
+      "positive_small_coordinates": 22,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 22
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 401,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 405,
+      "positive_small_coordinates": 35,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 35
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 409,
+      "positive_small_coordinates": 39,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 39
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 413,
+      "positive_small_coordinates": 10,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 10
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 417,
+      "positive_small_coordinates": 1197,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 6,
+      "coordinate_gcd_counts": {
+        "1": 1197
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 421,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 425,
+      "positive_small_coordinates": 9,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 9
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 429,
+      "positive_small_coordinates": 147,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 147
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 433,
+      "positive_small_coordinates": 10,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 10
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 437,
+      "positive_small_coordinates": 148,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 148
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 441,
+      "positive_small_coordinates": 144,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 3,
+      "coordinate_gcd_counts": {
+        "1": 144
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 445,
+      "positive_small_coordinates": 6,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 6
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 449,
+      "positive_small_coordinates": 6,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 6
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 453,
+      "positive_small_coordinates": 149,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 149
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 457,
+      "positive_small_coordinates": 12,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 12
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 461,
+      "positive_small_coordinates": 58,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 58
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 465,
+      "positive_small_coordinates": 729,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 7,
+      "coordinate_gcd_counts": {
+        "1": 729
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 469,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 473,
+      "positive_small_coordinates": 234,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 147,
+        "17": 87
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 477,
+      "positive_small_coordinates": 294,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 294
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 481,
+      "positive_small_coordinates": 75,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 75
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 485,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 489,
+      "positive_small_coordinates": 45,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 45
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 493,
+      "positive_small_coordinates": 36,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 36
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 497,
+      "positive_small_coordinates": 1231,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 14,
+      "coordinate_gcd_counts": {
+        "1": 1231
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 501,
+      "positive_small_coordinates": 1196,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 1196
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 505,
+      "positive_small_coordinates": 36,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 36
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 509,
+      "positive_small_coordinates": 1,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 1
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 513,
+      "positive_small_coordinates": 309,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 309
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 517,
+      "positive_small_coordinates": 69,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 69
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 521,
+      "positive_small_coordinates": 11,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 11
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 525,
+      "positive_small_coordinates": 150,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 150
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 529,
+      "positive_small_coordinates": 79,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 79
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 533,
+      "positive_small_coordinates": 5,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 5
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 537,
+      "positive_small_coordinates": 9633,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 43,
+      "coordinate_gcd_counts": {
+        "1": 9633
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 541,
+      "positive_small_coordinates": 19,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 19
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 545,
+      "positive_small_coordinates": 6,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 6
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 549,
+      "positive_small_coordinates": 75,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 75
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 553,
+      "positive_small_coordinates": 10,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 10
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 557,
+      "positive_small_coordinates": 1241,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 10,
+      "coordinate_gcd_counts": {
+        "1": 1241
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 561,
+      "positive_small_coordinates": 298,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 3,
+      "coordinate_gcd_counts": {
+        "1": 298
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 565,
+      "positive_small_coordinates": 18,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 18
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 569,
+      "positive_small_coordinates": 155,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 155
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 573,
+      "positive_small_coordinates": 40,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 40
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 577,
+      "positive_small_coordinates": 71,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 71
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 581,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 585,
+      "positive_small_coordinates": 4747,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 24,
+      "coordinate_gcd_counts": {
+        "1": 4747
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 589,
+      "positive_small_coordinates": 3,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 3
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 593,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 597,
+      "positive_small_coordinates": 2393,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 19,
+      "coordinate_gcd_counts": {
+        "1": 2393
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 601,
+      "positive_small_coordinates": 17,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 17
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 605,
+      "positive_small_coordinates": 39,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 39
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 609,
+      "positive_small_coordinates": 879,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 7,
+      "coordinate_gcd_counts": {
+        "1": 605,
+        "17": 274
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 613,
+      "positive_small_coordinates": 146,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 146
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 617,
+      "positive_small_coordinates": 73,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 73
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 621,
+      "positive_small_coordinates": 590,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 590
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 625,
+      "positive_small_coordinates": 72,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 72
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 629,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 633,
+      "positive_small_coordinates": 294,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 294
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 637,
+      "positive_small_coordinates": 9,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 9
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 641,
+      "positive_small_coordinates": 44,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 44
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 645,
+      "positive_small_coordinates": 2387,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 14,
+      "coordinate_gcd_counts": {
+        "1": 2387
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 649,
+      "positive_small_coordinates": 17,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 17
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 653,
+      "positive_small_coordinates": 32,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 32
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 657,
+      "positive_small_coordinates": 76145,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 303,
+      "coordinate_gcd_counts": {
+        "1": 76145
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 661,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 665,
+      "positive_small_coordinates": 9,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 9
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 669,
+      "positive_small_coordinates": 151,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 3,
+      "coordinate_gcd_counts": {
+        "1": 151
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 673,
+      "positive_small_coordinates": 69,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 69
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 677,
+      "positive_small_coordinates": 605,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 4,
+      "coordinate_gcd_counts": {
+        "1": 605
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 681,
+      "positive_small_coordinates": 2374,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 14,
+      "coordinate_gcd_counts": {
+        "1": 2374
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 685,
+      "positive_small_coordinates": 42,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 42
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 689,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 693,
+      "positive_small_coordinates": 9489,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 40,
+      "coordinate_gcd_counts": {
+        "1": 9489
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 697,
+      "positive_small_coordinates": 328,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 328
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 701,
+      "positive_small_coordinates": 12,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 12
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 705,
+      "positive_small_coordinates": 143,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 143
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 709,
+      "positive_small_coordinates": 34,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 34
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 713,
+      "positive_small_coordinates": 20,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 20
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 717,
+      "positive_small_coordinates": 9499,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 35,
+      "coordinate_gcd_counts": {
+        "1": 9499
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 721,
+      "positive_small_coordinates": 43,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 43
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 725,
+      "positive_small_coordinates": 80,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 80
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 729,
+      "positive_small_coordinates": 36,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 36
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 733,
+      "positive_small_coordinates": 38,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 38
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 737,
+      "positive_small_coordinates": 11,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 11
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 741,
+      "positive_small_coordinates": 70,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 70
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 745,
+      "positive_small_coordinates": 220,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 151,
+        "17": 69
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 749,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 753,
+      "positive_small_coordinates": 9975,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 37,
+      "coordinate_gcd_counts": {
+        "1": 9975
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 757,
+      "positive_small_coordinates": 145,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 3,
+      "coordinate_gcd_counts": {
+        "1": 145
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 761,
+      "positive_small_coordinates": 10,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 10
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 765,
+      "positive_small_coordinates": 18,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 18
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 769,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 773,
+      "positive_small_coordinates": 40,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 40
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 777,
+      "positive_small_coordinates": 9447,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 28,
+      "coordinate_gcd_counts": {
+        "1": 9447
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 781,
+      "positive_small_coordinates": 73,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 73
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 785,
+      "positive_small_coordinates": 9,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 9
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 789,
+      "positive_small_coordinates": 9510,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 29,
+      "coordinate_gcd_counts": {
+        "1": 9510
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 793,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 797,
+      "positive_small_coordinates": 10,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 10
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 801,
+      "positive_small_coordinates": 297,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 297
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 805,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 809,
+      "positive_small_coordinates": 76,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 76
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 813,
+      "positive_small_coordinates": 589,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 3,
+      "coordinate_gcd_counts": {
+        "1": 589
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 817,
+      "positive_small_coordinates": 283,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 283
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 821,
+      "positive_small_coordinates": 18,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 18
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 825,
+      "positive_small_coordinates": 296,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 296
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 829,
+      "positive_small_coordinates": 18,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 18
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 833,
+      "positive_small_coordinates": 608,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 5,
+      "coordinate_gcd_counts": {
+        "1": 608
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 837,
+      "positive_small_coordinates": 152218,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 530,
+      "coordinate_gcd_counts": {
+        "1": 152218
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 841,
+      "positive_small_coordinates": 3,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 3
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 845,
+      "positive_small_coordinates": 5,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 5
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 849,
+      "positive_small_coordinates": 79,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 79
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 853,
+      "positive_small_coordinates": 7,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 7
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 857,
+      "positive_small_coordinates": 79,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 79
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 861,
+      "positive_small_coordinates": 590,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 590
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 865,
+      "positive_small_coordinates": 627,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 627
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 869,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 873,
+      "positive_small_coordinates": 69,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 69
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 877,
+      "positive_small_coordinates": 299,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 299
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 881,
+      "positive_small_coordinates": 7162,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 17,
+      "coordinate_gcd_counts": {
+        "1": 4781,
+        "17": 2381
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 885,
+      "positive_small_coordinates": 149,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 149
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 889,
+      "positive_small_coordinates": 10,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 10
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 893,
+      "positive_small_coordinates": 148,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 148
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 897,
+      "positive_small_coordinates": 9635,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 24,
+      "coordinate_gcd_counts": {
+        "1": 9635
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 901,
+      "positive_small_coordinates": 19,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 19
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 905,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 909,
+      "positive_small_coordinates": 4757,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 17,
+      "coordinate_gcd_counts": {
+        "1": 4757
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 913,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 917,
+      "positive_small_coordinates": 75,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 75
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 921,
+      "positive_small_coordinates": 76150,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 224,
+      "coordinate_gcd_counts": {
+        "1": 76150
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 925,
+      "positive_small_coordinates": 20,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 20
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 929,
+      "positive_small_coordinates": 39,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 39
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 933,
+      "positive_small_coordinates": 2382,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 5,
+      "coordinate_gcd_counts": {
+        "1": 2382
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 937,
+      "positive_small_coordinates": 146,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 146
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 941,
+      "positive_small_coordinates": 4,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 4
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 945,
+      "positive_small_coordinates": 74,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 74
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 949,
+      "positive_small_coordinates": 35,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 35
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 953,
+      "positive_small_coordinates": 18,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 18
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 957,
+      "positive_small_coordinates": 594,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 594
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 961,
+      "positive_small_coordinates": 21,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 21
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 965,
+      "positive_small_coordinates": 299,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 299
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 969,
+      "positive_small_coordinates": 38077,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 110,
+      "coordinate_gcd_counts": {
+        "1": 38077
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 973,
+      "positive_small_coordinates": 7,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 7
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 977,
+      "positive_small_coordinates": 76126,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 227,
+      "coordinate_gcd_counts": {
+        "1": 76126
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 981,
+      "positive_small_coordinates": 1181,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 4,
+      "coordinate_gcd_counts": {
+        "1": 1181
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 985,
+      "positive_small_coordinates": 2396,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 5,
+      "coordinate_gcd_counts": {
+        "1": 2396
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 989,
+      "positive_small_coordinates": 40,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 40
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 993,
+      "positive_small_coordinates": 21,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 21
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 997,
+      "positive_small_coordinates": 606,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 3,
+      "coordinate_gcd_counts": {
+        "1": 606
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1001,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1005,
+      "positive_small_coordinates": 76134,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 216,
+      "coordinate_gcd_counts": {
+        "1": 76134
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1009,
+      "positive_small_coordinates": 312,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 312
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1013,
+      "positive_small_coordinates": 36,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 36
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1017,
+      "positive_small_coordinates": 114115,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 317,
+      "coordinate_gcd_counts": {
+        "1": 76134,
+        "17": 37981
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1021,
+      "positive_small_coordinates": 7,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 7
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1025,
+      "positive_small_coordinates": 19,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 19
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1029,
+      "positive_small_coordinates": 305,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 305
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1033,
+      "positive_small_coordinates": 46,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 46
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1037,
+      "positive_small_coordinates": 1200,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 1200
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1041,
+      "positive_small_coordinates": 9471,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 21,
+      "coordinate_gcd_counts": {
+        "1": 9471
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1045,
+      "positive_small_coordinates": 36,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 36
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1049,
+      "positive_small_coordinates": 6,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 6
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1053,
+      "positive_small_coordinates": 1184,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 1184
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1057,
+      "positive_small_coordinates": 310,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 2,
+      "coordinate_gcd_counts": {
+        "1": 310
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1061,
+      "positive_small_coordinates": 4753,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 17,
+      "coordinate_gcd_counts": {
+        "1": 4753
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1065,
+      "positive_small_coordinates": 13,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 13
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1069,
+      "positive_small_coordinates": 11,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 11
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1073,
+      "positive_small_coordinates": 71,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 71
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1077,
+      "positive_small_coordinates": 76142,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 165,
+      "coordinate_gcd_counts": {
+        "1": 76142
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1081,
+      "positive_small_coordinates": 10,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 10
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1085,
+      "positive_small_coordinates": 18,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 18
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1089,
+      "positive_small_coordinates": 19048,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 46,
+      "coordinate_gcd_counts": {
+        "1": 19048
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1093,
+      "positive_small_coordinates": 8,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 8
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1097,
+      "positive_small_coordinates": 76121,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 182,
+      "coordinate_gcd_counts": {
+        "1": 76121
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1101,
+      "positive_small_coordinates": 148,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 148
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1105,
+      "positive_small_coordinates": 45,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 45
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1109,
+      "positive_small_coordinates": 3,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 3
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1113,
+      "positive_small_coordinates": 2391,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 5,
+      "coordinate_gcd_counts": {
+        "1": 2391
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1117,
+      "positive_small_coordinates": 1200,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 5,
+      "coordinate_gcd_counts": {
+        "1": 1200
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1121,
+      "positive_small_coordinates": 9,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 9
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1125,
+      "positive_small_coordinates": 2383,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 8,
+      "coordinate_gcd_counts": {
+        "1": 2383
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1129,
+      "positive_small_coordinates": 7,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 7
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1133,
+      "positive_small_coordinates": 11,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 11
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1137,
+      "positive_small_coordinates": 4757,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 13,
+      "coordinate_gcd_counts": {
+        "1": 4757
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1141,
+      "positive_small_coordinates": 153,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 153
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1145,
+      "positive_small_coordinates": 33,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 33
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1149,
+      "positive_small_coordinates": 284,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 284
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1153,
+      "positive_small_coordinates": 299,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 151,
+        "17": 148
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1157,
+      "positive_small_coordinates": 600,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 600
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1161,
+      "positive_small_coordinates": 37,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 37
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1165,
+      "positive_small_coordinates": 8,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 8
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1169,
+      "positive_small_coordinates": 19,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 19
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1173,
+      "positive_small_coordinates": 38067,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 81,
+      "coordinate_gcd_counts": {
+        "1": 38067
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1177,
+      "positive_small_coordinates": 4753,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 11,
+      "coordinate_gcd_counts": {
+        "1": 4753
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1181,
+      "positive_small_coordinates": 19,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 19
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1185,
+      "positive_small_coordinates": 38044,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 90,
+      "coordinate_gcd_counts": {
+        "1": 38044
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1189,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1193,
+      "positive_small_coordinates": 1241,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 4,
+      "coordinate_gcd_counts": {
+        "1": 1241
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1197,
+      "positive_small_coordinates": 4769,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 15,
+      "coordinate_gcd_counts": {
+        "1": 4769
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1201,
+      "positive_small_coordinates": 42,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 42
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1205,
+      "positive_small_coordinates": 10,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 10
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1209,
+      "positive_small_coordinates": 85,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 85
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1213,
+      "positive_small_coordinates": 24,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 24
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1217,
+      "positive_small_coordinates": 305,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 305
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1221,
+      "positive_small_coordinates": 2352,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 2352
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1225,
+      "positive_small_coordinates": 2,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 2
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1229,
+      "positive_small_coordinates": 598,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 7,
+      "coordinate_gcd_counts": {
+        "1": 598
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1233,
+      "positive_small_coordinates": 596,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 1,
+      "coordinate_gcd_counts": {
+        "1": 596
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1237,
+      "positive_small_coordinates": 73,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 73
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1241,
+      "positive_small_coordinates": 146,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 146
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1245,
+      "positive_small_coordinates": 303,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 303
+      },
+      "candidates": []
+    },
+    {
+      "exponent": 1249,
+      "positive_small_coordinates": 11,
+      "pairs_within_continuous_coverage": 0,
+      "in_angular_band": 0,
+      "coordinate_gcd_counts": {
+        "1": 11
+      },
+      "candidates": []
+    }
+  ],
+  "completed_through": 1249
+}

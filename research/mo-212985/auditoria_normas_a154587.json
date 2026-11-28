@@ -1,0 +1,742 @@
+{
+  "source": "https://github.com/oeis/oeisdata/blob/main/seq/A154/A154587.seq",
+  "source_blob_sha": "11af9d3d08d13cdb37131aa27a78c0497e9faab9",
+  "count": 13,
+  "prime_sum_algorithms": [
+    "--deleglise_rivat",
+    "--lmo"
+  ],
+  "pari_certified": true,
+  "axler_floor": 905238547,
+  "counts": {
+    "no_norm_representation": 9,
+    "representations_miss_true_cut": 3,
+    "hits_true_cut": 1
+  },
+  "rows": [
+    {
+      "Y": 5,
+      "p": 3,
+      "B": 4,
+      "U": 5,
+      "S": 0,
+      "N": 1,
+      "factors": [],
+      "inert_odd": [],
+      "reduced_classes": 1,
+      "classification": "representations_miss_true_cut",
+      "closest_B_distance": 1,
+      "closest_cuts": [
+        {
+          "B": 3,
+          "t": 2,
+          "signed_B_offset": -1,
+          "U_required": 3,
+          "axler": "below_axler_domain"
+        }
+      ],
+      "hits": [],
+      "axler_possible_maximum_B": 0,
+      "axler_survivors": [],
+      "orbits": [
+        {
+          "reduced_pair": [
+            1,
+            0
+          ],
+          "cuts_through_first_above_cap": [
+            {
+              "B": 3,
+              "t": 2,
+              "signed_B_offset": -1,
+              "U_required": 3,
+              "axler": "below_axler_domain"
+            },
+            {
+              "B": 20,
+              "t": 14,
+              "signed_B_offset": 16,
+              "U_required": 105,
+              "axler": "below_axler_domain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Y": 28,
+      "p": 11,
+      "B": 9,
+      "U": 17,
+      "S": 11,
+      "N": 89,
+      "factors": [
+        [
+          89,
+          1,
+          1
+        ]
+      ],
+      "inert_odd": [],
+      "reduced_classes": 2,
+      "classification": "hits_true_cut",
+      "closest_B_distance": 0,
+      "closest_cuts": [
+        {
+          "B": 9,
+          "t": 7,
+          "signed_B_offset": 0,
+          "U_required": 17,
+          "axler": "below_axler_domain"
+        }
+      ],
+      "hits": [
+        {
+          "B": 9,
+          "t": 7,
+          "signed_B_offset": 0,
+          "U_required": 17,
+          "axler": "below_axler_domain"
+        }
+      ],
+      "axler_possible_maximum_B": 6,
+      "axler_survivors": [],
+      "orbits": [
+        {
+          "reduced_pair": [
+            11,
+            4
+          ],
+          "cuts_through_first_above_cap": [
+            {
+              "B": 9,
+              "t": 7,
+              "signed_B_offset": 0,
+              "U_required": 17,
+              "axler": "below_axler_domain"
+            },
+            {
+              "B": 58,
+              "t": 41,
+              "signed_B_offset": 49,
+              "U_required": 850,
+              "axler": "below_axler_domain"
+            }
+          ]
+        },
+        {
+          "reduced_pair": [
+            17,
+            10
+          ],
+          "cuts_through_first_above_cap": [
+            {
+              "B": 18,
+              "t": 13,
+              "signed_B_offset": 9,
+              "U_required": 80,
+              "axler": "below_axler_domain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Y": 71208,
+      "p": 967,
+      "B": 414,
+      "U": 14697,
+      "S": 56511,
+      "N": 452089,
+      "factors": [
+        [
+          11,
+          1,
+          -1
+        ],
+        [
+          73,
+          1,
+          1
+        ],
+        [
+          563,
+          1,
+          -1
+        ]
+      ],
+      "inert_odd": [
+        [
+          11,
+          1
+        ],
+        [
+          563,
+          1
+        ]
+      ],
+      "reduced_classes": 0,
+      "classification": "no_norm_representation",
+      "closest_B_distance": null,
+      "closest_cuts": [],
+      "hits": [],
+      "axler_possible_maximum_B": 474,
+      "axler_survivors": [],
+      "orbits": []
+    },
+    {
+      "Y": 74139,
+      "p": 983,
+      "B": 423,
+      "U": 15537,
+      "S": 58602,
+      "N": 468817,
+      "factors": [
+        [
+          468817,
+          1,
+          1
+        ]
+      ],
+      "inert_odd": [],
+      "reduced_classes": 2,
+      "classification": "representations_miss_true_cut",
+      "closest_B_distance": 152,
+      "closest_cuts": [
+        {
+          "B": 575,
+          "t": 473,
+          "signed_B_offset": 152,
+          "U_required": 53499,
+          "axler": "below_axler_domain"
+        }
+      ],
+      "hits": [],
+      "axler_possible_maximum_B": 483,
+      "axler_survivors": [],
+      "orbits": [
+        {
+          "reduced_pair": [
+            743,
+            204
+          ],
+          "cuts_through_first_above_cap": [
+            {
+              "B": 575,
+              "t": 473,
+              "signed_B_offset": 152,
+              "U_required": 53499,
+              "axler": "below_axler_domain"
+            }
+          ]
+        },
+        {
+          "reduced_pair": [
+            1413,
+            874
+          ],
+          "cuts_through_first_above_cap": [
+            {
+              "B": 1580,
+              "t": 1143,
+              "signed_B_offset": 1157,
+              "U_required": 595194,
+              "axler": "below_axler_domain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Y": 9260197734,
+      "p": 482593,
+      "B": 142511,
+      "U": 894566082,
+      "S": 8365631652,
+      "N": 66925053217,
+      "factors": [
+        [
+          11,
+          1,
+          -1
+        ],
+        [
+          139,
+          1,
+          -1
+        ],
+        [
+          211,
+          1,
+          -1
+        ],
+        [
+          207443,
+          1,
+          -1
+        ]
+      ],
+      "inert_odd": [
+        [
+          11,
+          1
+        ],
+        [
+          139,
+          1
+        ],
+        [
+          211,
+          1
+        ],
+        [
+          207443,
+          1
+        ]
+      ],
+      "reduced_classes": 0,
+      "classification": "no_norm_representation",
+      "closest_B_distance": null,
+      "closest_cuts": [],
+      "hits": [],
+      "axler_possible_maximum_B": 182927,
+      "axler_survivors": [],
+      "orbits": []
+    },
+    {
+      "Y": 12374540078,
+      "p": 561199,
+      "B": 164637,
+      "U": 1178213125,
+      "S": 11196326953,
+      "N": 89570615625,
+      "factors": [
+        [
+          3,
+          2,
+          -1
+        ],
+        [
+          5,
+          5,
+          -1
+        ],
+        [
+          3184733,
+          1,
+          -1
+        ]
+      ],
+      "inert_odd": [
+        [
+          5,
+          5
+        ],
+        [
+          3184733,
+          1
+        ]
+      ],
+      "reduced_classes": 0,
+      "classification": "no_norm_representation",
+      "closest_B_distance": null,
+      "closest_cuts": [],
+      "hits": [],
+      "axler_possible_maximum_B": 211624,
+      "axler_survivors": [],
+      "orbits": []
+    },
+    {
+      "Y": 7574780746329,
+      "p": 15592813,
+      "B": 4031808,
+      "U": 552959144007,
+      "S": 7021821602322,
+      "N": 56174572818577,
+      "factors": [
+        [
+          47,
+          1,
+          1
+        ],
+        [
+          323509,
+          1,
+          -1
+        ],
+        [
+          3694499,
+          1,
+          -1
+        ]
+      ],
+      "inert_odd": [
+        [
+          323509,
+          1
+        ],
+        [
+          3694499,
+          1
+        ]
+      ],
+      "reduced_classes": 0,
+      "classification": "no_norm_representation",
+      "closest_B_distance": null,
+      "closest_cuts": [],
+      "hits": [],
+      "axler_possible_maximum_B": 5299743,
+      "axler_survivors": [],
+      "orbits": []
+    },
+    {
+      "Y": 11101148723618,
+      "p": 18991039,
+      "B": 4878612,
+      "U": 799281238960,
+      "S": 10301867484658,
+      "N": 82414939877265,
+      "factors": [
+        [
+          3,
+          1,
+          -1
+        ],
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          827,
+          1,
+          -1
+        ],
+        [
+          30677,
+          1,
+          -1
+        ],
+        [
+          216569,
+          1,
+          1
+        ]
+      ],
+      "inert_odd": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          827,
+          1
+        ],
+        [
+          30677,
+          1
+        ]
+      ],
+      "reduced_classes": 0,
+      "classification": "no_norm_representation",
+      "closest_B_distance": null,
+      "closest_cuts": [],
+      "hits": [],
+      "axler_possible_maximum_B": 6419303,
+      "axler_survivors": [],
+      "orbits": []
+    },
+    {
+      "Y": 102581905748236,
+      "p": 59735051,
+      "B": 14793444,
+      "U": 6841094339054,
+      "S": 95740811409182,
+      "N": 765926491273457,
+      "factors": [
+        [
+          229,
+          1,
+          -1
+        ],
+        [
+          2083,
+          1,
+          -1
+        ],
+        [
+          5701,
+          1,
+          -1
+        ],
+        [
+          281651,
+          1,
+          -1
+        ]
+      ],
+      "inert_odd": [
+        [
+          229,
+          1
+        ],
+        [
+          2083,
+          1
+        ],
+        [
+          5701,
+          1
+        ],
+        [
+          281651,
+          1
+        ]
+      ],
+      "reduced_classes": 0,
+      "classification": "no_norm_representation",
+      "closest_B_distance": null,
+      "closest_cuts": [],
+      "hits": [],
+      "axler_possible_maximum_B": 19569446,
+      "axler_survivors": [],
+      "orbits": []
+    },
+    {
+      "Y": 3325997869054417,
+      "p": 357198967,
+      "B": 83961758,
+      "U": 198790576151744,
+      "S": 3127207292902673,
+      "N": 25017658343221385,
+      "factors": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          1103803,
+          1,
+          -1
+        ],
+        [
+          4532993359,
+          1,
+          1
+        ]
+      ],
+      "inert_odd": [
+        [
+          5,
+          1
+        ],
+        [
+          1103803,
+          1
+        ]
+      ],
+      "reduced_classes": 0,
+      "classification": "no_norm_representation",
+      "closest_B_distance": null,
+      "closest_cuts": [],
+      "hits": [],
+      "axler_possible_maximum_B": 111842876,
+      "axler_survivors": [],
+      "orbits": []
+    },
+    {
+      "Y": 2886018916559052244845,
+      "p": 388702976989,
+      "B": 77569266495,
+      "U": 122476635765897180915,
+      "S": 2763542280793155063930,
+      "N": 22108338246345240511441,
+      "factors": [
+        [
+          242204239,
+          1,
+          1
+        ],
+        [
+          91279732913119,
+          1,
+          1
+        ]
+      ],
+      "inert_odd": [],
+      "reduced_classes": 4,
+      "classification": "representations_miss_true_cut",
+      "closest_B_distance": 31537110440,
+      "closest_cuts": [
+        {
+          "B": 109106376935,
+          "t": 93357608285,
+          "signed_B_offset": 31537110440,
+          "U_required": 1594279231601274060825,
+          "axler": "upper_bound_tail_rejects"
+        }
+      ],
+      "hits": [],
+      "axler_possible_maximum_B": 105138808834,
+      "axler_survivors": [],
+      "orbits": [
+        {
+          "reduced_pair": [
+            155217679271,
+            31497537300
+          ],
+          "cuts_through_first_above_cap": [
+            {
+              "B": 109106376935,
+              "t": 93357608285,
+              "signed_B_offset": 31537110440,
+              "U_required": 1594279231601274060825,
+              "axler": "upper_bound_tail_rejects"
+            }
+          ]
+        },
+        {
+          "reduced_pair": [
+            197452192713,
+            91866833408
+          ],
+          "cuts_through_first_above_cap": [
+            {
+              "B": 190592929764,
+              "t": 144659513060,
+              "signed_B_offset": 113023663269,
+              "U_required": 7699645078657329974400,
+              "axler": "upper_bound_tail_rejects"
+            }
+          ]
+        },
+        {
+          "reduced_pair": [
+            224889244507,
+            119303885202
+          ],
+          "cuts_through_first_above_cap": [
+            {
+              "B": 231748507455,
+              "t": 172096564854,
+              "signed_B_offset": 154179240960,
+              "U_required": 12045071536566407239155,
+              "axler": "upper_bound_tail_rejects"
+            }
+          ]
+        },
+        {
+          "reduced_pair": [
+            339662888613,
+            215942746642
+          ],
+          "cuts_through_first_above_cap": [
+            {
+              "B": 385774190948,
+              "t": 277802817627,
+              "signed_B_offset": 308204924453,
+              "U_required": 35823660460095857300448,
+              "axler": "upper_bound_tail_rejects"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Y": 46437379006448216748610,
+      "p": 1600816664717,
+      "B": 310800308114,
+      "U": 1861036755585850523945,
+      "S": 44576342250862366224665,
+      "N": 356610738006898929797321,
+      "factors": [
+        [
+          13,
+          1,
+          -1
+        ],
+        [
+          107,
+          1,
+          -1
+        ],
+        [
+          3343,
+          1,
+          1
+        ],
+        [
+          76688617675935817,
+          1,
+          1
+        ]
+      ],
+      "inert_odd": [
+        [
+          13,
+          1
+        ],
+        [
+          107,
+          1
+        ]
+      ],
+      "reduced_classes": 0,
+      "classification": "no_norm_representation",
+      "closest_B_distance": null,
+      "closest_cuts": [],
+      "hits": [],
+      "axler_possible_maximum_B": 422262204090,
+      "axler_survivors": [],
+      "orbits": []
+    },
+    {
+      "Y": 120197329614203475099994,
+      "p": 2597969646739,
+      "B": 499848655087,
+      "U": 4727009382187794716334,
+      "S": 115470320232015680383660,
+      "N": 923762561856125443069281,
+      "factors": [
+        [
+          3,
+          1,
+          -1
+        ],
+        [
+          13901,
+          1,
+          -1
+        ],
+        [
+          22150985824907691127,
+          1,
+          1
+        ]
+      ],
+      "inert_odd": [
+        [
+          3,
+          1
+        ],
+        [
+          13901,
+          1
+        ]
+      ],
+      "reduced_classes": 0,
+      "classification": "no_norm_representation",
+      "closest_B_distance": null,
+      "closest_cuts": [],
+      "hits": [],
+      "axler_possible_maximum_B": 679618481890,
+      "axler_survivors": [],
+      "orbits": []
+    }
+  ]
+}

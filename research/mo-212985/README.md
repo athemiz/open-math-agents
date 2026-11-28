@@ -246,3 +246,7 @@ At any potential further intersection, none of the 118 adjacent triangular indic
 ## Powers in the actual interval of prime summands
 
 If the sum of primes between the lower nonprime cutoff and the upper prime endpoint is a power of two, its exponent is 1 modulo 4 and at least 9, by the official-prefix Lean theorem. For twice a fourth power, the associated quartic plus one has two nontrivial factors of controlled size. A separate comparison of the prime sums before and after the terminal prime gives cofactor restrictions on coincident square classes. [Power-of-two and cube cases](PowersOfTwoInThePrimeInterval.md) · [The quartic norm and its factors](QuartasPotenciasNaDiferenca.md) · [Crossed products at the last prime](ProdutosCruzadosDoSalto.md).
+
+## A lower bound of 378 digits for a power-of-two interval sum
+
+At a triple coincidence, a power-of-two sum of the primes between the two endpoints has exponent at least 1253. Two independent enumerations agreed at each of the 291 eligible exponents from 89 through 1249. A separate audit enumerates the norm solutions for each of the 13 positive prime-sum and nonprime-sum coincidences in the cited OEIS record. Only 28 attains its true lower endpoint among these entries. [Derivation and reproducible search](DyadicPrimeIntervalBound.md) · [Audit of the 13 known coincidences](auditoria_normas_a154587.md).
