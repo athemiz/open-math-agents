@@ -242,3 +242,7 @@ For a common positive value s, count its terminal prime once. In a dyadic range 
 ## Changing both indices near an exact intersection
 
 At any potential further intersection, none of the 118 adjacent triangular indices at distance 1 through 59 can give a triangular mixed sum at any lower cutoff within 2,300,000 integers. Two implementations independently enumerate the corresponding rectangles at ten known triangular prime sums. A separate proof shows why simultaneous proportional reduction of the three endpoints, including substitution of the ordinal of the terminal prime, cannot descend to a smaller positive coincidence. [The integer exclusion and its Lean proof](TwoIndexTriangularWindow.md) · [Proportional scaling of the actual prefixes](DescidaProporcionalDosPrefixos.md).
+
+## Powers in the actual interval of prime summands
+
+If the sum of primes between the lower nonprime cutoff and the upper prime endpoint is a power of two, its exponent is 1 modulo 4 and at least 9, by the official-prefix Lean theorem. For twice a fourth power, the associated quartic plus one has two nontrivial factors of controlled size. A separate comparison of the prime sums before and after the terminal prime gives cofactor restrictions on coincident square classes. [Power-of-two and cube cases](PowersOfTwoInThePrimeInterval.md) · [The quartic norm and its factors](QuartasPotenciasNaDiferenca.md) · [Crossed products at the last prime](ProdutosCruzadosDoSalto.md).
