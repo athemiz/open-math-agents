@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 210,306,232,365,867,099**. Exhaustive computational searches extend the inclusive bound to **1,001,680,542,357,579,626,122,652,208**. A mathematical argument bounds the total number of common values through V by V to the power 77/258 times a fixed power of log V. The unrestricted conjecture remains open. [Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Latest computational certificate](conjectura-nov29/contraexemplo/README.md) · [Proof of the counting bound](conjectura-nov29/contagem/ExactCountParameters.md).
+Lean proves that **28 is the only common value through 210,306,232,365,867,099**. Exhaustive computations extend the inclusive bound to **1,023,828,416,264,468,708,305,655,810**. The unrestricted uniqueness conjecture remains open. [Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Latest computational certificate](conjectura-nov29/novo-fronte/README.md) · [Counting bound for the three sums](conjectura-nov29/contagem/ExactCountParameters.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -510,3 +510,7 @@ Put d = 2t + 1 − 2j and g = gcd(i,j,d), where t, i and j count the triangular,
 ## A power saving for repeated primitive ranks and four exact denominator exclusions
 
 At fixed positive primitive numerator k, the number of triples through last nonprime cutoff X is O_k(Y^(39/40) (log Y)^(1/40)), with Y = log log X. Integer differences and a quantitative estimate for exponential expressions exclude additive cubes of four steps in the primitive determinants. Independent summatory calculations also show that 28 is unique when the reduced denominator of (2t+1)/j is at most 33. A separate result realizes prescribed pairs of modular overshoots with the prime cutoff canonical for both masses. [Proof of the counting estimate](conjectura-nov29/ranks/PrimitivePatterns.md) · [Four exact crossings](conjectura-nov29/ranks/LowerRankBrackets.md) · [Modular overshoots](conjectura-nov29/contagem/TwoCanonicalOvershoots.md).
+
+## Half a trillion consecutive positions beyond the previous frontier
+
+Two exact triangularity checks agree on the next 500,000,000,000 positions. Both use libprimesieve and find no triangular nonprime prefix. Direct Deléglise–Rivat and Lagarias–Miller–Odlyzko sums confirm the two ends of the range and the consecutive prime prefix sums used to extend the inclusive bound. The ranks also imply that any second common value must have over 5.52981492 times as many nonprime as prime summands. [Certificate, endpoints and replay](conjectura-nov29/novo-fronte/README.md).
