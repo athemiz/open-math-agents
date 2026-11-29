@@ -1,0 +1,5 @@
+'OMA.S_mo_212985.PellCandidates.exhaustive_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PellCandidates.all_five_through_ten_to_thirty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.PellCandidates.twice_square_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

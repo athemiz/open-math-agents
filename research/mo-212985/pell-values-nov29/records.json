@@ -1,0 +1,1077 @@
+{
+  "inclusive_limit": 1000000000000000000000000000000,
+  "rows": [
+    {
+      "value": 1,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 1,
+      "triangular_index": 1,
+      "nonprime": {
+        "cutoff": 1,
+        "before": 0,
+        "at": 1
+      },
+      "prime": {
+        "cutoff": 2,
+        "before": 0,
+        "at": 2
+      }
+    },
+    {
+      "value": 3,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 1,
+      "triangular_index": 2,
+      "nonprime": {
+        "cutoff": 4,
+        "before": 1,
+        "at": 5
+      },
+      "prime": {
+        "cutoff": 3,
+        "before": 2,
+        "at": 5
+      }
+    },
+    {
+      "value": 6,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 1,
+      "triangular_index": 3,
+      "nonprime": {
+        "cutoff": 6,
+        "before": 5,
+        "at": 11
+      },
+      "prime": {
+        "cutoff": 5,
+        "before": 5,
+        "at": 10
+      }
+    },
+    {
+      "value": 28,
+      "squarefree_part": 7,
+      "square_root_of_quotient": 2,
+      "triangular_index": 7,
+      "nonprime": {
+        "cutoff": 9,
+        "before": 19,
+        "at": 28
+      },
+      "prime": {
+        "cutoff": 11,
+        "before": 17,
+        "at": 28
+      }
+    },
+    {
+      "value": 36,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 6,
+      "triangular_index": 8,
+      "nonprime": {
+        "cutoff": 10,
+        "before": 28,
+        "at": 38
+      },
+      "prime": {
+        "cutoff": 13,
+        "before": 28,
+        "at": 41
+      }
+    },
+    {
+      "value": 45,
+      "squarefree_part": 5,
+      "square_root_of_quotient": 3,
+      "triangular_index": 9,
+      "nonprime": {
+        "cutoff": 12,
+        "before": 38,
+        "at": 50
+      },
+      "prime": {
+        "cutoff": 17,
+        "before": 41,
+        "at": 58
+      }
+    },
+    {
+      "value": 300,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 10,
+      "triangular_index": 24,
+      "nonprime": {
+        "cutoff": 28,
+        "before": 278,
+        "at": 306
+      },
+      "prime": {
+        "cutoff": 47,
+        "before": 281,
+        "at": 328
+      }
+    },
+    {
+      "value": 1176,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 14,
+      "triangular_index": 48,
+      "nonprime": {
+        "cutoff": 56,
+        "before": 1159,
+        "at": 1215
+      },
+      "prime": {
+        "cutoff": 103,
+        "before": 1161,
+        "at": 1264
+      }
+    },
+    {
+      "value": 1225,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 35,
+      "triangular_index": 49,
+      "nonprime": {
+        "cutoff": 57,
+        "before": 1215,
+        "at": 1272
+      },
+      "prime": {
+        "cutoff": 103,
+        "before": 1161,
+        "at": 1264
+      }
+    },
+    {
+      "value": 25200,
+      "squarefree_part": 7,
+      "square_root_of_quotient": 60,
+      "triangular_index": 224,
+      "nonprime": {
+        "cutoff": 249,
+        "before": 25046,
+        "at": 25295
+      },
+      "prime": {
+        "cutoff": 557,
+        "before": 24680,
+        "at": 25237
+      }
+    },
+    {
+      "value": 29403,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 99,
+      "triangular_index": 242,
+      "nonprime": {
+        "cutoff": 268,
+        "before": 29177,
+        "at": 29445
+      },
+      "prime": {
+        "cutoff": 601,
+        "before": 29296,
+        "at": 29897
+      }
+    },
+    {
+      "value": 41616,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 204,
+      "triangular_index": 288,
+      "nonprime": {
+        "cutoff": 320,
+        "before": 41517,
+        "at": 41837
+      },
+      "prime": {
+        "cutoff": 719,
+        "before": 41022,
+        "at": 41741
+      }
+    },
+    {
+      "value": 64980,
+      "squarefree_part": 5,
+      "square_root_of_quotient": 114,
+      "triangular_index": 360,
+      "nonprime": {
+        "cutoff": 396,
+        "before": 64720,
+        "at": 65116
+      },
+      "prime": {
+        "cutoff": 919,
+        "before": 64615,
+        "at": 65534
+      }
+    },
+    {
+      "value": 228150,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 195,
+      "triangular_index": 675,
+      "nonprime": {
+        "cutoff": 737,
+        "before": 228015,
+        "at": 228752
+      },
+      "prime": {
+        "cutoff": 1789,
+        "before": 227618,
+        "at": 229407
+      }
+    },
+    {
+      "value": 1413721,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 1189,
+      "triangular_index": 1681,
+      "nonprime": {
+        "cutoff": 1815,
+        "before": 1413186,
+        "at": 1415001
+      },
+      "prime": {
+        "cutoff": 4783,
+        "before": 1411154,
+        "at": 1415937
+      }
+    },
+    {
+      "value": 2881200,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 980,
+      "triangular_index": 2400,
+      "nonprime": {
+        "cutoff": 2578,
+        "before": 2880647,
+        "at": 2883225
+      },
+      "prime": {
+        "cutoff": 6959,
+        "before": 2879665,
+        "at": 2886624
+      }
+    },
+    {
+      "value": 22629628,
+      "squarefree_part": 7,
+      "square_root_of_quotient": 1798,
+      "triangular_index": 6727,
+      "nonprime": {
+        "cutoff": 7166,
+        "before": 22623478,
+        "at": 22630644
+      },
+      "prime": {
+        "cutoff": 20731,
+        "before": 22615694,
+        "at": 22636425
+      }
+    },
+    {
+      "value": 44259936,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 2716,
+      "triangular_index": 9408,
+      "nonprime": {
+        "cutoff": 10000,
+        "before": 44258604,
+        "at": 44268604
+      },
+      "prime": {
+        "cutoff": 29429,
+        "before": 44249982,
+        "at": 44279411
+      }
+    },
+    {
+      "value": 48024900,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 6930,
+      "triangular_index": 9800,
+      "nonprime": {
+        "cutoff": 10413,
+        "before": 48014577,
+        "at": 48024990
+      },
+      "prime": {
+        "cutoff": 30829,
+        "before": 48016807,
+        "at": 48047636
+      }
+    },
+    {
+      "value": 93701205,
+      "squarefree_part": 5,
+      "square_root_of_quotient": 4329,
+      "triangular_index": 13689,
+      "nonprime": {
+        "cutoff": 14504,
+        "before": 93690786,
+        "at": 93705290
+      },
+      "prime": {
+        "cutoff": 43669,
+        "before": 93689751,
+        "at": 93733420
+      }
+    },
+    {
+      "value": 282328203,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 9701,
+      "triangular_index": 23762,
+      "nonprime": {
+        "cutoff": 25096,
+        "before": 282311012,
+        "at": 282336108
+      },
+      "prime": {
+        "cutoff": 77951,
+        "before": 282267050,
+        "at": 282345001
+      }
+    },
+    {
+      "value": 1631432881,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 40391,
+      "triangular_index": 57121,
+      "nonprime": {
+        "cutoff": 60060,
+        "before": 1631422895,
+        "at": 1631482955
+      },
+      "prime": {
+        "cutoff": 195161,
+        "before": 1631357937,
+        "at": 1631553098
+      }
+    },
+    {
+      "value": 8586199446,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 37829,
+      "triangular_index": 131043,
+      "nonprime": {
+        "cutoff": 137249,
+        "before": 8586118064,
+        "at": 8586255313
+      },
+      "prime": {
+        "cutoff": 464327,
+        "before": 8586030806,
+        "at": 8586495133
+      }
+    },
+    {
+      "value": 20321380800,
+      "squarefree_part": 7,
+      "square_root_of_quotient": 53880,
+      "triangular_index": 201600,
+      "nonprime": {
+        "cutoff": 210778,
+        "before": 20321301015,
+        "at": 20321511793
+      },
+      "prime": {
+        "cutoff": 726463,
+        "before": 20320919072,
+        "at": 20321645535
+      }
+    },
+    {
+      "value": 27665282700,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 96030,
+      "triangular_index": 235224,
+      "nonprime": {
+        "cutoff": 245772,
+        "before": 27665056123,
+        "at": 27665301895
+      },
+      "prime": {
+        "cutoff": 852829,
+        "before": 27665205070,
+        "at": 27666057899
+      }
+    },
+    {
+      "value": 55420693056,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 235416,
+      "triangular_index": 332928,
+      "nonprime": {
+        "cutoff": 347424,
+        "before": 55420521477,
+        "at": 55420868901
+      },
+      "prime": {
+        "cutoff": 1223309,
+        "before": 55419499668,
+        "at": 55420722977
+      }
+    },
+    {
+      "value": 135117072720,
+      "squarefree_part": 5,
+      "square_root_of_quotient": 164388,
+      "triangular_index": 519840,
+      "nonprime": {
+        "cutoff": 541618,
+        "before": 135116968190,
+        "at": 135117509808
+      },
+      "prime": {
+        "cutoff": 1942387,
+        "before": 135115263842,
+        "at": 135117206229
+      }
+    },
+    {
+      "value": 1665678432600,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 526890,
+      "triangular_index": 1825200,
+      "nonprime": {
+        "cutoff": 1894426,
+        "before": 1665678314811,
+        "at": 1665680209237
+      },
+      "prime": {
+        "cutoff": 7130789,
+        "before": 1665673214583,
+        "at": 1665680345372
+      }
+    },
+    {
+      "value": 1882672131025,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 1372105,
+      "triangular_index": 1940449,
+      "nonprime": {
+        "cutoff": 2013700,
+        "before": 1882670511137,
+        "at": 1882672524837
+      },
+      "prime": {
+        "cutoff": 7597531,
+        "before": 1882665523968,
+        "at": 1882673121499
+      }
+    },
+    {
+      "value": 2710915376403,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 950599,
+      "triangular_index": 2328482,
+      "nonprime": {
+        "cutoff": 2415148,
+        "before": 2710914304790,
+        "at": 2710916719938
+      },
+      "prime": {
+        "cutoff": 9173023,
+        "before": 2710914707946,
+        "at": 2710923880969
+      }
+    },
+    {
+      "value": 18248577328828,
+      "squarefree_part": 7,
+      "square_root_of_quotient": 1614602,
+      "triangular_index": 6041287,
+      "nonprime": {
+        "cutoff": 6251289,
+        "before": 18248575377688,
+        "at": 18248581628977
+      },
+      "prime": {
+        "cutoff": 24540847,
+        "before": 18248573990235,
+        "at": 18248598531082
+      }
+    },
+    {
+      "value": 63955431761796,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 7997214,
+      "triangular_index": 11309768,
+      "nonprime": {
+        "cutoff": 11686647,
+        "before": 63955423449404,
+        "at": 63955435136051
+      },
+      "prime": {
+        "cutoff": 46832167,
+        "before": 63955430531462,
+        "at": 63955477363629
+      }
+    },
+    {
+      "value": 194838725161125,
+      "squarefree_part": 5,
+      "square_root_of_quotient": 6242415,
+      "triangular_index": 19740249,
+      "nonprime": {
+        "cutoff": 20374500,
+        "before": 194838719632869,
+        "at": 194838740007369
+      },
+      "prime": {
+        "cutoff": 83099657,
+        "before": 194838659163106,
+        "at": 194838742262763
+      }
+    },
+    {
+      "value": 265642041604800,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 9409960,
+      "triangular_index": 23049600,
+      "nonprime": {
+        "cutoff": 23782857,
+        "before": 265642030263312,
+        "at": 265642054046169
+      },
+      "prime": {
+        "cutoff": 97469413,
+        "before": 265641991016990,
+        "at": 265642088486403
+      }
+    },
+    {
+      "value": 323133029724966,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 7338631,
+      "triangular_index": 25421763,
+      "nonprime": {
+        "cutoff": 26225468,
+        "before": 323133009321346,
+        "at": 323133035546814
+      },
+      "prime": {
+        "cutoff": 107799539,
+        "before": 323132954895811,
+        "at": 323133062695350
+      }
+    },
+    {
+      "value": 2172602007770041,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 46611179,
+      "triangular_index": 65918161,
+      "nonprime": {
+        "cutoff": 67884092,
+        "before": 2172601961882626,
+        "at": 2172602029766718
+      },
+      "prime": {
+        "cutoff": 287046677,
+        "before": 2172601941843632,
+        "at": 2172602228890309
+      }
+    },
+    {
+      "value": 16387202119906800,
+      "squarefree_part": 7,
+      "square_root_of_quotient": 48384180,
+      "triangular_index": 181037024,
+      "nonprime": {
+        "cutoff": 186129675,
+        "before": 16387202040457683,
+        "at": 16387202226587358
+      },
+      "prime": {
+        "cutoff": 809601061,
+        "before": 16387201498108054,
+        "at": 16387202307709115
+      }
+    },
+    {
+      "value": 26030209161894003,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 93149001,
+      "triangular_index": 228167522,
+      "nonprime": {
+        "cutoff": 234502888,
+        "before": 26030209101162241,
+        "at": 26030209335665129
+      },
+      "prime": {
+        "cutoff": 1026410653,
+        "before": 26030208788538496,
+        "at": 26030209814949149
+      }
+    },
+    {
+      "value": 62686142088210816,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 102213944,
+      "triangular_index": 354079488,
+      "nonprime": {
+        "cutoff": 363677302,
+        "before": 62686141966375557,
+        "at": 62686142330052859
+      },
+      "prime": {
+        "cutoff": 1610470259,
+        "before": 62686141141855718,
+        "at": 62686142752325977
+      }
+    },
+    {
+      "value": 73804512832419600,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 271669860,
+      "triangular_index": 384199200,
+      "nonprime": {
+        "cutoff": 394567918,
+        "before": 73804512527910184,
+        "at": 73804512922478102
+      },
+      "prime": {
+        "cutoff": 1751001913,
+        "before": 73804512791057111,
+        "at": 73804514542059024
+      }
+    },
+    {
+      "value": 280957306565269620,
+      "squarefree_part": 5,
+      "square_root_of_quotient": 237047382,
+      "triangular_index": 749609640,
+      "nonprime": {
+        "cutoff": 769135347,
+        "before": 280957306182113450,
+        "at": 280957306951248797
+      },
+      "prime": {
+        "cutoff": 3472259321,
+        "before": 280957304826079006,
+        "at": 280957308298338327
+      }
+    },
+    {
+      "value": 2507180834294496361,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 1583407981,
+      "triangular_index": 2239277041,
+      "nonprime": {
+        "cutoff": 2294463611,
+        "before": 2507180834069472510,
+        "at": 2507180836363936121
+      },
+      "prime": {
+        "cutoff": 10639853893,
+        "before": 2507180828842312770,
+        "at": 2507180839482166663
+      }
+    },
+    {
+      "value": 2550694855824007500,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 922080050,
+      "triangular_index": 2258625624,
+      "nonprime": {
+        "cutoff": 2314265457,
+        "before": 2550694854689345751,
+        "at": 2550694857003611208
+      },
+      "prime": {
+        "cutoff": 10733892121,
+        "before": 2550694845612714631,
+        "at": 2550694856346606752
+      }
+    },
+    {
+      "value": 12160788432083173350,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 1423656585,
+      "triangular_index": 4931691075,
+      "nonprime": {
+        "cutoff": 5048679388,
+        "before": 12160788427225311003,
+        "at": 12160788432273990391
+      },
+      "prime": {
+        "cutoff": 23848097953,
+        "before": 12160788426243753584,
+        "at": 12160788450091851537
+      }
+    },
+    {
+      "value": 14715689255098977628,
+      "squarefree_part": 7,
+      "square_root_of_quotient": 1449910798,
+      "triangular_index": 5425069447,
+      "nonprime": {
+        "cutoff": 5553181572,
+        "before": 14715689254120035186,
+        "at": 14715689259673216758
+      },
+      "prime": {
+        "cutoff": 26288604317,
+        "before": 14715689233546805970,
+        "at": 14715689259835410287
+      }
+    },
+    {
+      "value": 85170343853180456676,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 9228778026,
+      "triangular_index": 13051463048,
+      "nonprime": {
+        "cutoff": 13347408838,
+        "before": 85170343845266551624,
+        "at": 85170343858613960462
+      },
+      "prime": {
+        "cutoff": 64440873247,
+        "before": 85170343852981595375,
+        "at": 85170343917422468622
+      }
+    },
+    {
+      "value": 249942065661590841003,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 9127651499,
+      "triangular_index": 22358088722,
+      "nonprime": {
+        "cutoff": 22852989936,
+        "before": 249942065644640662674,
+        "at": 249942065667493652610
+      },
+      "prime": {
+        "cutoff": 111629548073,
+        "before": 249942065652665988378,
+        "at": 249942065764295536451
+      }
+    },
+    {
+      "value": 405140241228393631005,
+      "squarefree_part": 5,
+      "square_root_of_quotient": 9001558101,
+      "triangular_index": 28465426089,
+      "nonprime": {
+        "cutoff": 29088850167,
+        "before": 405140241203931161992,
+        "at": 405140241233020012159
+      },
+      "prime": {
+        "cutoff": 142823214277,
+        "before": 405140241124469432569,
+        "at": 405140241267292646846
+      }
+    },
+    {
+      "value": 2359130269682047419096,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 19828978246,
+      "triangular_index": 68689595568,
+      "nonprime": {
+        "cutoff": 70138101208,
+        "before": 2359130269650103596051,
+        "at": 2359130269720241697259
+      },
+      "prime": {
+        "cutoff": 350743282061,
+        "before": 2359130269499369366493,
+        "at": 2359130269850112648554
+      }
+    },
+    {
+      "value": 2893284510173841030625,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 53789260175,
+      "triangular_index": 76069501249,
+      "nonprime": {
+        "cutoff": 77666761281,
+        "before": 2893284510124872726795,
+        "at": 2893284510202539488076
+      },
+      "prime": {
+        "cutoff": 389201433659,
+        "before": 2893284510121911223993,
+        "at": 2893284510511112657652
+      }
+    },
+    {
+      "value": 13214672563876762003200,
+      "squarefree_part": 7,
+      "square_root_of_quotient": 43448939760,
+      "triangular_index": 162571046400,
+      "nonprime": {
+        "cutoff": 165879129037,
+        "before": 13214672563770952812446,
+        "at": 13214672563936831941483
+      },
+      "prime": {
+        "cutoff": 843989102423,
+        "before": 13214672563573830632430,
+        "at": 13214672564417819734853
+      }
+    },
+    {
+      "value": 24491771739980078410800,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 90354434940,
+      "triangular_index": 221322261600,
+      "nonprime": {
+        "cutoff": 225770026113,
+        "before": 24491771739942370074458,
+        "at": 24491771740168140100571
+      },
+      "prime": {
+        "cutoff": 1155679162333,
+        "before": 24491771739393840201656,
+        "at": 24491771740549519363989
+      }
+    },
+    {
+      "value": 98286503002057414584576,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 313506783024,
+      "triangular_index": 443365544448,
+      "nonprime": {
+        "cutoff": 452033584858,
+        "before": 98286503001908959359438,
+        "at": 98286503002360992944296
+      },
+      "prime": {
+        "cutoff": 2344982582099,
+        "before": 98286503001656453667778,
+        "at": 98286503004001436249877
+      }
+    },
+    {
+      "value": 457659111529885116131286,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 276182038859,
+      "triangular_index": 956722646883,
+      "nonprime": {
+        "cutoff": 974881148512,
+        "before": 457659111529362699662057,
+        "at": 457659111530337580810569
+      },
+      "prime": {
+        "cutoff": 5130496826471,
+        "before": 457659111526988679273208,
+        "at": 457659111532119176099679
+      }
+    },
+    {
+      "value": 584211946894037050639680,
+      "squarefree_part": 5,
+      "square_root_of_quotient": 341822160456,
+      "triangular_index": 1080936581760,
+      "nonprime": {
+        "cutoff": 1101358046758,
+        "before": 584211946893626953830433,
+        "at": 584211946894728311877191
+      },
+      "prime": {
+        "cutoff": 5809115092691,
+        "before": 584211946892379448316331,
+        "at": 584211946898188563409022
+      }
+    },
+    {
+      "value": 2399943688452386093417403,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 894416697901,
+      "triangular_index": 2190864527282,
+      "nonprime": {
+        "cutoff": 2231179268129,
+        "before": 2399943688452328645761989,
+        "at": 2399943688454559825030118
+      },
+      "prime": {
+        "cutoff": 11919685290817,
+        "before": 2399943688441154175802379,
+        "at": 2399943688453073861093196
+      }
+    },
+    {
+      "value": 3338847817559778254844961,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 1827251437969,
+      "triangular_index": 2584123765441,
+      "nonprime": {
+        "cutoff": 2631387910375,
+        "before": 3338847817558712020651235,
+        "at": 3338847817561343408561610
+      },
+      "prime": {
+        "cutoff": 14099099338663,
+        "before": 3338847817556263397921683,
+        "at": 3338847817570362497260346
+      }
+    },
+    {
+      "value": 11866761246672077179896028,
+      "squarefree_part": 7,
+      "square_root_of_quotient": 1302018282002,
+      "triangular_index": 4871706322567,
+      "nonprime": {
+        "cutoff": 4958791434377,
+        "before": 11866761246667465945992206,
+        "at": 11866761246672424737426583
+      },
+      "prime": {
+        "cutoff": 26866656865351,
+        "before": 11866761246651795018403309,
+        "at": 11866761246678661675268660
+      }
+    },
+    {
+      "value": 88783508506528030482050400,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 3846719565780,
+      "triangular_index": 13325427460800,
+      "nonprime": {
+        "cutoff": 13555358913181,
+        "before": 88783508506514944612620872,
+        "at": 88783508506528499971534053
+      },
+      "prime": {
+        "cutoff": 74713308908569,
+        "before": 88783508506509823263996848,
+        "at": 88783508506584536572905417
+      }
+    },
+    {
+      "value": 113422539294030403250144100,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 10650001844790,
+      "triangular_index": 15061377048200,
+      "nonprime": {
+        "cutoff": 15320168979506,
+        "before": 113422539294019850833816085,
+        "at": 113422539294035171002795591
+      },
+      "prime": {
+        "cutoff": 84613488455267,
+        "before": 113422539293986505117533999,
+        "at": 113422539294071118605989266
+      }
+    },
+    {
+      "value": 235169989696593857076494700,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 8853812544070,
+      "triangular_index": 21687323011224,
+      "nonprime": {
+        "cutoff": 22055354951688,
+        "before": 235169989696590374228031695,
+        "at": 235169989696612429582983383
+      },
+      "prime": {
+        "cutoff": 122550568403201,
+        "before": 235169989696584968744328800,
+        "at": 235169989696707519312732001
+      }
+    },
+    {
+      "value": 842433222280960198628787645,
+      "squarefree_part": 5,
+      "square_root_of_quotient": 12980240539227,
+      "triangular_index": 41047124680809,
+      "nonprime": {
+        "cutoff": 41728930416944,
+        "before": 842433222280918586307912522,
+        "at": 842433222280960315238329466
+      },
+      "prime": {
+        "cutoff": 234291237488611,
+        "before": 842433222280767521631337099,
+        "at": 842433222281001812868825710
+      }
+    },
+    {
+      "value": 3853027488179473932250054441,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 62072759630771,
+      "triangular_index": 87784138523761,
+      "nonprime": {
+        "cutoff": 89206352230849,
+        "before": 3853027488179415870309966386,
+        "at": 3853027488179505076662197235
+      },
+      "prime": {
+        "cutoff": 506961757508441,
+        "before": 3853027488179453387450334131,
+        "at": 3853027488179960349207842572
+      }
+    },
+    {
+      "value": 10656338384838961430784630000,
+      "squarefree_part": 7,
+      "square_root_of_quotient": 39017099520300,
+      "triangular_index": 145988618630624,
+      "nonprime": {
+        "cutoff": 148315475274749,
+        "before": 10656338384838900376950972680,
+        "at": 10656338384839048692426247429
+      },
+      "prime": {
+        "cutoff": 849600793550651,
+        "before": 10656338384838881923357250134,
+        "at": 10656338384839731524150800785
+      }
+    },
+    {
+      "value": 17223542991154908028401646326,
+      "squarefree_part": 6,
+      "square_root_of_quotient": 53577891882061,
+      "triangular_index": 185599261804323,
+      "nonprime": {
+        "cutoff": 188534995868582,
+        "before": 17223542991154806696693522044,
+        "at": 17223542991154995231689390626
+      },
+      "prime": {
+        "cutoff": 1083999449622137,
+        "before": 17223542991154267905361853480,
+        "at": 17223542991155351904811475617
+      }
+    },
+    {
+      "value": 23044259046577745607403063203,
+      "squarefree_part": 3,
+      "square_root_of_quotient": 87643708742799,
+      "triangular_index": 214682365584962,
+      "nonprime": {
+        "cutoff": 218062560875948,
+        "before": 23044259046577537952900883842,
+        "at": 23044259046577756015461759790
+      },
+      "prime": {
+        "cutoff": 1256573205694799,
+        "before": 23044259046577023654642563013,
+        "at": 23044259046578280227848257812
+      }
+    },
+    {
+      "value": 130889512058808083293251706896,
+      "squarefree_part": 1,
+      "square_root_of_quotient": 361786555939836,
+      "triangular_index": 511643454094368,
+      "nonprime": {
+        "cutoff": 519484917914067,
+        "before": 130889512058808031036683732674,
+        "at": 130889512058808550521601646741
+      },
+      "prime": {
+        "cutoff": 3033014737039487,
+        "before": 130889512058806136330109881420,
+        "at": 130889512058809169344846920907
+      }
+    }
+  ]
+}

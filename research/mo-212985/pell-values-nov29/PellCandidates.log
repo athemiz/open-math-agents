@@ -1,0 +1,2 @@
+'OMA.S_mo_212985.PellCandidates.covers_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PellCandidates.twice_square_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

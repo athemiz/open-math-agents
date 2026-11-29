@@ -1,0 +1,2 @@
+'OMA.S_mo_212985.PellCandidates.seven_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PellCandidates.square_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]

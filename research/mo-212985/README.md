@@ -442,3 +442,7 @@ At every genuine triangular nonprime cutoff from 4 onward, two of four specified
 ## Rational directions at genuine prime cutoffs
 
 The first prime sum reaching a triangular nonprime prefix determines two rational ratios. In each octave of the upper ratio, only a subpolynomial number of pairs have both reduced denominators bounded by a fixed power of that ratio. The proof also counts actual exceptional indices in fixed Pell and exponential families. A separate Lean theorem gives an exact spacing inequality when two triangular nonprime prefixes cross exactly one prime. [Rational directions](centro-comum-nov29/RationalDirections.md) · [Uniform smooth expansion](centro-comum-nov29/FullExpansion.md) · [Spacing across primes](spacing-new-nov29/LowerHitsInPrimeGaps.md).
+
+## Two further Pell candidates and the two separate prefix sequences
+
+The 24th positive square triangular value and the 13th triangular value of the form 28 times a square both lie strictly between consecutive nonprime prefix sums. A second solution of the latter form must therefore reach at least 6929648328084336097937255424247420114800. Among all 67 positive triangular values through 10^30 with squarefree part at most 7, only 28 is a prime prefix, while 1 and 28 are nonprime prefixes. Lean proves the Pell enumeration, and the numerical prefix sums have separate audits. [Both classifications and reproduction](pell-values-nov29/PellPrefixValues.md) · [Index 13](perfect-61-nov29/pell13.md).
