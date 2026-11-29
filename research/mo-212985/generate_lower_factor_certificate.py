@@ -1,0 +1,141 @@
+"""Generate kernel-checkable factor intervals between consecutive genuine primes."""
+
+from argparse import ArgumentParser
+from hashlib import sha256
+from json import dumps, loads
+from math import isqrt
+from pathlib import Path
+import sys
+
+
+HERE = Path(__file__).resolve().parent
+if not (HERE/"gerar_faixa_cem_trilhoes.py").is_file():
+    sys.path.insert(0,str(HERE.parent/"outputs"))
+from gerar_prefixos_ate_dois26 import WindowFlags
+from gerar_certificado_por_lacunas import encode_gaps
+from gerar_janela_lean import composite_bits
+
+
+START = 16_515_072
+START_SUM = 8_466_553_196_402
+END = 41_577_290
+WIDTH = 262_144
+SLICE = 8192
+PER_PART = 8
+NS = "OMA.S_mo_212985.LowerFactors.Range"
+
+PROLOGUE = """import CrivoDosFatoresInferiores
+import TabelaParaCemTrilhoes
+
+namespace OMA.S_mo_212985.LowerFactors.Range
+open OMA.S_mo_212985.BitSieve OMA.S_mo_212985.BitSieve.Certified.HundredTrillion
+
+set_option maxRecDepth 160000
+set_option maxHeartbeats 0
+
+open Lean Elab Tactic
+local elab "kernel_rfl" : tactic => do
+  let goal ← getMainGoal
+  match ← goal.getType with
+  | .app (.app (.app (.const ``Eq us) α) _) rhs =>
+    goal.assign (mkApp2 (mkConst ``Eq.refl us) α rhs)
+    replaceMainGoal []
+  | _ => throwError "expected an equality"
+"""
+
+
+def first_factor(b, u):
+    n = 2*b+1
+    return (n-isqrt(n*n-8*u)+1)//2
+
+
+def guide_digit(a, w, u):
+    if w==0:
+        return 0,0
+    low = first_factor(a+w,u)
+    high = first_factor(a+1,u)
+    if high*(2*(a+1)+1-high)==2*u:
+        high += 1
+    count = high-low
+    assert 0<low and 0<=count<32 and high<=a+1 and low<2**27
+    for h in range(low,high):
+        v,rem = divmod(2*u,h)
+        if rem==0 and (h+v)%2==1 and 2*(a+1)+1<=h+v<=2*(a+w)+1:
+            raise ValueError(f"Triangular nonprime sum at {(h+v-1)//2}")
+    return low*32+count,count
+
+
+def generate(destination, end, expected):
+    assert START<end<=END and START%WIDTH==0
+    destination.mkdir(parents=True,exist_ok=True)
+    whole_end = ((end+WIDTH-1)//WIDTH)*WIDTH
+    flags = WindowFlags(START+1,whole_end)
+    total = START_SUM
+    summaries = []
+    for part,begin in enumerate(range(START,end,PER_PART*WIDTH),1):
+        finish = min(begin+PER_PART*WIDTH,end)
+        initial = total
+        prime_count = tested = 0
+        name = f"FaixaInferiorParte{part}"
+        lines = [PROLOGUE]
+        highs = []
+        for a in range(begin,finish,WIDTH):
+            macro = f"mask_{a}"
+            lines += [f"private def {macro} : ℕ := {composite_bits(flags,a,a+WIDTH)}",
+                      f"private theorem {macro}_ok : {macro} = lowBits (compositeMask ({a}+1) rows) {WIDTH} := by kernel_rfl",""]
+            steps = []
+            start_sum = total
+            for b in range(a,min(a+WIDTH,finish),SLICE):
+                e = min(b+SLICE,finish)
+                primes = [n for n in range(b+1,e+1) if flags[n]]
+                digits = bytearray()
+                pos = b
+                previous = total
+                for prime in primes:
+                    digit,number = guide_digit(pos,prime-pos-1,total)
+                    tested += number
+                    digits.extend(digit.to_bytes(4,"little"))
+                    pos = prime
+                    total += prime
+                digit,number = guide_digit(pos,e-pos,total)
+                tested += number
+                digits.extend(digit.to_bytes(4,"little"))
+                prime_count += len(primes)
+                steps.append(e)
+                lines += [f"private def gaps_{e} : ℕ := 0x{encode_gaps(primes,b):x}",
+                          f"private def guide_{e} : ℕ := 0x{int.from_bytes(digits,'little'):x}",
+                          f"private theorem step_{e} (old : State {START} {b} {previous}) : State {START} {e} {total} := by",
+                          f"  have bits : gapMask {len(primes)} gaps_{e} = gapPrimeSlice {macro} {b-a} {e-b} := by kernel_rfl",
+                          f"  exact extend (a:={a}) (offset:={b-a}) (k:={e-b}) (guide:=guide_{e})",
+                          f"    rows_ok (by decide) (by decide) (by decide) {macro}_ok (by decide) old bits (by kernel_rfl)",""]
+            right = steps[-1]
+            lines += [f"private theorem region_{right} (old : State {START} {a} {start_sum}) : State {START} {right} {total} := by"]
+            lines += [f"  have old := step_{e} old" for e in steps]+["  exact old",""]
+            highs.append(right)
+        lines += [f"theorem part{part} (old : State {START} {begin} {initial}) : State {START} {finish} {total} := by"]
+        lines += [f"  have old := region_{right} old" for right in highs]+["  exact old","",f"end {NS}",""]
+        data = "\n".join(lines).encode("utf8")
+        (destination/f"{name}.lean").write_bytes(data)
+        summaries.append({"module":name,"start":begin,"end":finish,"initial":initial,"prime_sum":total,
+                          "primes":prime_count,"factor_candidates":tested,"sha256":sha256(data).hexdigest()})
+        print(name,finish,total,flush=True)
+    metadata = {"start":START,"end":end,"start_prime_sum":START_SUM,"end_prime_sum":total,
+                "start_nonprime_sum":START*(START+1)//2-START_SUM,"end_nonprime_sum":end*(end+1)//2-total,
+                "primes":sum(p["primes"] for p in summaries),"factor_candidates":sum(p["factor_candidates"] for p in summaries),
+                "parts":summaries}
+    if expected is not None and metadata != expected:
+        raise ValueError("Regenerated module hashes or interval data differ from the reference manifest.")
+    (destination/"lower_factor_manifest.json").write_text(dumps(metadata,indent=2)+"\n",encoding="utf8")
+    print({k:v for k,v in metadata.items() if k!="parts"})
+
+
+if __name__=="__main__":
+    if not __debug__:
+        raise RuntimeError("Run without -O to enable generator checks.")
+    cli = ArgumentParser(description=__doc__)
+    cli.add_argument("destination",type=Path)
+    cli.add_argument("--end",type=int,default=END)
+    cli.add_argument("--verify-manifest",type=Path,help="Compare all 12 source hashes and interval data to this file")
+    args = cli.parse_args()
+    expected = loads(args.verify_manifest.read_bytes()) if args.verify_manifest else None
+    generate(args.destination,args.end,expected)

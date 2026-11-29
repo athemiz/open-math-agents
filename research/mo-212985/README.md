@@ -298,3 +298,7 @@ Among all triangular nonprime prefixes at composite cutoffs, 28 is the only one 
 ## The upper terminal divisor and nearby triangular indices
 
 Five is the sole prime dividing its own triangular prime prefix. Its prefix is 10 and the nonprime sums skip it, so a terminal upper prime never divides a triple overlap. Lean verifies this classification and a two-prime rigidity lemma. The associated notes establish quantitative constraints for translated genuine prefixes and identify the limits of the block-sum congruence. [Terminal prime and moving cutoffs](terminal_upper234_translated_prefixes.md) · [Minimal triangular indices](strip234_minimal_indices.md) · [Block-sum congruence](terminal_upper234_conic_barrier.md).
+
+## Official finite uniqueness through 813,577,626,225,077
+
+The Lean kernel now verifies the exact singleton equality through 813,577,626,225,077. Checking small divisors across actual prime gaps excludes 23,600,698 new nonprime prefixes. Lean also verifies the triangular nonprime prefix at the immediately following value. The checked assembly uses the original project sets. An independent Go program checks every lower prefix from 1. [Proof, source hashes and reproduction](LowerFactorCertificate.md).

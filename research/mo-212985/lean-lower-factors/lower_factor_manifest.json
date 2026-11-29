@@ -1,0 +1,132 @@
+{
+  "start": 16515072,
+  "end": 41577290,
+  "start_prime_sum": 8466553196402,
+  "end_prime_sum": 50757958012908,
+  "start_nonprime_sum": 127907256643726,
+  "end_nonprime_sum": 813577584647787,
+  "primes": 1461520,
+  "factor_candidates": 697359,
+  "parts": [
+    {
+      "module": "FaixaInferiorParte1",
+      "start": 16515072,
+      "end": 18612224,
+      "initial": 8466553196402,
+      "prime_sum": 10675536673795,
+      "primes": 125783,
+      "factor_candidates": 59759,
+      "sha256": "c7e78678c30ec4ade5385e92efeaf8e47bfe68aebffb792e2e2842b6ce6a6a9b"
+    },
+    {
+      "module": "FaixaInferiorParte2",
+      "start": 18612224,
+      "end": 20709376,
+      "initial": 10675536673795,
+      "prime_sum": 13130315288417,
+      "primes": 124862,
+      "factor_candidates": 59526,
+      "sha256": "ac0e17378111586cb8dac1fb8b3428431be128b3e4f89d94c8d090dbce18fdf7"
+    },
+    {
+      "module": "FaixaInferiorParte3",
+      "start": 20709376,
+      "end": 22806528,
+      "initial": 13130315288417,
+      "prime_sum": 15829016021518,
+      "primes": 124039,
+      "factor_candidates": 59219,
+      "sha256": "2f58c4f065c826591113c808bbf34c2c5fb6989358c72e066a4a837f1b48590e"
+    },
+    {
+      "module": "FaixaInferiorParte4",
+      "start": 22806528,
+      "end": 24903680,
+      "initial": 15829016021518,
+      "prime_sum": 18775451570825,
+      "primes": 123519,
+      "factor_candidates": 58758,
+      "sha256": "dc810a24eb424ad89f6782025b285ef0423e2bbe0cbce9f68d071b085428a706"
+    },
+    {
+      "module": "FaixaInferiorParte5",
+      "start": 24903680,
+      "end": 27000832,
+      "initial": 18775451570825,
+      "prime_sum": 21962700457496,
+      "primes": 122811,
+      "factor_candidates": 58578,
+      "sha256": "4e6e43e50a56d7568576960002feba56742b9879878750a711335a66850662f8"
+    },
+    {
+      "module": "FaixaInferiorParte6",
+      "start": 27000832,
+      "end": 29097984,
+      "initial": 21962700457496,
+      "prime_sum": 25391240883105,
+      "primes": 122237,
+      "factor_candidates": 58334,
+      "sha256": "63daf62fc5b66cdd63afc31de4bdd8ecaf181df6c1a4d4e631621062b9195201"
+    },
+    {
+      "module": "FaixaInferiorParte7",
+      "start": 29097984,
+      "end": 31195136,
+      "initial": 25391240883105,
+      "prime_sum": 29064483133545,
+      "primes": 121852,
+      "factor_candidates": 58136,
+      "sha256": "a7a8886c690baf869d183dd74b560ded15f6b3d8b2409141d602365c96c3841a"
+    },
+    {
+      "module": "FaixaInferiorParte8",
+      "start": 31195136,
+      "end": 33292288,
+      "initial": 29064483133545,
+      "prime_sum": 32977428821401,
+      "primes": 121356,
+      "factor_candidates": 57882,
+      "sha256": "f6542e0140e5cbdc35b7cf5d9c4da0c4e77c5b94c1af77cabf2f9e2c178eb05a"
+    },
+    {
+      "module": "FaixaInferiorParte9",
+      "start": 33292288,
+      "end": 35389440,
+      "initial": 32977428821401,
+      "prime_sum": 37119156794043,
+      "primes": 120608,
+      "factor_candidates": 57831,
+      "sha256": "47f5c862fe116ef24d0db2541ec21eae62a0325bf1b43edaf614d8e1896fd78c"
+    },
+    {
+      "module": "FaixaInferiorParte10",
+      "start": 35389440,
+      "end": 37486592,
+      "initial": 37119156794043,
+      "prime_sum": 41506424025725,
+      "primes": 120406,
+      "factor_candidates": 57555,
+      "sha256": "aac65bb45b9a8059b11b3a63d284ffff7a33baca569d9cf9a7ba6768dfe31ad1"
+    },
+    {
+      "module": "FaixaInferiorParte11",
+      "start": 37486592,
+      "end": 39583744,
+      "initial": 41506424025725,
+      "prime_sum": 46143012715634,
+      "primes": 120321,
+      "factor_candidates": 57296,
+      "sha256": "f6bd86ba13bcec6685b010199a551cae28745271d994dbe129814d32ffb253ed"
+    },
+    {
+      "module": "FaixaInferiorParte12",
+      "start": 39583744,
+      "end": 41577290,
+      "initial": 46143012715634,
+      "prime_sum": 50757958012908,
+      "primes": 113726,
+      "factor_candidates": 54485,
+      "sha256": "e930f19d95737e5063bb25bec7aee7c91262337ed8018363a615f5d3c41d16e2"
+    }
+  ]
+}
