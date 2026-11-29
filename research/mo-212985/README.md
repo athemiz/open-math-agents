@@ -302,3 +302,7 @@ Five is the sole prime dividing its own triangular prime prefix. Its prefix is 1
 ## Official finite uniqueness through 813,577,626,225,077
 
 The Lean kernel now verifies the exact singleton equality through 813,577,626,225,077. Checking small divisors across actual prime gaps excludes 23,600,698 new nonprime prefixes. Lean also verifies the triangular nonprime prefix at the immediately following value. The checked assembly uses the original project sets. An independent Go program checks every lower prefix from 1. [Proof, source hashes and reproduction](LowerFactorCertificate.md).
+
+## Continuous coverage through 630,386,234,177,496,617,696,922,238
+
+Across 86,513,362,944 additional integer positions, both the block search and the consecutive-prime-gap search found zero triangular nonprime prefixes. Together with the previous overlap this raises the inclusive uniqueness bound to 630,386,234,177,496,617,696,922,238. Four endpoint counts and four endpoint sums verified the join and final value. [Records and reproduction](ContinuousCoverage36100.md) · [Continuous search history](ContinuousCoverage.md).

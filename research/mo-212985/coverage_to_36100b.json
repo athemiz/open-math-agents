@@ -1,0 +1,23 @@
+{
+  "old_inclusive_bound": "627366773146652585339346584",
+  "new_inclusive_bound": "630386234177496617696922238",
+  "coverage_added": "3019461030844032357575654",
+  "anchors": [
+    {
+      "cut": 36013486637056,
+      "count": 1193318069990,
+      "prime_sum": "21118837076034826761333717",
+      "nonprime_sum": "627366772802688720118158379"
+    },
+    {
+      "cut": 36100000000000,
+      "count": 1196089500205,
+      "prime_sum": "21218765822521432303077762",
+      "nonprime_sum": "630386234177496617696922238"
+    }
+  ],
+  "new_cutoffs_scanned": 86513362944,
+  "prime_cutoffs_scanned": 2771430215,
+  "nonprime_cutoffs_scanned": 83741932729,
+  "triangular_nonprime_hits_in_extension": []
+}
