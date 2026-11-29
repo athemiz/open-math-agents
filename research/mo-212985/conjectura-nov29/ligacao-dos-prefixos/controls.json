@@ -1,0 +1,252 @@
+{
+  "genuine_prefixes": [
+    {
+      "b": 9,
+      "t": 7,
+      "q": 7,
+      "p": 11,
+      "U": 17,
+      "V": 10,
+      "target": 28,
+      "Y": 28,
+      "W": 17,
+      "denominators": [
+        1,
+        17,
+        10,
+        5
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": true,
+      "single_factor_period": {
+        "period": 17,
+        "modulus": 17,
+        "roots": [
+          7,
+          9
+        ],
+        "earlier_prime_prefixes": []
+      }
+    },
+    {
+      "b": 34,
+      "t": 29,
+      "q": 31,
+      "p": 59,
+      "U": 160,
+      "V": 129,
+      "target": 435,
+      "Y": 440,
+      "W": 381,
+      "denominators": [
+        160,
+        4,
+        43,
+        129
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": true,
+      "single_factor_period": {
+        "period": 64,
+        "modulus": 32,
+        "roots": [
+          29,
+          34
+        ],
+        "earlier_prime_prefixes": []
+      }
+    },
+    {
+      "b": 160,
+      "t": 143,
+      "q": 157,
+      "p": 347,
+      "U": 2584,
+      "V": 2427,
+      "target": 10296,
+      "Y": 10538,
+      "W": 10191,
+      "denominators": [
+        2584,
+        1292,
+        809,
+        2427
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": false,
+      "single_factor_period": null
+    },
+    {
+      "b": 989,
+      "t": 911,
+      "q": 983,
+      "p": 2467,
+      "U": 74139,
+      "V": 73156,
+      "target": 415416,
+      "Y": 415862,
+      "W": 413395,
+      "denominators": [
+        74139,
+        74139,
+        73156,
+        36578
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": true,
+      "single_factor_period": {
+        "period": 1901,
+        "modulus": 1901,
+        "roots": [
+          911,
+          989
+        ],
+        "earlier_prime_prefixes": []
+      }
+    },
+    {
+      "b": 1575,
+      "t": 1457,
+      "q": 1571,
+      "p": 4091,
+      "U": 178947,
+      "V": 177376,
+      "target": 1062153,
+      "Y": 1065998,
+      "W": 1061907,
+      "denominators": [
+        59649,
+        178947,
+        177376,
+        88688
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": false,
+      "single_factor_period": null
+    },
+    {
+      "b": 2923,
+      "t": 2721,
+      "q": 2917,
+      "p": 7937,
+      "U": 570145,
+      "V": 567228,
+      "target": 3703281,
+      "Y": 3706710,
+      "W": 3698773,
+      "denominators": [
+        570145,
+        114029,
+        567228,
+        94538
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": false,
+      "single_factor_period": null
+    },
+    {
+      "b": 30808,
+      "t": 29210,
+      "q": 30803,
+      "p": 96731,
+      "U": 47955181,
+      "V": 47924378,
+      "target": 426626655,
+      "Y": 426653067,
+      "W": 426556336,
+      "denominators": [
+        47955181,
+        47955181,
+        23962189,
+        47924378
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": false,
+      "single_factor_period": null
+    },
+    {
+      "b": 41653,
+      "t": 39547,
+      "q": 41651,
+      "p": 132911,
+      "U": 85504653,
+      "V": 85463002,
+      "target": 782002378,
+      "Y": 782057191,
+      "W": 781924280,
+      "denominators": [
+        85504653,
+        85504653,
+        42731501,
+        85463002
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": false,
+      "single_factor_period": null
+    },
+    {
+      "b": 472830,
+      "t": 453621,
+      "q": 472817,
+      "p": 1686749,
+      "U": 8898108234,
+      "V": 8897635417,
+      "target": 102886232631,
+      "Y": 102887830463,
+      "W": 102886143714,
+      "denominators": [
+        1483018039,
+        8898108234,
+        8897635417,
+        808875947
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": false,
+      "single_factor_period": null
+    },
+    {
+      "b": 1877617,
+      "t": 1808976,
+      "q": 1877609,
+      "p": 7065041,
+      "U": 126525749377,
+      "V": 126523871768,
+      "target": 1636197988776,
+      "Y": 1636203959325,
+      "W": 1636196894284,
+      "denominators": [
+        126525749377,
+        126525749377,
+        31630967942,
+        126523871768
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": false,
+      "single_factor_period": null
+    },
+    {
+      "b": 2432340,
+      "t": 2345107,
+      "q": 2432321,
+      "p": 9239887,
+      "U": 208375560692,
+      "V": 208373128371,
+      "target": 2749764593278,
+      "Y": 2749765914602,
+      "W": 2749756674715,
+      "denominators": [
+        208375560692,
+        104187780346,
+        208373128371,
+        208373128371
+      ],
+      "earlier_residue_prefixes": [],
+      "nearest_indices_share_class": false,
+      "single_factor_period": null
+    }
+  ],
+  "semiprime_controls": {
+    "pairs": 2022,
+    "nearest_index_regions": 1735726
+  }
+}

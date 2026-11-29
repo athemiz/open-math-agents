@@ -534,3 +534,7 @@ When the remainder is triangular, a factorization of the two parity subsequences
 ## The least triangular number in the residue class of a semiprime lower sum
 
 At any triangular nonprime prefix with a semiprime lower prime sum U, the common triangular value is the least triangular number in its residue class modulo U. At any possible new triple of this type the first four triangular indices in the class are known exactly. Lean checks the semiprime obstruction and the four-class congruence. A separate factorization algorithm examines every smaller triangular representative at all 20 nontrivial genuine lower coincidences in the continuous search. [Theorem, four classes and verification](conjectura-nov29/resto-minimo/LeastTriangle.md).
+
+## Genuine prime sums, their four triangular classes and the neighboring prefixes
+
+Lean derives the gap geometry at every height and classifies all triangular indices modulo the actual semiprime lower sum. It also rules out a return to that class at a smaller triangular prime sum. A separate argument orders the four ratios of genuine neighboring prime sums and bounds their reduced denominators. [Fully formal semiprime theorem](conjectura-nov29/modulo-primo-real/GenuineSemiprime.md) · [Neighboring sums, prime powers and controls](conjectura-nov29/ligacao-dos-prefixos/AdjacentPrefixRatios.md).

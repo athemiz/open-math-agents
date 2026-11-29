@@ -63,7 +63,8 @@ theorem no_triangular_remainder {h J U t r q : ℕ}
     have heq := (Nat.dvd_prime_two_le hq hh).mp hd
     omega
 
-private theorem prime_of_nontrivial_semiprime_factor {a b M N : ℕ}
+/-- Either nontrivial factor of a product of two primes is prime. -/
+theorem prime_of_nontrivial_semiprime_factor {a b M N : ℕ}
     (ha : 2 ≤ a) (hb : 2 ≤ b) (hM : M.Prime) (hN : N.Prime)
     (hproduct : a * b = M * N) : b.Prime := by
   have hMdvd : M ∣ a * b := by
