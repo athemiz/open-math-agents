@@ -542,3 +542,7 @@ Lean derives the gap geometry at every height and classifies all triangular indi
 ## All thirteen positive two-way coincidences through rank ratio 5.1
 
 Two exact comparison methods evaluated 99,549,396,794 consecutive new prime prefixes after the earlier Go baseline. They recover the thirteen positive catalog terms through the sum 134,404,278,972,973,663,188,258. Only 28 is triangular. Normalized-sum monotonicity extends the same classification to all heights with a nonprime-to-prime rank ratio at most 508175602622/99625495641. [Proof, search certificate and reproduction](conjectura-nov29/intersecoes-distantes/README.md).
+
+## Counting prime cutoffs in a dyadic band under the Riemann hypothesis
+
+The research argument gives N(X) = O(X^(51/86) (log X)^C) under the Riemann hypothesis, for upper prime cutoffs in [X,2X). The estimate in terms of the common value up to V has exponent 51/172. The proof uses Huang's rational-point estimate and low zeros in the curve approximation. Exact fraction arithmetic checks the seventeen competing exponents. This upper bound allows further isolated coincidences. [Conditional argument and assumptions](conjectura-nov29/estimativa-da-cauda/ExactCount51Over86.md).
