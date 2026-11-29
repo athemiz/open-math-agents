@@ -1,0 +1,838 @@
+{
+  "lower_exhaustive_cut": 300000,
+  "small_overlaps": [
+    {
+      "p": 3,
+      "next_prime": 5,
+      "B": 4,
+      "Y": 5,
+      "previous": {
+        "target": 3,
+        "first_cut": 1,
+        "block_sum": 4,
+        "matched": false,
+        "nonprimes": [
+          4
+        ],
+        "omitted": [
+          2,
+          3
+        ],
+        "k": 1,
+        "r": 2,
+        "defect": 0
+      },
+      "following": {
+        "target": 5,
+        "first_cut": 6,
+        "block_sum": 6,
+        "matched": false,
+        "nonprimes": [
+          6
+        ],
+        "omitted": [
+          5
+        ],
+        "k": 1,
+        "r": 1,
+        "defect": 1
+      }
+    },
+    {
+      "p": 11,
+      "next_prime": 13,
+      "B": 9,
+      "Y": 28,
+      "previous": {
+        "target": 11,
+        "first_cut": 6,
+        "block_sum": 17,
+        "matched": false,
+        "nonprimes": [
+          9,
+          8
+        ],
+        "omitted": [
+          7
+        ],
+        "k": 2,
+        "r": 1,
+        "defect": 0
+      },
+      "following": {
+        "target": 13,
+        "first_cut": 12,
+        "block_sum": 22,
+        "matched": false,
+        "nonprimes": [
+          10,
+          12
+        ],
+        "omitted": [
+          11
+        ],
+        "k": 2,
+        "r": 1,
+        "defect": 1
+      }
+    },
+    {
+      "p": 967,
+      "next_prime": 971,
+      "B": 414,
+      "Y": 71208,
+      "previous": {
+        "target": 967,
+        "first_cut": 411,
+        "block_sum": 1239,
+        "matched": false,
+        "nonprimes": [
+          414,
+          413,
+          412
+        ],
+        "omitted": [],
+        "k": 3,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 971,
+        "first_cut": 417,
+        "block_sum": 1248,
+        "matched": false,
+        "nonprimes": [
+          415,
+          416,
+          417
+        ],
+        "omitted": [],
+        "k": 3,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 983,
+      "next_prime": 991,
+      "B": 423,
+      "Y": 74139,
+      "previous": {
+        "target": 983,
+        "first_cut": 418,
+        "block_sum": 1265,
+        "matched": false,
+        "nonprimes": [
+          423,
+          422,
+          420
+        ],
+        "omitted": [
+          419,
+          421
+        ],
+        "k": 3,
+        "r": 2,
+        "defect": 1
+      },
+      "following": {
+        "target": 991,
+        "first_cut": 426,
+        "block_sum": 1275,
+        "matched": false,
+        "nonprimes": [
+          424,
+          425,
+          426
+        ],
+        "omitted": [],
+        "k": 3,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 482593,
+      "next_prime": 482597,
+      "B": 142511,
+      "Y": 9260197734,
+      "previous": {
+        "target": 482593,
+        "first_cut": 142507,
+        "block_sum": 570038,
+        "matched": false,
+        "nonprimes": [
+          142511,
+          142510,
+          142509,
+          142508
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 482597,
+        "first_cut": 142515,
+        "block_sum": 570054,
+        "matched": false,
+        "nonprimes": [
+          142512,
+          142513,
+          142514,
+          142515
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 561199,
+      "next_prime": 561229,
+      "B": 164637,
+      "Y": 12374540078,
+      "previous": {
+        "target": 561199,
+        "first_cut": 164633,
+        "block_sum": 658542,
+        "matched": false,
+        "nonprimes": [
+          164637,
+          164636,
+          164635,
+          164634
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 561229,
+        "first_cut": 164641,
+        "block_sum": 658558,
+        "matched": false,
+        "nonprimes": [
+          164638,
+          164639,
+          164640,
+          164641
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      }
+    }
+  ],
+  "listed_overlaps": [
+    {
+      "p": 3,
+      "next_prime": 5,
+      "B": 4,
+      "Y": 5,
+      "previous": {
+        "target": 3,
+        "first_cut": 1,
+        "block_sum": 4,
+        "matched": false,
+        "nonprimes": [
+          4
+        ],
+        "omitted": [
+          2,
+          3
+        ],
+        "k": 1,
+        "r": 2,
+        "defect": 0
+      },
+      "following": {
+        "target": 5,
+        "first_cut": 6,
+        "block_sum": 6,
+        "matched": false,
+        "nonprimes": [
+          6
+        ],
+        "omitted": [
+          5
+        ],
+        "k": 1,
+        "r": 1,
+        "defect": 1
+      }
+    },
+    {
+      "p": 11,
+      "next_prime": 13,
+      "B": 9,
+      "Y": 28,
+      "previous": {
+        "target": 11,
+        "first_cut": 6,
+        "block_sum": 17,
+        "matched": false,
+        "nonprimes": [
+          9,
+          8
+        ],
+        "omitted": [
+          7
+        ],
+        "k": 2,
+        "r": 1,
+        "defect": 0
+      },
+      "following": {
+        "target": 13,
+        "first_cut": 12,
+        "block_sum": 22,
+        "matched": false,
+        "nonprimes": [
+          10,
+          12
+        ],
+        "omitted": [
+          11
+        ],
+        "k": 2,
+        "r": 1,
+        "defect": 1
+      }
+    },
+    {
+      "p": 967,
+      "next_prime": 971,
+      "B": 414,
+      "Y": 71208,
+      "previous": {
+        "target": 967,
+        "first_cut": 411,
+        "block_sum": 1239,
+        "matched": false,
+        "nonprimes": [
+          414,
+          413,
+          412
+        ],
+        "omitted": [],
+        "k": 3,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 971,
+        "first_cut": 417,
+        "block_sum": 1248,
+        "matched": false,
+        "nonprimes": [
+          415,
+          416,
+          417
+        ],
+        "omitted": [],
+        "k": 3,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 983,
+      "next_prime": 991,
+      "B": 423,
+      "Y": 74139,
+      "previous": {
+        "target": 983,
+        "first_cut": 418,
+        "block_sum": 1265,
+        "matched": false,
+        "nonprimes": [
+          423,
+          422,
+          420
+        ],
+        "omitted": [
+          419,
+          421
+        ],
+        "k": 3,
+        "r": 2,
+        "defect": 1
+      },
+      "following": {
+        "target": 991,
+        "first_cut": 426,
+        "block_sum": 1275,
+        "matched": false,
+        "nonprimes": [
+          424,
+          425,
+          426
+        ],
+        "omitted": [],
+        "k": 3,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 482593,
+      "next_prime": 482597,
+      "B": 142511,
+      "Y": 9260197734,
+      "previous": {
+        "target": 482593,
+        "first_cut": 142507,
+        "block_sum": 570038,
+        "matched": false,
+        "nonprimes": [
+          142511,
+          142510,
+          142509,
+          142508
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 482597,
+        "first_cut": 142515,
+        "block_sum": 570054,
+        "matched": false,
+        "nonprimes": [
+          142512,
+          142513,
+          142514,
+          142515
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 561199,
+      "next_prime": 561229,
+      "B": 164637,
+      "Y": 12374540078,
+      "previous": {
+        "target": 561199,
+        "first_cut": 164633,
+        "block_sum": 658542,
+        "matched": false,
+        "nonprimes": [
+          164637,
+          164636,
+          164635,
+          164634
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 561229,
+        "first_cut": 164641,
+        "block_sum": 658558,
+        "matched": false,
+        "nonprimes": [
+          164638,
+          164639,
+          164640,
+          164641
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 15592813,
+      "next_prime": 15592817,
+      "B": 4031808,
+      "Y": 7574780746329,
+      "previous": {
+        "target": 15592813,
+        "first_cut": 4031804,
+        "block_sum": 16127226,
+        "matched": false,
+        "nonprimes": [
+          4031808,
+          4031807,
+          4031806,
+          4031805
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 15592817,
+        "first_cut": 4031812,
+        "block_sum": 16127242,
+        "matched": false,
+        "nonprimes": [
+          4031809,
+          4031810,
+          4031811,
+          4031812
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 18991039,
+      "next_prime": 18991043,
+      "B": 4878612,
+      "Y": 11101148723618,
+      "previous": {
+        "target": 18991039,
+        "first_cut": 4878608,
+        "block_sum": 19514442,
+        "matched": false,
+        "nonprimes": [
+          4878612,
+          4878611,
+          4878610,
+          4878609
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 18991043,
+        "first_cut": 4878616,
+        "block_sum": 19514458,
+        "matched": false,
+        "nonprimes": [
+          4878613,
+          4878614,
+          4878615,
+          4878616
+        ],
+        "omitted": [],
+        "k": 4,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 59735051,
+      "next_prime": 59735063,
+      "B": 14793444,
+      "Y": 102581905748236,
+      "previous": {
+        "target": 59735051,
+        "first_cut": 14793439,
+        "block_sum": 73967210,
+        "matched": false,
+        "nonprimes": [
+          14793444,
+          14793443,
+          14793442,
+          14793441,
+          14793440
+        ],
+        "omitted": [],
+        "k": 5,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 59735063,
+        "first_cut": 14793449,
+        "block_sum": 73967235,
+        "matched": false,
+        "nonprimes": [
+          14793445,
+          14793446,
+          14793447,
+          14793448,
+          14793449
+        ],
+        "omitted": [],
+        "k": 5,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 357198967,
+      "next_prime": 357198977,
+      "B": 83961758,
+      "Y": 3325997869054417,
+      "previous": {
+        "target": 357198967,
+        "first_cut": 83961753,
+        "block_sum": 419808780,
+        "matched": false,
+        "nonprimes": [
+          83961758,
+          83961757,
+          83961756,
+          83961755,
+          83961754
+        ],
+        "omitted": [],
+        "k": 5,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 357198977,
+        "first_cut": 83961763,
+        "block_sum": 419808805,
+        "matched": false,
+        "nonprimes": [
+          83961759,
+          83961760,
+          83961761,
+          83961762,
+          83961763
+        ],
+        "omitted": [],
+        "k": 5,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 388702976989,
+      "next_prime": 388702977059,
+      "B": 77569266495,
+      "Y": 2886018916559052244845,
+      "previous": {
+        "target": 388702976989,
+        "first_cut": 77569266489,
+        "block_sum": 465415598955,
+        "matched": false,
+        "nonprimes": [
+          77569266495,
+          77569266494,
+          77569266493,
+          77569266492,
+          77569266491,
+          77569266490
+        ],
+        "omitted": [],
+        "k": 6,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 388702977059,
+        "first_cut": 77569266501,
+        "block_sum": 465415598991,
+        "matched": false,
+        "nonprimes": [
+          77569266496,
+          77569266497,
+          77569266498,
+          77569266499,
+          77569266500,
+          77569266501
+        ],
+        "omitted": [],
+        "k": 6,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 1600816664717,
+      "next_prime": 1600816664743,
+      "B": 310800308114,
+      "Y": 46437379006448216748610,
+      "previous": {
+        "target": 1600816664717,
+        "first_cut": 310800308108,
+        "block_sum": 1864801848669,
+        "matched": false,
+        "nonprimes": [
+          310800308114,
+          310800308113,
+          310800308112,
+          310800308111,
+          310800308110,
+          310800308109
+        ],
+        "omitted": [],
+        "k": 6,
+        "r": 0,
+        "defect": 0
+      },
+      "following": {
+        "target": 1600816664743,
+        "first_cut": 310800308120,
+        "block_sum": 1864801848705,
+        "matched": false,
+        "nonprimes": [
+          310800308115,
+          310800308116,
+          310800308117,
+          310800308118,
+          310800308119,
+          310800308120
+        ],
+        "omitted": [],
+        "k": 6,
+        "r": 0,
+        "defect": 0
+      }
+    },
+    {
+      "p": 2597969646739,
+      "next_prime": 2597969646761,
+      "B": 499848655087,
+      "Y": 120197329614203475099994,
+      "previous": {
+        "target": 2597969646739,
+        "first_cut": 499848655080,
+        "block_sum": 2999091930507,
+        "matched": false,
+        "nonprimes": [
+          499848655087,
+          499848655086,
+          499848655085,
+          499848655084,
+          499848655083,
+          499848655082
+        ],
+        "omitted": [
+          499848655081
+        ],
+        "k": 6,
+        "r": 1,
+        "defect": 0
+      },
+      "following": {
+        "target": 2597969646761,
+        "first_cut": 499848655093,
+        "block_sum": 2999091930543,
+        "matched": false,
+        "nonprimes": [
+          499848655088,
+          499848655089,
+          499848655090,
+          499848655091,
+          499848655092,
+          499848655093
+        ],
+        "omitted": [],
+        "k": 6,
+        "r": 0,
+        "defect": 0
+      }
+    }
+  ],
+  "listed_anchor_sums_recomputed_by_DR": true,
+  "real_local_patterns_at_unequal_central_prefixes": [
+    {
+      "p": 31991,
+      "next_prime": 32003,
+      "B": 10665,
+      "Y": 51467585,
+      "previous": {
+        "target": 31991,
+        "first_cut": 10661,
+        "block_sum": 31991,
+        "matched": true,
+        "nonprimes": [
+          10665,
+          10664,
+          10662
+        ],
+        "omitted": [
+          10663
+        ],
+        "k": 3,
+        "r": 1,
+        "defect": 1
+      },
+      "following": {
+        "target": 32003,
+        "first_cut": 10669,
+        "block_sum": 32003,
+        "matched": true,
+        "nonprimes": [
+          10666,
+          10668,
+          10669
+        ],
+        "omitted": [
+          10667
+        ],
+        "k": 3,
+        "r": 1,
+        "defect": 2
+      },
+      "C_B": 50396285,
+      "C_B_minus_P_p": -1071300
+    },
+    {
+      "p": 826211,
+      "next_prime": 826271,
+      "B": 118034,
+      "Y": 26045744961,
+      "previous": {
+        "target": 826211,
+        "first_cut": 118026,
+        "block_sum": 826211,
+        "matched": true,
+        "nonprimes": [
+          118034,
+          118032,
+          118031,
+          118030,
+          118029,
+          118028,
+          118027
+        ],
+        "omitted": [
+          118033
+        ],
+        "k": 7,
+        "r": 1,
+        "defect": 6
+      },
+      "following": {
+        "target": 826271,
+        "first_cut": 118042,
+        "block_sum": 826271,
+        "matched": true,
+        "nonprimes": [
+          118035,
+          118036,
+          118038,
+          118039,
+          118040,
+          118041,
+          118042
+        ],
+        "omitted": [
+          118037
+        ],
+        "k": 7,
+        "r": 1,
+        "defect": 5
+      },
+      "C_B": 6343352668,
+      "C_B_minus_P_p": -19702392293
+    }
+  ]
+}

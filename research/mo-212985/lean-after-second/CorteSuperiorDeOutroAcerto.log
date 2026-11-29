@@ -1,0 +1,4 @@
+'OMA.S_mo_212985.LowerFactors.Range.AfterSecond.upper_cut_at_another_hit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CorteSuperiorDeOutroAcerto elapsed 00:00:36.8734250 exit 0

@@ -322,3 +322,7 @@ If the prime prefix through p is triangular, the largest prime strictly below p 
 ## Prime jump at 245,648,639 and the third certified lower interval
 
 The new prime bracket excludes the triangular nonprime prefix at cutoff 58,350,828. Fourteen further lower certificates eliminate 27,433,311 nonprime cutoffs and identify the next triangular value at cutoff 87,388,600. [Proof, data and reproduction](ThirdLowerInterval.md).
+
+## Prime divisors near the end of a prefix and neighborhoods of an exact triple
+
+The second preceding prime divides a triangular prime prefix exactly at 2+3+5=10, which is skipped by the nonprime sums. Every hypothetical further triple has a certified upper cutoff above 254,683,531. A separate result gives bilateral approximate returns on a polynomial scale and lower bounds on the distance to the two lower sequences at intervening ranks. [Divisor classification](tail241_prime_divisors.md) · [Signed near and distant prefixes](SymmetricReturnsAroundAHit.md) · [Exact adjacent blocks](jump240_adjacent_nonprime_blocks.md) · [Changes of the two cutoffs](phase240_overshoot.md).

@@ -1,0 +1,13 @@
+'OMA.S_mo_212985.TwoPrimeTail.second_previous_prime_dvd_triangular_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.TwoPrimeTail.second_previous_prime_divides_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.TwoPrimeTail.second_previous_prime_not_dvd_at_a_triple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.TwoPrimeTail.prime_divisor_tail_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.TwoPrimeTail.prime_divisor_below_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.TwoPrimeTail.prime_divisor_le_lower_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean work/tail241_CaudaDeDoisPrimos.lean elapsed 00:00:39.1558556 exit 0
