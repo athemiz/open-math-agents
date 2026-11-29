@@ -1,0 +1,14 @@
+{
+  "base": "10000000000000000000000000",
+  "target_rank": 300000000,
+  "prime_limit": 2000000,
+  "prime_count_at_limit": 148933,
+  "wheel_modulus": 30,
+  "wheel_blocks_per_segment": 131072,
+  "segments": 80,
+  "last_certified_composite_offset": 312075987,
+  "surviving_offsets": 12075987,
+  "surviving_offset_sum": 1884592568896147,
+  "certified_composite_offset_sum": 46811118418153931,
+  "upper_omission_pair_moment": 1811118268153931
+}

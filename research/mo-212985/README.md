@@ -350,3 +350,7 @@ For a genuine nonprime cut and prime cut above a triangular target, two neighbor
 ## Empty blocks inside prescribed short intervals and beyond the continuous frontier
 
 Every sufficiently large interval [X,X+H] with X^(17/30+epsilon) <= H <= X contains a run of order sqrt(H) cutoffs whose nonprime sums stay at least a constant times H/log X from every triangular number. Two exact modular methods also certify distant windows following twelve decimal anchors, including more than a billion physical positions each after 10^25 and 10^26. [Short-interval theorem and finite crossing](EmptyBlocksInShortIntervals.md) · [Twelve decimal windows and source verification](pivot_sieve244_decimal_horizons.md).
+
+## Testing the first unresolved ranks with primes and certified composite offsets
+
+Five exact local prime enumerations and a second factor test exclude triangular nonprime sums over 40,247,716 nonprime ranks altogether. At the two largest anchors, certified composite offsets and bounds for the remaining tail extend the separate empty windows to 1,739,706,141 ranks after 10^25 and 2,150,712,802 after 10^26. Each window uses its published starting prime sum. [Five local enumerations](ActualPrimesAtDecimalCandidates.md) · [Two partial sieves and elementary bounds](remote248_moments.md).

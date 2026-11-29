@@ -1,0 +1,331 @@
+[
+  {
+    "exponent": 19,
+    "base": "10000000000000000000",
+    "end": "10000000000024565985",
+    "old_unresolved_rank": 6001028,
+    "nonprime_ranks": 24004112,
+    "new_ranks": 18003085,
+    "primes": 561873,
+    "prime_sum_at_end": "1156251260554986812781621308780893983",
+    "nonprime_sum_at_end": "48843748739690673042218680435040899122",
+    "possible_ranks": [
+      {
+        "rank": 6001028,
+        "cutoff": "10000000000006141622",
+        "index": 9883698572853245629,
+        "prime_count": 140594,
+        "omission_moment": "422529620417",
+        "required_moment": "1533904876855",
+        "signed_distance": "-1111375256438"
+      },
+      {
+        "rank": 6412263,
+        "cutoff": "10000000000006562568",
+        "index": 9883698572853661703,
+        "prime_count": 150305,
+        "omission_moment": "482347499671",
+        "required_moment": "409395644366",
+        "signed_distance": "72951855305"
+      },
+      {
+        "rank": 11958794,
+        "cutoff": "10000000000012239259",
+        "index": 9883698572859273500,
+        "prime_count": 280465,
+        "omission_moment": "1677490643264",
+        "required_moment": "9667893795261",
+        "signed_distance": "-7990403151997"
+      },
+      {
+        "rank": 12370029,
+        "cutoff": "10000000000012660050",
+        "index": 9883698572859689574,
+        "prime_count": 290021,
+        "omission_moment": "1794796740455",
+        "required_moment": "8601383060216",
+        "signed_distance": "-6806586319761"
+      },
+      {
+        "rank": 12781264,
+        "cutoff": "10000000000013080850",
+        "index": 9883698572860105648,
+        "prime_count": 299586,
+        "omission_moment": "1916048567613",
+        "required_moment": "7538875673422",
+        "signed_distance": "-5622827105809"
+      },
+      {
+        "rank": 13192499,
+        "cutoff": "10000000000013501710",
+        "index": 9883698572860521722,
+        "prime_count": 309211,
+        "omission_moment": "2041234036074",
+        "required_moment": "6480371634879",
+        "signed_distance": "-4439137598805"
+      },
+      {
+        "rank": 13603734,
+        "cutoff": "10000000000013922583",
+        "index": 9883698572860937796,
+        "prime_count": 318849,
+        "omission_moment": "2170364583656",
+        "required_moment": "5425870944587",
+        "signed_distance": "-3255506360931"
+      },
+      {
+        "rank": 14014969,
+        "cutoff": "10000000000014343407",
+        "index": 9883698572861353870,
+        "prime_count": 328438,
+        "omission_moment": "2303453015779",
+        "required_moment": "4375373602546",
+        "signed_distance": "-2071920586767"
+      },
+      {
+        "rank": 14426204,
+        "cutoff": "10000000000014764344",
+        "index": 9883698572861769944,
+        "prime_count": 338140,
+        "omission_moment": "2440509582964",
+        "required_moment": "3328879608756",
+        "signed_distance": "-888370025792"
+      },
+      {
+        "rank": 14837439,
+        "cutoff": "10000000000015185124",
+        "index": 9883698572862186018,
+        "prime_count": 347685,
+        "omission_moment": "2581505515425",
+        "required_moment": "2286388963217",
+        "signed_distance": "295116552208"
+      },
+      {
+        "rank": 15248674,
+        "cutoff": "10000000000015605896",
+        "index": 9883698572862602092,
+        "prime_count": 357222,
+        "omission_moment": "2726441011877",
+        "required_moment": "1247901665929",
+        "signed_distance": "1478539345948"
+      },
+      {
+        "rank": 15659909,
+        "cutoff": "10000000000016026593",
+        "index": 9883698572863018166,
+        "prime_count": 366684,
+        "omission_moment": "2875295326526",
+        "required_moment": "213417716892",
+        "signed_distance": "2661877609634"
+      },
+      {
+        "rank": 17094090,
+        "cutoff": "10000000000017494332",
+        "index": 9883698572864469223,
+        "prime_count": 400242,
+        "omission_moment": "3425298780819",
+        "required_moment": "20671170315507",
+        "signed_distance": "-17245871534688"
+      },
+      {
+        "rank": 17505325,
+        "cutoff": "10000000000017915284",
+        "index": 9883698572864885297,
+        "prime_count": 409959,
+        "omission_moment": "3591886096392",
+        "required_moment": "19654651381404",
+        "signed_distance": "-16062765285012"
+      },
+      {
+        "rank": 17916560,
+        "cutoff": "10000000000018336207",
+        "index": 9883698572865301371,
+        "prime_count": 419647,
+        "omission_moment": "3762467148039",
+        "required_moment": "18642135795552",
+        "signed_distance": "-14879668647513"
+      },
+      {
+        "rank": 18327795,
+        "cutoff": "10000000000018757047",
+        "index": 9883698572865717445,
+        "prime_count": 429252,
+        "omission_moment": "3937015860128",
+        "required_moment": "17633623557951",
+        "signed_distance": "-13696607697823"
+      },
+      {
+        "rank": 18739030,
+        "cutoff": "10000000000019177870",
+        "index": 9883698572866133519,
+        "prime_count": 438840,
+        "omission_moment": "4115527131198",
+        "required_moment": "16629114668601",
+        "signed_distance": "-12513587537403"
+      },
+      {
+        "rank": 19150265,
+        "cutoff": "10000000000019598739",
+        "index": 9883698572866549593,
+        "prime_count": 448474,
+        "omission_moment": "4297991164277",
+        "required_moment": "15628609127502",
+        "signed_distance": "-11330617963225"
+      },
+      {
+        "rank": 19561500,
+        "cutoff": "10000000000020019641",
+        "index": 9883698572866965667,
+        "prime_count": 458141,
+        "omission_moment": "4484384849384",
+        "required_moment": "14632106934654",
+        "signed_distance": "-10147722085270"
+      },
+      {
+        "rank": 19972735,
+        "cutoff": "10000000000020440565",
+        "index": 9883698572867381741,
+        "prime_count": 467830,
+        "omission_moment": "4674790407953",
+        "required_moment": "13639608090057",
+        "signed_distance": "-8964817682104"
+      },
+      {
+        "rank": 20383970,
+        "cutoff": "10000000000020861276",
+        "index": 9883698572867797815,
+        "prime_count": 477306,
+        "omission_moment": "4869138770919",
+        "required_moment": "12651112593711",
+        "signed_distance": "-7781973822792"
+      },
+      {
+        "rank": 20795205,
+        "cutoff": "10000000000021282128",
+        "index": 9883698572868213889,
+        "prime_count": 486923,
+        "omission_moment": "5067414806954",
+        "required_moment": "11666620445616",
+        "signed_distance": "-6599205638662"
+      },
+      {
+        "rank": 21206440,
+        "cutoff": "10000000000021702997",
+        "index": 9883698572868629963,
+        "prime_count": 496557,
+        "omission_moment": "5269638640776",
+        "required_moment": "10686131645772",
+        "signed_distance": "-5416493004996"
+      },
+      {
+        "rank": 21617675,
+        "cutoff": "10000000000022123941",
+        "index": 9883698572869046037,
+        "prime_count": 506266,
+        "omission_moment": "5475847672387",
+        "required_moment": "9709646194179",
+        "signed_distance": "-4233798521792"
+      },
+      {
+        "rank": 21818151,
+        "cutoff": "10000000000022329071",
+        "index": 9883698572869248872,
+        "prime_count": 510920,
+        "omission_moment": "5577807442266",
+        "required_moment": "33269249802278",
+        "signed_distance": "-27691442360012"
+      },
+      {
+        "rank": 22028910,
+        "cutoff": "10000000000022544722",
+        "index": 9883698572869462111,
+        "prime_count": 515812,
+        "omission_moment": "5686004358982",
+        "required_moment": "8737164090837",
+        "signed_distance": "-3051159731855"
+      },
+      {
+        "rank": 22229386,
+        "cutoff": "10000000000022749929",
+        "index": 9883698572869664946,
+        "prime_count": 520543,
+        "omission_moment": "5789883371887",
+        "required_moment": "32298719320866",
+        "signed_distance": "-26508835948979"
+      },
+      {
+        "rank": 22440145,
+        "cutoff": "10000000000022965495",
+        "index": 9883698572869878185,
+        "prime_count": 525350,
+        "omission_moment": "5900102919845",
+        "required_moment": "7768685335746",
+        "signed_distance": "-1868582415901"
+      },
+      {
+        "rank": 22640621,
+        "cutoff": "10000000000023170615",
+        "index": 9883698572870081020,
+        "prime_count": 529994,
+        "omission_moment": "6005889560625",
+        "required_moment": "31332192187705",
+        "signed_distance": "-25326302627080"
+      },
+      {
+        "rank": 22851380,
+        "cutoff": "10000000000023386374",
+        "index": 9883698572870294259,
+        "prime_count": 534994,
+        "omission_moment": "6118110283823",
+        "required_moment": "6804209928906",
+        "signed_distance": "-686099645083"
+      },
+      {
+        "rank": 23051856,
+        "cutoff": "10000000000023591512",
+        "index": 9883698572870497094,
+        "prime_count": 539656,
+        "omission_moment": "6225828257782",
+        "required_moment": "30369668402795",
+        "signed_distance": "-24143840145013"
+      },
+      {
+        "rank": 23262615,
+        "cutoff": "10000000000023807113",
+        "index": 9883698572870710333,
+        "prime_count": 544498,
+        "omission_moment": "6340070770135",
+        "required_moment": "5843737870317",
+        "signed_distance": "496332899818"
+      },
+      {
+        "rank": 23463091,
+        "cutoff": "10000000000024012366",
+        "index": 9883698572870913168,
+        "prime_count": 549275,
+        "omission_moment": "6449707772346",
+        "required_moment": "29411147966136",
+        "signed_distance": "-22961440193790"
+      },
+      {
+        "rank": 23673850,
+        "cutoff": "10000000000024228031",
+        "index": 9883698572871126407,
+        "prime_count": 554181,
+        "omission_moment": "6565991347398",
+        "required_moment": "4887269159979",
+        "signed_distance": "1678722187419"
+      },
+      {
+        "rank": 23874326,
+        "cutoff": "10000000000024433102",
+        "index": 9883698572871329242,
+        "prime_count": 558776,
+        "omission_moment": "6677555714888",
+        "required_moment": "28456630877728",
+        "signed_distance": "-21779075162840"
+      }
+    ],
+    "actual_hits": []
+  }
+]
