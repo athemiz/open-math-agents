@@ -620,3 +620,7 @@ A weighted quadratic form in prime-counting areas gives odd-valuation witnesses 
 ## Three distinct prime factors at every triple
 
 For every positive triple, the product Q=P(B)C(p)/G⁴ has at least three distinct prime divisors, including at least two odd primes. At 28 the factors are 2, 17 and 19. The remaining odd products with only two prime bases would have primitive lower gap 1 or 2. Exact sieves, a two-logarithm separation and continued fractions exclude these cases at every height. The result leaves possible triples whose products have more prime factors, as well as those with three. [Proof and coverage of all cases](conjectura-nov29/suporte-dos-cortes/ThreePrimeFactors.md).
+
+## Growth after removing the two largest prime powers
+
+For any hypothetical sequence of coincidences at increasing heights, remove the two largest full prime powers from the primitive product Q at each coincidence. The remaining cofactor tends to infinity, with an effective lower bound in terms of the ratio of the two lower factors. When the centered indices have gcd one, a stronger bound follows directly from the prime sum estimates. [Proof and quantitative bounds](conjectura-nov29/suporte-dos-cortes/MovingPrimeFactors.md).
