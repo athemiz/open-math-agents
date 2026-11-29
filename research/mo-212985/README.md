@@ -294,3 +294,7 @@ Every sufficiently large triangular target can be reached by altering prime labe
 ## The last lower prime distinguishes 28 and constrains every further candidate
 
 Among all triangular nonprime prefixes at composite cutoffs, 28 is the only one divisible by the last prime below that cutoff. The lower prime sum is always coprime to the same prime. A larger interval of primes has at most one explicitly prescribed divisor of either triangular sum or the lower prime sum. [All-height proof and reproducible checks](LastPrimeOfATriangularNonprimeSum.md) · [Classification of exceptional translation primes](isolated_arithmetic_translation_primes.md).
+
+## The upper terminal divisor and nearby triangular indices
+
+Five is the sole prime dividing its own triangular prime prefix. Its prefix is 10 and the nonprime sums skip it, so a terminal upper prime never divides a triple overlap. Lean verifies this classification and a two-prime rigidity lemma. The associated notes establish quantitative constraints for translated genuine prefixes and identify the limits of the block-sum congruence. [Terminal prime and moving cutoffs](terminal_upper234_translated_prefixes.md) · [Minimal triangular indices](strip234_minimal_indices.md) · [Block-sum congruence](terminal_upper234_conic_barrier.md).

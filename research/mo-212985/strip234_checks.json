@@ -1,0 +1,664 @@
+{
+  "limit": 300000,
+  "counts": {
+    "four_nonzero_squares_coprime": 1571,
+    "upper_strip": 2,
+    "upper_geometry": 25906,
+    "lower_small": 10,
+    "coupled": 1
+  },
+  "controls": {
+    "positive_small_28": {
+      "p": 11,
+      "Y": 28,
+      "U": 17,
+      "A": 7,
+      "B": 9,
+      "q": 7,
+      "s": 11,
+      "upper_excess": 0,
+      "lower_excess": 0,
+      "upper_least": [
+        0,
+        3
+      ],
+      "lower_least": [
+        2,
+        1
+      ],
+      "upper_offsets": [
+        -1,
+        0
+      ],
+      "lower_offsets": [
+        0,
+        0
+      ],
+      "upper_radius": 0,
+      "upper_strip": false,
+      "upper_canonical_mirror_band": false,
+      "lower_corrections": [
+        0,
+        0
+      ],
+      "lower_corrections_small": true,
+      "lower_total": 0,
+      "coupled_radius": 1,
+      "coupled_passes": true,
+      "excess_difference": 0,
+      "coprime_two_prefixes": false,
+      "discriminant_residues": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          9
+        ]
+      ]
+    },
+    "coupled_passes": {
+      "p": 11,
+      "Y": 28,
+      "U": 17,
+      "A": 7,
+      "B": 9,
+      "q": 7,
+      "s": 11,
+      "upper_excess": 0,
+      "lower_excess": 0,
+      "upper_least": [
+        0,
+        3
+      ],
+      "lower_least": [
+        2,
+        1
+      ],
+      "upper_offsets": [
+        -1,
+        0
+      ],
+      "lower_offsets": [
+        0,
+        0
+      ],
+      "upper_radius": 0,
+      "upper_strip": false,
+      "upper_canonical_mirror_band": false,
+      "lower_corrections": [
+        0,
+        0
+      ],
+      "lower_corrections_small": true,
+      "lower_total": 0,
+      "coupled_radius": 1,
+      "coupled_passes": true,
+      "excess_difference": 0,
+      "coprime_two_prefixes": false,
+      "discriminant_residues": [
+        [
+          1,
+          5
+        ],
+        [
+          4,
+          9
+        ]
+      ]
+    },
+    "four_squares_coprime_but_not_triangular": {
+      "p": 263,
+      "Y": 6601,
+      "U": 1720,
+      "A": 115,
+      "B": 129,
+      "q": 127,
+      "s": 131,
+      "upper_excess": 69,
+      "lower_excess": 64,
+      "upper_least": [
+        27,
+        63
+      ],
+      "lower_least": [
+        11,
+        52
+      ],
+      "upper_offsets": [
+        -16,
+        -48
+      ],
+      "lower_offsets": [
+        9,
+        51
+      ],
+      "upper_radius": 1,
+      "upper_strip": false,
+      "upper_canonical_mirror_band": true,
+      "lower_corrections": [
+        -63,
+        -1377
+      ],
+      "lower_corrections_small": false,
+      "lower_total": 60,
+      "coupled_radius": 2,
+      "coupled_passes": false,
+      "excess_difference": -5,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          104,
+          16
+        ],
+        [
+          21,
+          21
+        ]
+      ]
+    },
+    "zero_discriminant_at_a_real_lower_prime": {
+      "p": 271,
+      "Y": 7141,
+      "U": 1851,
+      "A": 120,
+      "B": 134,
+      "q": 131,
+      "s": 137,
+      "upper_excess": 119,
+      "lower_excess": 53,
+      "upper_least": [
+        59,
+        68
+      ],
+      "lower_least": [
+        null,
+        null
+      ],
+      "upper_offsets": [
+        -49,
+        -52
+      ],
+      "lower_offsets": [
+        null,
+        null
+      ],
+      "upper_radius": 0,
+      "upper_strip": false,
+      "upper_canonical_mirror_band": true,
+      "lower_corrections": [
+        null,
+        null
+      ],
+      "lower_corrections_small": false,
+      "lower_total": null,
+      "coupled_radius": 0,
+      "coupled_passes": false,
+      "excess_difference": -66,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          13,
+          0
+        ],
+        [
+          18,
+          12
+        ]
+      ]
+    },
+    "lower_at_distance_3": {
+      "p": 313,
+      "Y": 9206,
+      "U": 2427,
+      "A": 136,
+      "B": 153,
+      "q": 151,
+      "s": 157,
+      "upper_excess": 110,
+      "lower_excess": 148,
+      "upper_least": [
+        null,
+        76
+      ],
+      "lower_least": [
+        3,
+        5
+      ],
+      "upper_offsets": [
+        null,
+        -56
+      ],
+      "lower_offsets": [
+        1,
+        2
+      ],
+      "upper_radius": 1,
+      "upper_strip": false,
+      "upper_canonical_mirror_band": true,
+      "lower_corrections": [
+        -3,
+        -9
+      ],
+      "lower_corrections_small": true,
+      "lower_total": 3,
+      "coupled_radius": 0,
+      "coupled_passes": false,
+      "excess_difference": 38,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          112,
+          16
+        ],
+        [
+          49,
+          121
+        ]
+      ]
+    },
+    "four_squares_one_upper_index_close": {
+      "p": 487,
+      "Y": 20546,
+      "U": 4661,
+      "A": 203,
+      "B": 225,
+      "q": 223,
+      "s": 227,
+      "upper_excess": 160,
+      "lower_excess": 218,
+      "upper_least": [
+        22,
+        96
+      ],
+      "lower_least": [
+        21,
+        4
+      ],
+      "upper_offsets": [
+        -3,
+        -73
+      ],
+      "lower_offsets": [
+        19,
+        3
+      ],
+      "upper_radius": 3,
+      "upper_strip": false,
+      "upper_canonical_mirror_band": true,
+      "lower_corrections": [
+        -228,
+        -9
+      ],
+      "lower_corrections_small": false,
+      "lower_total": 22,
+      "coupled_radius": 0,
+      "coupled_passes": false,
+      "excess_difference": 58,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          18,
+          21
+        ],
+        [
+          65,
+          81
+        ]
+      ]
+    },
+    "known_upper_triangle_1327": {
+      "p": 1327,
+      "Y": 133386,
+      "U": 25800,
+      "A": 516,
+      "B": 564,
+      "q": 563,
+      "s": 569,
+      "upper_excess": 0,
+      "lower_excess": 144,
+      "upper_least": [
+        46,
+        52
+      ],
+      "lower_least": [
+        null,
+        29
+      ],
+      "upper_offsets": [
+        0,
+        0
+      ],
+      "lower_offsets": [
+        null,
+        25
+      ],
+      "upper_radius": 5,
+      "upper_strip": true,
+      "upper_canonical_mirror_band": true,
+      "lower_corrections": [
+        null,
+        -425
+      ],
+      "lower_corrections_small": false,
+      "lower_total": null,
+      "coupled_radius": 0,
+      "coupled_passes": false,
+      "excess_difference": 144,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          204,
+          214
+        ],
+        [
+          546,
+          67
+        ]
+      ]
+    },
+    "upper_strip_passes_lower_misses": {
+      "p": 1327,
+      "Y": 133386,
+      "U": 25800,
+      "A": 516,
+      "B": 564,
+      "q": 563,
+      "s": 569,
+      "upper_excess": 0,
+      "lower_excess": 144,
+      "upper_least": [
+        46,
+        52
+      ],
+      "lower_least": [
+        null,
+        29
+      ],
+      "upper_offsets": [
+        0,
+        0
+      ],
+      "lower_offsets": [
+        null,
+        25
+      ],
+      "upper_radius": 5,
+      "upper_strip": true,
+      "upper_canonical_mirror_band": true,
+      "lower_corrections": [
+        null,
+        -425
+      ],
+      "lower_corrections_small": false,
+      "lower_total": null,
+      "coupled_radius": 0,
+      "coupled_passes": false,
+      "excess_difference": 144,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          204,
+          214
+        ],
+        [
+          546,
+          67
+        ]
+      ]
+    },
+    "known_upper_triangle_8539": {
+      "p": 8539,
+      "Y": 4218060,
+      "U": 633492,
+      "A": 2904,
+      "B": 3115,
+      "q": 3109,
+      "s": 3119,
+      "upper_excess": 0,
+      "lower_excess": 1618,
+      "upper_least": [
+        204,
+        214
+      ],
+      "lower_least": [
+        null,
+        374
+      ],
+      "upper_offsets": [
+        0,
+        0
+      ],
+      "lower_offsets": [
+        null,
+        371
+      ],
+      "upper_radius": 7,
+      "upper_strip": true,
+      "upper_canonical_mirror_band": true,
+      "lower_corrections": [
+        null,
+        -70119
+      ],
+      "lower_corrections_small": false,
+      "lower_total": null,
+      "coupled_radius": 0,
+      "coupled_passes": false,
+      "excess_difference": 1618,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          2504,
+          20
+        ],
+        [
+          2770,
+          2700
+        ]
+      ]
+    }
+  },
+  "constructed_upper_sums": [
+    {
+      "p": null,
+      "Y": 248,
+      "U": 100,
+      "A": 22,
+      "B": 26,
+      "q": 23,
+      "s": 29,
+      "upper_excess": 5,
+      "lower_excess": 3,
+      "upper_least": [
+        null,
+        9
+      ],
+      "lower_least": [
+        2,
+        0
+      ],
+      "upper_offsets": [
+        null,
+        -3
+      ],
+      "lower_offsets": [
+        -1,
+        -2
+      ],
+      "upper_radius": 0,
+      "upper_strip": false,
+      "upper_canonical_mirror_band": true,
+      "lower_corrections": [
+        3,
+        3
+      ],
+      "lower_corrections_small": true,
+      "lower_total": -3,
+      "coupled_radius": 1,
+      "coupled_passes": false,
+      "excess_difference": -2,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          7,
+          13
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "p": null,
+      "Y": 205,
+      "U": 100,
+      "A": 20,
+      "B": 25,
+      "q": 23,
+      "s": 29,
+      "upper_excess": 5,
+      "lower_excess": 20,
+      "upper_least": [
+        6,
+        null
+      ],
+      "lower_least": [
+        3,
+        5
+      ],
+      "upper_offsets": [
+        -4,
+        null
+      ],
+      "lower_offsets": [
+        1,
+        2
+      ],
+      "upper_radius": 0,
+      "upper_strip": false,
+      "upper_canonical_mirror_band": true,
+      "lower_corrections": [
+        -3,
+        -9
+      ],
+      "lower_corrections_small": true,
+      "lower_total": 3,
+      "coupled_radius": 0,
+      "coupled_passes": false,
+      "excess_difference": 15,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          8,
+          17
+        ],
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "p": null,
+      "Y": 283,
+      "U": 100,
+      "A": 24,
+      "B": 28,
+      "q": 23,
+      "s": 29,
+      "upper_excess": 17,
+      "lower_excess": 23,
+      "upper_least": [
+        null,
+        null
+      ],
+      "lower_least": [
+        5,
+        3
+      ],
+      "upper_offsets": [
+        null,
+        null
+      ],
+      "lower_offsets": [
+        0,
+        3
+      ],
+      "upper_radius": 0,
+      "upper_strip": false,
+      "upper_canonical_mirror_band": false,
+      "lower_corrections": [
+        0,
+        -6
+      ],
+      "lower_corrections_small": true,
+      "lower_total": 3,
+      "coupled_radius": 0,
+      "coupled_passes": false,
+      "excess_difference": 6,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          11,
+          3
+        ],
+        [
+          6,
+          20
+        ]
+      ]
+    },
+    {
+      "p": null,
+      "Y": 182,
+      "U": 100,
+      "A": 19,
+      "B": 24,
+      "q": 23,
+      "s": 29,
+      "upper_excess": 8,
+      "lower_excess": 18,
+      "upper_least": [
+        6,
+        11
+      ],
+      "lower_least": [
+        3,
+        6
+      ],
+      "upper_offsets": [
+        -3,
+        -2
+      ],
+      "lower_offsets": [
+        2,
+        2
+      ],
+      "upper_radius": 0,
+      "upper_strip": false,
+      "upper_canonical_mirror_band": true,
+      "lower_corrections": [
+        -5,
+        -11
+      ],
+      "lower_corrections_small": true,
+      "lower_total": 4,
+      "coupled_radius": 0,
+      "coupled_passes": false,
+      "excess_difference": 10,
+      "coprime_two_prefixes": true,
+      "discriminant_residues": [
+        [
+          8,
+          7
+        ],
+        [
+          3,
+          24
+        ]
+      ]
+    }
+  ]
+}
