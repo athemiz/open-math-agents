@@ -1,0 +1,322 @@
+{
+  "upper": [
+    {
+      "a": 4,
+      "p": 5,
+      "y": "10",
+      "possible_triangular_partners": [
+        {
+          "b": 5,
+          "y": "15",
+          "first_prime_above": 7,
+          "below": 5,
+          "above": 2
+        },
+        {
+          "b": 6,
+          "y": "21",
+          "first_prime_above": 11,
+          "below": 4,
+          "above": 7
+        },
+        {
+          "b": 13,
+          "y": "91",
+          "first_prime_above": 23,
+          "below": 14,
+          "above": 9
+        },
+        {
+          "b": 22,
+          "y": "253",
+          "first_prime_above": 43,
+          "below": 15,
+          "above": 28
+        }
+      ]
+    },
+    {
+      "a": 7,
+      "p": 11,
+      "y": "28",
+      "possible_triangular_partners": [
+        {
+          "b": 8,
+          "y": "36",
+          "first_prime_above": 13,
+          "below": 8,
+          "above": 5
+        },
+        {
+          "b": 9,
+          "y": "45",
+          "first_prime_above": 17,
+          "below": 4,
+          "above": 13
+        },
+        {
+          "b": 10,
+          "y": "55",
+          "first_prime_above": 17,
+          "below": 14,
+          "above": 3
+        },
+        {
+          "b": 17,
+          "y": "153",
+          "first_prime_above": 31,
+          "below": 24,
+          "above": 7
+        }
+      ]
+    },
+    {
+      "a": 516,
+      "p": 1327,
+      "y": "133386",
+      "possible_triangular_partners": [
+        {
+          "b": 1549,
+          "y": "1200475",
+          "first_prime_above": 4357,
+          "below": 3670,
+          "above": 687
+        }
+      ]
+    },
+    {
+      "a": 2904,
+      "p": 8539,
+      "y": "4218060",
+      "possible_triangular_partners": []
+    },
+    {
+      "a": 328777,
+      "p": 1207429,
+      "y": "54047322253",
+      "possible_triangular_partners": [
+        {
+          "b": 328779,
+          "y": "54047979810",
+          "first_prime_above": 1207439,
+          "below": 657557,
+          "above": 549882
+        }
+      ]
+    },
+    {
+      "a": 171790983,
+      "p": 767241479,
+      "y": "14756071005948636",
+      "possible_triangular_partners": []
+    },
+    {
+      "a": 1095997277,
+      "p": 5122568573,
+      "y": "600605016143706003",
+      "possible_triangular_partners": []
+    },
+    {
+      "a": 9075459423,
+      "p": 44467195021,
+      "y": "41181981873797476176",
+      "possible_triangular_partners": [
+        {
+          "b": 27226378270,
+          "y": "370637836864177285585",
+          "first_prime_above": 136483010611,
+          "below": 74773740241,
+          "above": 61709270370
+        }
+      ]
+    },
+    {
+      "a": 693657303293,
+      "p": 3698556899839,
+      "y": "240580227206205322973571",
+      "possible_triangular_partners": [
+        {
+          "b": 693657303295,
+          "y": "240580227207592637580160",
+          "first_prime_above": 3698556899857,
+          "below": 1387314606589,
+          "above": 2311242293268
+        }
+      ]
+    },
+    {
+      "a": 1643184242208,
+      "p": 8895645933511,
+      "y": "1350027226921161196478736",
+      "possible_triangular_partners": [
+        {
+          "b": 1643184242209,
+          "y": "1350027226922804380720945",
+          "first_prime_above": 8895645933607,
+          "below": 1643184242209,
+          "above": 7252461691398
+        }
+      ]
+    }
+  ],
+  "lower": [
+    {
+      "a": 1,
+      "B": 1,
+      "y": "1",
+      "possible_later_indices": [
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "a": 7,
+      "B": 9,
+      "y": "28",
+      "possible_later_indices": [
+        8,
+        9,
+        10,
+        17
+      ]
+    },
+    {
+      "a": 29,
+      "B": 34,
+      "y": "435",
+      "possible_later_indices": [
+        31,
+        88
+      ]
+    },
+    {
+      "a": 143,
+      "B": 160,
+      "y": "10296",
+      "possible_later_indices": [
+        145
+      ]
+    },
+    {
+      "a": 911,
+      "B": 989,
+      "y": "415416",
+      "possible_later_indices": [
+        2734
+      ]
+    },
+    {
+      "a": 1457,
+      "B": 1575,
+      "y": "1062153",
+      "possible_later_indices": [
+        1459
+      ]
+    },
+    {
+      "a": 2721,
+      "B": 2923,
+      "y": "3703281",
+      "possible_later_indices": [
+        8164
+      ]
+    },
+    {
+      "a": 29210,
+      "B": 30808,
+      "y": "426626655",
+      "possible_later_indices": []
+    },
+    {
+      "a": 39547,
+      "B": 41653,
+      "y": "782002378",
+      "possible_later_indices": []
+    },
+    {
+      "a": 453621,
+      "B": 472830,
+      "y": "102886232631",
+      "possible_later_indices": []
+    },
+    {
+      "a": 1808976,
+      "B": 1877617,
+      "y": "1636197988776",
+      "possible_later_indices": [
+        1808977
+      ]
+    },
+    {
+      "a": 2345107,
+      "B": 2432340,
+      "y": "2749764593278",
+      "possible_later_indices": []
+    },
+    {
+      "a": 11133026,
+      "B": 11504355,
+      "y": "61972139524851",
+      "possible_later_indices": [
+        33399079
+      ]
+    },
+    {
+      "a": 40338012,
+      "B": 41577291,
+      "y": "813577626225078",
+      "possible_later_indices": [
+        40338013
+      ]
+    },
+    {
+      "a": 56646153,
+      "B": 58350828,
+      "y": "1604393353172781",
+      "possible_later_indices": []
+    },
+    {
+      "a": 84894510,
+      "B": 87388600,
+      "y": "3603538956517305",
+      "possible_later_indices": []
+    },
+    {
+      "a": 296651209,
+      "B": 304770375,
+      "y": "44000970048906445",
+      "possible_later_indices": [
+        296651211
+      ]
+    },
+    {
+      "a": 408795555,
+      "B": 419791181,
+      "y": "83556903098276790",
+      "possible_later_indices": []
+    },
+    {
+      "a": 646460121,
+      "B": 663430730,
+      "y": "208955344344897381",
+      "possible_later_indices": [
+        1939380364
+      ]
+    },
+    {
+      "a": 16636712240,
+      "B": 17009850813,
+      "y": "138390097086601264920",
+      "possible_later_indices": []
+    },
+    {
+      "a": 18804014192964,
+      "B": 19124668901030,
+      "y": "176795474884605178120649130",
+      "possible_later_indices": []
+    }
+  ],
+  "previous_computational_bound": "630386234177496617696922238"
+}

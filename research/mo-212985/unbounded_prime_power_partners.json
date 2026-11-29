@@ -1,0 +1,136 @@
+{
+  "earlier_prime_cap": 100000000,
+  "last_prime_scanned": 100000007,
+  "seeds": [
+    {
+      "p": 5,
+      "rank": 3,
+      "y": 10,
+      "a": 4,
+      "candidates": [
+        {
+          "b": 5,
+          "target": 15,
+          "p": 7,
+          "rank": 4,
+          "below": 5,
+          "above": 2,
+          "previous_prime": 5
+        },
+        {
+          "b": 6,
+          "target": 21,
+          "p": 11,
+          "rank": 5,
+          "below": 4,
+          "above": 7,
+          "previous_prime": 7
+        },
+        {
+          "b": 13,
+          "target": 91,
+          "p": 23,
+          "rank": 9,
+          "below": 14,
+          "above": 9,
+          "previous_prime": 19
+        },
+        {
+          "b": 22,
+          "target": 253,
+          "p": 43,
+          "rank": 14,
+          "below": 15,
+          "above": 28,
+          "previous_prime": 41
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "rank": 5,
+      "y": 28,
+      "a": 7,
+      "candidates": [
+        {
+          "b": 8,
+          "target": 36,
+          "p": 13,
+          "rank": 6,
+          "below": 8,
+          "above": 5,
+          "previous_prime": 11
+        },
+        {
+          "b": 9,
+          "target": 45,
+          "p": 17,
+          "rank": 7,
+          "below": 4,
+          "above": 13,
+          "previous_prime": 13
+        },
+        {
+          "b": 10,
+          "target": 55,
+          "p": 17,
+          "rank": 7,
+          "below": 14,
+          "above": 3,
+          "previous_prime": 13
+        },
+        {
+          "b": 17,
+          "target": 153,
+          "p": 31,
+          "rank": 11,
+          "below": 24,
+          "above": 7,
+          "previous_prime": 29
+        }
+      ]
+    },
+    {
+      "p": 1327,
+      "rank": 217,
+      "y": 133386,
+      "a": 516,
+      "candidates": [
+        {
+          "b": 1549,
+          "target": 1200475,
+          "p": 4357,
+          "rank": 595,
+          "below": 3670,
+          "above": 687,
+          "previous_prime": 4349
+        }
+      ]
+    },
+    {
+      "p": 8539,
+      "rank": 1065,
+      "y": 4218060,
+      "a": 2904,
+      "candidates": []
+    },
+    {
+      "p": 1207429,
+      "rank": 93448,
+      "y": 54047322253,
+      "a": 328777,
+      "candidates": [
+        {
+          "b": 328779,
+          "target": 54047979810,
+          "p": 1207439,
+          "rank": 93449,
+          "below": 657557,
+          "above": 549882,
+          "previous_prime": 1207429
+        }
+      ]
+    }
+  ],
+  "prime_power_matches": []
+}

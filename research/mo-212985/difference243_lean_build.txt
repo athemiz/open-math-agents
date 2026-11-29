@@ -1,0 +1,19 @@
+'OMA.S_mo_212985.TriangularPrimeDifferences.prime_power_difference_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.TriangularPrimeDifferences.prime_power_difference_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.TriangularPrimeDifferences.difference_not_power_of_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.TriangularPrimeDifferences.index_gap_of_prime_prefixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.TriangularPrimeDifferences.difference_from_28_has_two_prime_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.TriangularPrimeDifferences.difference_from_10_has_two_prime_divisors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean work/difference243_TriangularPrimeDifferences.lean elapsed 00:00:41.8203002 exit 0

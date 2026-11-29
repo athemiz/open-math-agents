@@ -1,6 +1,6 @@
 # Continuous computation through a lower cutoff of 36.1 trillion
 
-The only common value through **630,386,234,177,496,617,696,922,238** inclusive is 28. The latest two searches crossed 83,741,932,729 nonprime cutoffs above a previously verified anchor, and found no triangular nonprime prefix. Separate exact prime-sum and prime-count algorithms checked both endpoints. The Lean theorem on the three official sets reaches **1,604,393,353,172,780** inclusive. [New computational verification](ContinuousCoverage36100.md) · [Lean certificate](UpperJumpAndSecondLowerInterval.md)
+The only common value through **630,386,234,177,496,617,696,922,238** inclusive is 28. The latest two searches crossed 83,741,932,729 nonprime cutoffs above a previously verified anchor, and found no triangular nonprime prefix. Separate exact prime-sum and prime-count algorithms checked both endpoints. The Lean theorem on the three official sets reaches **3,603,538,956,517,304** inclusive. [New computational verification](ContinuousCoverage36100.md) · [Lean certificate](ThirdLowerInterval.md)
 
 Earlier extensions covered another billion lower endpoints, then successive groups of 303,607,101, 607,208,009, 1,214,441,666 and 32,601,017 prime sums. The last of those upper-prefix searches reached 627,366,773,146,652,585,339,346,584. [First extension](RationalCrossings.md) · [Second extension](UpperPrimeSearchContinuation.md) · [Forty-billion-position extension](upper_prime_40b/UpperPrimeFortyBillion.md) · [Checks on the earlier frontier](ExactPrefixEnvelopes.md)
 

@@ -1,0 +1,63 @@
+{
+  "candidates": [
+    {
+      "Value": 10,
+      "TriangleIndex": 4,
+      "PrimeEndpoint": 5,
+      "NonprimeEndpoint": 6,
+      "Below": 5,
+      "Above": 1
+    },
+    {
+      "Value": 28,
+      "TriangleIndex": 7,
+      "PrimeEndpoint": 11,
+      "NonprimeEndpoint": 9,
+      "Below": 9,
+      "Above": 0
+    },
+    {
+      "Value": 133386,
+      "TriangleIndex": 516,
+      "PrimeEndpoint": 1327,
+      "NonprimeEndpoint": 564,
+      "Below": 420,
+      "Above": 144
+    },
+    {
+      "Value": 4218060,
+      "TriangleIndex": 2904,
+      "PrimeEndpoint": 8539,
+      "NonprimeEndpoint": 3115,
+      "Below": 1497,
+      "Above": 1618
+    },
+    {
+      "Value": 54047322253,
+      "TriangleIndex": 328777,
+      "PrimeEndpoint": 1207429,
+      "NonprimeEndpoint": 343101,
+      "Below": 252781,
+      "Above": 90320
+    },
+    {
+      "Value": 14756071005948636,
+      "TriangleIndex": 171790983,
+      "PrimeEndpoint": 767241479,
+      "NonprimeEndpoint": 176637805,
+      "Below": 88222622,
+      "Above": 88415183
+    },
+    {
+      "Value": 600605016143706003,
+      "TriangleIndex": 1095997277,
+      "PrimeEndpoint": 5122568573,
+      "NonprimeEndpoint": 1123993716,
+      "Below": 922950664,
+      "Above": 201043052
+    }
+  ],
+  "first_prime_sum_above": 1000000001674188645,
+  "limit": 1000000000000000000,
+  "prime_at_first_over": 6649205951
+}

@@ -330,3 +330,7 @@ The second preceding prime divides a triangular prime prefix exactly at 2+3+5=10
 ## Local lines through exact hits in all three rank coordinates
 
 Any sufficiently high cluster inside a polynomial window of upper prime ranks must lie on one line in prime rank, triangular index and nonprime rank. The finite determinant, moment and parity tests have Lean proofs. At stride one, two matching triangular and nonprime blocks force four consecutive composites and leave a positive central discrepancy equal to the prime sum through the middle cutoff. [Local lines and exceptional windows](exact242_rank_lines.md) · [Complete stride-one classification](TwoPrimeJumpsInThreeProgressions.md).
+
+## Prime-power differences with no upper cutoff on the later value
+
+Lean proves that every later triangular prime prefix has at least two distinct prime divisors in its difference from 28 or from 10, when that difference is positive. For the 21 registered lower pairs, the only later triangular nonprime pair at a prime-power distance is (1,28). None of the ten listed upper pairs has a later triangular prime-prefix partner at such a distance. [Classification](difference243_prime_power_differences.md) · [One-sided search and independent brackets](UnboundedPartnersOfKnownPrefixes.md).

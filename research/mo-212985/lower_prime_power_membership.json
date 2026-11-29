@@ -1,0 +1,306 @@
+{
+  "cases": [
+    {
+      "a": 1,
+      "b": 2,
+      "value": 3,
+      "upper": {
+        "cutoff": 3,
+        "below": 1,
+        "above": 2
+      },
+      "lower": {
+        "cutoff": 4,
+        "below": 2,
+        "above": 2
+      }
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "value": 6,
+      "upper": {
+        "cutoff": 5,
+        "below": 1,
+        "above": 4
+      },
+      "lower": {
+        "cutoff": 6,
+        "below": 1,
+        "above": 5
+      }
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "value": 10,
+      "upper": {
+        "cutoff": 5,
+        "below": 5,
+        "above": 0
+      },
+      "lower": {
+        "cutoff": 6,
+        "below": 5,
+        "above": 1
+      }
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "value": 28,
+      "upper": {
+        "cutoff": 11,
+        "below": 11,
+        "above": 0
+      },
+      "lower": {
+        "cutoff": 9,
+        "below": 9,
+        "above": 0
+      }
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "value": 36,
+      "upper": {
+        "cutoff": 13,
+        "below": 8,
+        "above": 5
+      },
+      "lower": {
+        "cutoff": 10,
+        "below": 8,
+        "above": 2
+      }
+    },
+    {
+      "a": 7,
+      "b": 9,
+      "value": 45,
+      "upper": {
+        "cutoff": 17,
+        "below": 4,
+        "above": 13
+      },
+      "lower": {
+        "cutoff": 12,
+        "below": 7,
+        "above": 5
+      }
+    },
+    {
+      "a": 7,
+      "b": 10,
+      "value": 55,
+      "upper": {
+        "cutoff": 17,
+        "below": 14,
+        "above": 3
+      },
+      "lower": {
+        "cutoff": 14,
+        "below": 5,
+        "above": 9
+      }
+    },
+    {
+      "a": 7,
+      "b": 17,
+      "value": 153,
+      "upper": {
+        "cutoff": 31,
+        "below": 24,
+        "above": 7
+      },
+      "lower": {
+        "cutoff": 21,
+        "below": 20,
+        "above": 1
+      }
+    },
+    {
+      "a": 29,
+      "b": 31,
+      "value": 496,
+      "upper": {
+        "cutoff": 61,
+        "below": 56,
+        "above": 5
+      },
+      "lower": {
+        "cutoff": 36,
+        "below": 26,
+        "above": 10
+      }
+    },
+    {
+      "a": 29,
+      "b": 88,
+      "value": 3916,
+      "upper": {
+        "cutoff": 197,
+        "below": 85,
+        "above": 112
+      },
+      "lower": {
+        "cutoff": 100,
+        "below": 26,
+        "above": 74
+      }
+    },
+    {
+      "a": 143,
+      "b": 145,
+      "value": 10585,
+      "upper": {
+        "cutoff": 349,
+        "below": 47,
+        "above": 302
+      },
+      "lower": {
+        "cutoff": 162,
+        "below": 128,
+        "above": 34
+      }
+    },
+    {
+      "a": 911,
+      "b": 2734,
+      "value": 3738745,
+      "upper": {
+        "cutoff": 8009,
+        "below": 179,
+        "above": 7830
+      },
+      "lower": {
+        "cutoff": 2937,
+        "below": 301,
+        "above": 2636
+      }
+    },
+    {
+      "a": 1457,
+      "b": 1459,
+      "value": 1065070,
+      "upper": {
+        "cutoff": 4091,
+        "below": 3163,
+        "above": 928
+      },
+      "lower": {
+        "cutoff": 1577,
+        "below": 1341,
+        "above": 236
+      }
+    },
+    {
+      "a": 2721,
+      "b": 8164,
+      "value": 33329530,
+      "upper": {
+        "cutoff": 25373,
+        "below": 16749,
+        "above": 8624
+      },
+      "lower": {
+        "cutoff": 8682,
+        "below": 1291,
+        "above": 7391
+      }
+    },
+    {
+      "a": 1808976,
+      "b": 1808977,
+      "value": 1636199797753,
+      "upper": {
+        "cutoff": 7065041,
+        "below": 2903469,
+        "above": 4161572
+      },
+      "lower": {
+        "cutoff": 1877618,
+        "below": 1808977,
+        "above": 68641
+      }
+    },
+    {
+      "a": 11133026,
+      "b": 33399079,
+      "value": 557749255723660,
+      "upper": {
+        "cutoff": 142733089,
+        "below": 75231781,
+        "above": 67501308
+      },
+      "lower": {
+        "cutoff": 34437035,
+        "below": 6295202,
+        "above": 28141833
+      }
+    },
+    {
+      "a": 40338012,
+      "b": 40338013,
+      "value": 813577666563091,
+      "upper": {
+        "cutoff": 173297087,
+        "below": 112317835,
+        "above": 60979252
+      },
+      "lower": {
+        "cutoff": 41577292,
+        "below": 40338013,
+        "above": 1239279
+      }
+    },
+    {
+      "a": 296651209,
+      "b": 296651211,
+      "value": 44000970642208866,
+      "upper": {
+        "cutoff": 1343338849,
+        "below": 656988009,
+        "above": 686350840
+      },
+      "lower": {
+        "cutoff": 304770377,
+        "below": 288532045,
+        "above": 16238332
+      }
+    },
+    {
+      "a": 646460121,
+      "b": 1939380364,
+      "value": 1880598099104076430,
+      "upper": {
+        "cutoff": 9184849733,
+        "below": 6445008619,
+        "above": 2739841114
+      },
+      "lower": {
+        "cutoff": 1987515980,
+        "below": 658115080,
+        "above": 1329400900
+      }
+    }
+  ],
+  "triple_hits": [
+    {
+      "a": 1,
+      "b": 7,
+      "value": 28,
+      "upper": {
+        "cutoff": 11,
+        "below": 11,
+        "above": 0
+      },
+      "lower": {
+        "cutoff": 9,
+        "below": 9,
+        "above": 0
+      }
+    }
+  ]
+}

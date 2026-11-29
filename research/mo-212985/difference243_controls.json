@@ -1,0 +1,270 @@
+{
+  "triangular_prime_prefixes_below_1000": [
+    [
+      5,
+      10
+    ],
+    [
+      11,
+      28
+    ]
+  ],
+  "prime_sum_algorithms": [
+    "Deleglise-Rivat",
+    "Lagarias-Miller-Odlyzko"
+  ],
+  "anchors": [
+    {
+      "index": 4,
+      "terminal_prime": 5,
+      "value": 10,
+      "factorization_of_2a_plus_1": [
+        [
+          3,
+          2
+        ]
+      ],
+      "candidates": [
+        {
+          "b": 13,
+          "value": 91,
+          "base": 3,
+          "exponent": 4,
+          "prime_prefix_bracket": {
+            "lower_cut": 22,
+            "lower_sum": 77,
+            "upper_cut": 23,
+            "upper_sum": 100
+          }
+        },
+        {
+          "b": 22,
+          "value": 253,
+          "base": 3,
+          "exponent": 5,
+          "prime_prefix_bracket": {
+            "lower_cut": 42,
+            "lower_sum": 238,
+            "upper_cut": 43,
+            "upper_sum": 281
+          }
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "terminal_prime": 11,
+      "value": 28,
+      "factorization_of_2a_plus_1": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "candidates": [
+        {
+          "b": 10,
+          "value": 55,
+          "base": 3,
+          "exponent": 3,
+          "prime_prefix_bracket": {
+            "lower_cut": 16,
+            "lower_sum": 41,
+            "upper_cut": 17,
+            "upper_sum": 58
+          }
+        },
+        {
+          "b": 17,
+          "value": 153,
+          "base": 5,
+          "exponent": 3,
+          "prime_prefix_bracket": {
+            "lower_cut": 30,
+            "lower_sum": 129,
+            "upper_cut": 31,
+            "upper_sum": 160
+          }
+        }
+      ]
+    },
+    {
+      "index": 516,
+      "terminal_prime": 1327,
+      "value": 133386,
+      "factorization_of_2a_plus_1": [
+        [
+          1033,
+          1
+        ]
+      ],
+      "candidates": [
+        {
+          "b": 1549,
+          "value": 1200475,
+          "base": 1033,
+          "exponent": 2,
+          "prime_prefix_bracket": {
+            "lower_cut": 4356,
+            "lower_sum": 1196805,
+            "upper_cut": 4357,
+            "upper_sum": 1201162
+          }
+        }
+      ]
+    },
+    {
+      "index": 2904,
+      "terminal_prime": 8539,
+      "value": 4218060,
+      "factorization_of_2a_plus_1": [
+        [
+          37,
+          1
+        ],
+        [
+          157,
+          1
+        ]
+      ],
+      "candidates": []
+    },
+    {
+      "index": 328777,
+      "terminal_prime": 1207429,
+      "value": 54047322253,
+      "factorization_of_2a_plus_1": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          743,
+          1
+        ]
+      ],
+      "candidates": []
+    },
+    {
+      "index": 171790983,
+      "terminal_prime": 767241479,
+      "value": 14756071005948636,
+      "factorization_of_2a_plus_1": [
+        [
+          12959,
+          1
+        ],
+        [
+          26513,
+          1
+        ]
+      ],
+      "candidates": []
+    },
+    {
+      "index": 1095997277,
+      "terminal_prime": 5122568573,
+      "value": 600605016143706003,
+      "factorization_of_2a_plus_1": [
+        [
+          5,
+          1
+        ],
+        [
+          139,
+          1
+        ],
+        [
+          3153949,
+          1
+        ]
+      ],
+      "candidates": []
+    },
+    {
+      "index": 9075459423,
+      "terminal_prime": 44467195021,
+      "value": 41181981873797476176,
+      "factorization_of_2a_plus_1": [
+        [
+          18150918847,
+          1
+        ]
+      ],
+      "candidates": [
+        {
+          "b": 27226378270,
+          "value": 370637836864177285585,
+          "base": 18150918847,
+          "exponent": 2,
+          "prime_prefix_bracket": {
+            "lower_cut": 136483010610,
+            "lower_sum": 370637836789403545344,
+            "upper_cut": 136483010611,
+            "upper_sum": 370637836925886555955
+          }
+        }
+      ]
+    },
+    {
+      "index": 693657303293,
+      "terminal_prime": 3698556899839,
+      "value": 240580227206205322973571,
+      "factorization_of_2a_plus_1": [
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          15245215457,
+          1
+        ]
+      ],
+      "candidates": []
+    },
+    {
+      "index": 1643184242208,
+      "terminal_prime": 8895645933511,
+      "value": 1350027226921161196478736,
+      "factorization_of_2a_plus_1": [
+        [
+          17,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          47,
+          1
+        ],
+        [
+          1483,
+          1
+        ],
+        [
+          120587,
+          1
+        ]
+      ],
+      "candidates": []
+    }
+  ]
+}
