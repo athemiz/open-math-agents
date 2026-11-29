@@ -554,3 +554,7 @@ At any triangular nonprime prefix, the gcd of the lower prime sum with the squar
 ## Continuous uniqueness through 1,068,851,086,532,698,091,274,682,175
 
 The rank and prime-gap searches both found zero triangular nonprime sums in the next trillion cutoff positions, covering 968,224,223,588 nonprimes. A separately rebuilt pair of scanners reproduced the result with different segment boundaries. Prime-sum and prime-count cross-checks at both ends give the new inclusive common-value bound and imply j/i > 5.53179642 for a prospective second triple. [Endpoint values, certificate and reproduction](conjectura-nov29/fronte-47/README.md).
+
+## Only 5 and 28 through rank ratio six with reduced denominator at most ten
+
+A complete check of 31 rational directions and the earlier 13-value catalog shows that only 5 and 28 can occur at these ranks, at any height. Only 28 is triangular. The certificate supplies 29 new adjacent sign brackets. Lean verifies the finite list, a monotonicity implication and a sharper effective height bound for every whole-number rank ceiling at unrestricted denominators. A separate unconditional inversion formula relates the actual rank ratio to the terminal prime and yields a quantitative spacing bound for two nearby meetings. [The classification and finite verification](conjectura-nov29/razao-e-altura/SmallRankRatios.md) · [Asymptotic location and denominator separation](conjectura-nov29/razao-e-altura/InverseRank.md).

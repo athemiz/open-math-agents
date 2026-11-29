@@ -48,7 +48,7 @@ private theorem theta_in_log_two_units (n : ℕ) :
   have hc := mul_le_mul_of_nonneg_right hcoef (show (0 : ℝ) ≤ n by positivity)
   linarith only [h, hc, hl]
 
-private theorem prime_count_step (x m : ℕ) :
+theorem prime_count_step (x m : ℕ) :
     1000 * m * Nat.primeCounting x ≤ 1602 * x + 7214000 +
       1000 * m * Nat.primeCounting (2 ^ m) := by
   let s := Nat.primesLE x
