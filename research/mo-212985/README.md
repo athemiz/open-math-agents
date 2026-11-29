@@ -530,3 +530,7 @@ Lean certifies that 28 is the unique triangular value shared by the two prefix s
 ## Factors of the prime sums when the remainder is triangular
 
 When the remainder is triangular, a factorization of the two parity subsequences of a recurrence bounds the largest prime dividing the lower prime sum and the two adjusted upper masses. The bound also covers triangular remainders outside the previous small-remainder cases. Separately, an exact correction for products of three primes distinguishes the genuine prime sums from the balanced auxiliary examples, including when all inserted composites have Möbius and Liouville value −1. [Factor bounds](conjectura-nov29/fator-entre-cortes/FatoresEntreCortes.md) · [Larger triangular remainders](conjectura-nov29/fator-entre-cortes/RestosTriangularesMaiores.md) · [Cubic sieve and exact checks](conjectura-nov29/crivo-duplo-real/CrivoCubico.md).
+
+## The least triangular number in the residue class of a semiprime lower sum
+
+At any triangular nonprime prefix with a semiprime lower prime sum U, the common triangular value is the least triangular number in its residue class modulo U. At any possible new triple of this type the first four triangular indices in the class are known exactly. Lean checks the semiprime obstruction and the four-class congruence. A separate factorization algorithm examines every smaller triangular representative at all 20 nontrivial genuine lower coincidences in the continuous search. [Theorem, four classes and verification](conjectura-nov29/resto-minimo/LeastTriangle.md).

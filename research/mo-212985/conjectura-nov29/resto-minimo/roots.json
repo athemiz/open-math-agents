@@ -1,0 +1,417 @@
+{
+  "direct_comparisons": 11175,
+  "synthetic_unitary_splits": 129616,
+  "full_period_four_class_checks": 641,
+  "catalog_cases": 20,
+  "earlier_in_catalog": 0,
+  "catalog_unitary_splits": 2280,
+  "rows": [
+    {
+      "b": 9,
+      "t": 7,
+      "g": 1,
+      "u": 2,
+      "v": 17,
+      "u_factors": {
+        "2": 1
+      },
+      "v_factors": {
+        "17": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 4,
+      "v_prime_power": true,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 34,
+      "t": 29,
+      "g": 1,
+      "u": 5,
+      "v": 64,
+      "u_factors": {
+        "5": 1
+      },
+      "v_factors": {
+        "2": 6
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 4,
+      "v_prime_power": true,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 160,
+      "t": 143,
+      "g": 1,
+      "u": 17,
+      "v": 304,
+      "u_factors": {
+        "17": 1
+      },
+      "v_factors": {
+        "2": 4,
+        "19": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 8,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 989,
+      "t": 911,
+      "g": 1,
+      "u": 78,
+      "v": 1901,
+      "u_factors": {
+        "2": 1,
+        "3": 1,
+        "13": 1
+      },
+      "v_factors": {
+        "1901": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 16,
+      "v_prime_power": true,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 1575,
+      "t": 1457,
+      "g": 1,
+      "u": 118,
+      "v": 3033,
+      "u_factors": {
+        "2": 1,
+        "59": 1
+      },
+      "v_factors": {
+        "3": 2,
+        "337": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 16,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 2923,
+      "t": 2721,
+      "g": 1,
+      "u": 202,
+      "v": 5645,
+      "u_factors": {
+        "2": 1,
+        "101": 1
+      },
+      "v_factors": {
+        "5": 1,
+        "1129": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 16,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 30808,
+      "t": 29210,
+      "g": 47,
+      "u": 34,
+      "v": 1277,
+      "u_factors": {
+        "2": 1,
+        "17": 1
+      },
+      "v_factors": {
+        "1277": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 8,
+      "v_prime_power": true,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 41653,
+      "t": 39547,
+      "g": 3,
+      "u": 702,
+      "v": 27067,
+      "u_factors": {
+        "2": 1,
+        "3": 3,
+        "13": 1
+      },
+      "v_factors": {
+        "27067": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 16,
+      "v_prime_power": true,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 472830,
+      "t": 453621,
+      "g": 1,
+      "u": 19209,
+      "v": 926452,
+      "u_factors": {
+        "3": 1,
+        "19": 1,
+        "337": 1
+      },
+      "v_factors": {
+        "2": 2,
+        "231613": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 32,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 1877617,
+      "t": 1808976,
+      "g": 1,
+      "u": 68641,
+      "v": 3686594,
+      "u_factors": {
+        "83": 1,
+        "827": 1
+      },
+      "v_factors": {
+        "2": 1,
+        "311": 1,
+        "5927": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 32,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 2432340,
+      "t": 2345107,
+      "g": 1,
+      "u": 87233,
+      "v": 4777448,
+      "u_factors": {
+        "83": 1,
+        "1051": 1
+      },
+      "v_factors": {
+        "2": 3,
+        "13": 1,
+        "71": 1,
+        "647": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 64,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 11504355,
+      "t": 11133026,
+      "g": 1,
+      "u": 371329,
+      "v": 22637382,
+      "u_factors": {
+        "7": 1,
+        "53047": 1
+      },
+      "v_factors": {
+        "2": 1,
+        "3": 1,
+        "23": 1,
+        "164039": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 64,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 41577291,
+      "t": 40338012,
+      "g": 1,
+      "u": 1239279,
+      "v": 81915304,
+      "u_factors": {
+        "3": 1,
+        "413093": 1
+      },
+      "v_factors": {
+        "2": 3,
+        "10239413": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 16,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 58350828,
+      "t": 56646153,
+      "g": 1,
+      "u": 1704675,
+      "v": 114996982,
+      "u_factors": {
+        "3": 1,
+        "5": 2,
+        "7": 1,
+        "17": 1,
+        "191": 1
+      },
+      "v_factors": {
+        "2": 1,
+        "79": 1,
+        "449": 1,
+        "1621": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 512,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 87388600,
+      "t": 84894510,
+      "g": 1,
+      "u": 2494090,
+      "v": 172283111,
+      "u_factors": {
+        "2": 1,
+        "5": 1,
+        "443": 1,
+        "563": 1
+      },
+      "v_factors": {
+        "7": 1,
+        "11": 1,
+        "13": 1,
+        "109": 1,
+        "1579": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 512,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 304770375,
+      "t": 296651209,
+      "g": 1,
+      "u": 8119166,
+      "v": 601421585,
+      "u_factors": {
+        "2": 1,
+        "11": 1,
+        "17": 2,
+        "1277": 1
+      },
+      "v_factors": {
+        "5": 1,
+        "541": 1,
+        "222337": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 128,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 419791181,
+      "t": 408795555,
+      "g": 1,
+      "u": 10995626,
+      "v": 828586737,
+      "u_factors": {
+        "2": 1,
+        "41": 1,
+        "134093": 1
+      },
+      "v_factors": {
+        "3": 2,
+        "11": 1,
+        "43": 1,
+        "59": 1,
+        "3299": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 256,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 663430730,
+      "t": 646460121,
+      "g": 1,
+      "u": 16970609,
+      "v": 1309890852,
+      "u_factors": {
+        "31": 1,
+        "89": 1,
+        "6151": 1
+      },
+      "v_factors": {
+        "2": 2,
+        "3": 4,
+        "4042873": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 64,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 17009850813,
+      "t": 16636712240,
+      "g": 1,
+      "u": 373138573,
+      "v": 33646563054,
+      "u_factors": {
+        "127": 1,
+        "953": 1,
+        "3083": 1
+      },
+      "v_factors": {
+        "2": 1,
+        "3": 3,
+        "13": 1,
+        "179": 1,
+        "267763": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 256,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    },
+    {
+      "b": 19124668901030,
+      "t": 18804014192964,
+      "g": 1,
+      "u": 320654708066,
+      "v": 37928683093995,
+      "u_factors": {
+        "2": 1,
+        "7": 2,
+        "11": 1,
+        "297453347": 1
+      },
+      "v_factors": {
+        "3": 2,
+        "5": 1,
+        "643": 1,
+        "1310823677": 1
+      },
+      "earlier_triangular_indices": [],
+      "unitary_splits": 256,
+      "v_prime_power": false,
+      "v_twice_odd_prime_power": false
+    }
+  ]
+}
