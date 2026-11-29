@@ -414,3 +414,7 @@ The quartic curves associated with distinct three-way hits have different prime 
 ## Sixth crossing and formal interval through 83,568,312,562,891,379
 
 Lean excludes the triangular nonprime prefix at 663,430,730 by an exact prime jump of 2,983,842,709. Kernel-checked prime windows extend the continuous singleton through 83,568,312,562,891,379 and exclude a separate interval containing the sixth target. [Theorems, endpoints and reproduction](SixthCrossingAndWindows.md).
+
+## Recognizing a target from two earlier prime sums
+
+For every terminal prime from 400,000,000 onward, Lean proves that two integer products computed with preceding prime sums are both squares exactly at the prime-prefix endpoint. The two square classes distinguish all integers within each jump. The possible remaining three-way coincidences are exactly the lower targets that pass both tests. [Proof, actual controls and small prime witnesses](TwoEarlierPrimeSums.md).

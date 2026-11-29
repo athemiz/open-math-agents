@@ -1,0 +1,12 @@
+'OMA.S_mo_212985.PrimeHistory.sixth_previous_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PrimeHistory.sixth_no_prime_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PrimeHistory.sixth_before_previous_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PrimeHistory.sixth_old_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PrimeHistory.sixth_recent_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PrimeHistory.sixth_old_product_not_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PrimeHistory.sixth_recent_product_not_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.PrimeHistory.sixth_matches_predecessors_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

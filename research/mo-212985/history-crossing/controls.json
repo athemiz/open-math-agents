@@ -1,0 +1,855 @@
+{
+  "controls": [
+    {
+      "b": 9,
+      "t": 7,
+      "target": 28,
+      "terminal": 11,
+      "previous": 7,
+      "preceding_sum": 10,
+      "predicted": [
+        81,
+        137
+      ],
+      "actual": [
+        81,
+        137
+      ],
+      "square_products": [
+        true,
+        true
+      ],
+      "first_single_coordinate_repeats": [
+        4,
+        null
+      ],
+      "witnesses": [],
+      "opposite_sign_counts_through_257": [
+        0,
+        0
+      ]
+    },
+    {
+      "b": 34,
+      "t": 29,
+      "target": 435,
+      "terminal": 59,
+      "previous": 53,
+      "preceding_sum": 328,
+      "predicted": [
+        2585,
+        3009
+      ],
+      "actual": [
+        2625,
+        3049
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 1,
+          "prime": 7,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 0,
+          "prime": 13,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        22,
+        21
+      ]
+    },
+    {
+      "b": 160,
+      "t": 143,
+      "target": 10296,
+      "terminal": 347,
+      "previous": 337,
+      "preceding_sum": 9854,
+      "predicted": [
+        76897,
+        79593
+      ],
+      "actual": [
+        78833,
+        81529
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 0,
+          "prime": 3,
+          "actual": -1,
+          "predicted": 1
+        },
+        {
+          "side": 1,
+          "prime": 5,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        27,
+        27
+      ]
+    },
+    {
+      "b": 989,
+      "t": 911,
+      "target": 415416,
+      "terminal": 2467,
+      "previous": 2459,
+      "preceding_sum": 410936,
+      "predicted": [
+        3283921,
+        3303593
+      ],
+      "actual": [
+        3287489,
+        3307161
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 0,
+          "prime": 3,
+          "actual": -1,
+          "predicted": 1
+        },
+        {
+          "side": 1,
+          "prime": 5,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        21,
+        21
+      ]
+    },
+    {
+      "b": 1575,
+      "t": 1457,
+      "target": 1062153,
+      "terminal": 4091,
+      "previous": 4079,
+      "preceding_sum": 1057828,
+      "predicted": [
+        8431865,
+        8464497
+      ],
+      "actual": [
+        8462625,
+        8495257
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 0,
+          "prime": 7,
+          "actual": -1,
+          "predicted": 1
+        },
+        {
+          "side": 1,
+          "prime": 7,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        25,
+        27
+      ]
+    },
+    {
+      "b": 2923,
+      "t": 2721,
+      "target": 3703281,
+      "terminal": 7937,
+      "previous": 7933,
+      "preceding_sum": 3690840,
+      "predicted": [
+        29499289,
+        29562753
+      ],
+      "actual": [
+        29526721,
+        29590185
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 1,
+          "prime": 7,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 0,
+          "prime": 11,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        28,
+        21
+      ]
+    },
+    {
+      "b": 30808,
+      "t": 29210,
+      "target": 426626655,
+      "terminal": 96731,
+      "previous": 96703,
+      "preceding_sum": 426459633,
+      "predicted": [
+        3411465769,
+        3412239393
+      ],
+      "actual": [
+        3411677065,
+        3412450689
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 1,
+          "prime": 5,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 0,
+          "prime": 11,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        22,
+        29
+      ]
+    },
+    {
+      "b": 41653,
+      "t": 39547,
+      "target": 782002378,
+      "terminal": 132911,
+      "previous": 132893,
+      "preceding_sum": 781791387,
+      "predicted": [
+        6253892593,
+        6254955737
+      ],
+      "actual": [
+        6254331097,
+        6255394241
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 1,
+          "prime": 5,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 0,
+          "prime": 19,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        28,
+        27
+      ]
+    },
+    {
+      "b": 472830,
+      "t": 453621,
+      "target": 102886232631,
+      "terminal": 1686749,
+      "previous": 1686743,
+      "preceding_sum": 102884456971,
+      "predicted": [
+        823062873113,
+        823076367057
+      ],
+      "actual": [
+        823075655769,
+        823089149713
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 0,
+          "prime": 5,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 1,
+          "prime": 23,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        23,
+        22
+      ]
+    },
+    {
+      "b": 1877617,
+      "t": 1808976,
+      "target": 1636197988776,
+      "terminal": 7065041,
+      "previous": 7065031,
+      "preceding_sum": 1636189829253,
+      "predicted": [
+        13089470869633,
+        13089527389881
+      ],
+      "actual": [
+        13089518634025,
+        13089575154273
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 1,
+          "prime": 5,
+          "actual": -1,
+          "predicted": 1
+        },
+        {
+          "side": 0,
+          "prime": 19,
+          "actual": -1,
+          "predicted": 1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        26,
+        33
+      ]
+    },
+    {
+      "b": 2432340,
+      "t": 2345107,
+      "target": 2749764593278,
+      "terminal": 9239887,
+      "previous": 9239873,
+      "preceding_sum": 2749747434842,
+      "predicted": [
+        21997968908145,
+        21998042827129
+      ],
+      "actual": [
+        21997979478737,
+        21998053397721
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 1,
+          "prime": 7,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 0,
+          "prime": 11,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        24,
+        26
+      ]
+    },
+    {
+      "b": 11504355,
+      "t": 11133026,
+      "target": 61972139524851,
+      "terminal": 46077943,
+      "previous": 46077931,
+      "preceding_sum": 61972047552414,
+      "predicted": [
+        495776378951817,
+        495776747575265
+      ],
+      "actual": [
+        495776380419313,
+        495776749042761
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 0,
+          "prime": 11,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 1,
+          "prime": 17,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        23,
+        25
+      ]
+    },
+    {
+      "b": 41577291,
+      "t": 40338012,
+      "target": 813577626225078,
+      "terminal": 173297087,
+      "previous": 173297077,
+      "preceding_sum": 813577380948179,
+      "predicted": [
+        6508618237047313,
+        6508619623423929
+      ],
+      "actual": [
+        6508619047585433,
+        6508620433962049
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 0,
+          "prime": 3,
+          "actual": -1,
+          "predicted": 1
+        },
+        {
+          "side": 1,
+          "prime": 29,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        29,
+        22
+      ]
+    },
+    {
+      "b": 58350828,
+      "t": 56646153,
+      "target": 1604393353172781,
+      "terminal": 245648639,
+      "previous": 245648617,
+      "preceding_sum": 1604393003865068,
+      "predicted": [
+        12835142895004201,
+        12835144860193137
+      ],
+      "actual": [
+        12835144030920545,
+        12835145996109481
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 0,
+          "prime": 3,
+          "actual": -1,
+          "predicted": 1
+        },
+        {
+          "side": 1,
+          "prime": 5,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        31,
+        28
+      ]
+    },
+    {
+      "b": 87388600,
+      "t": 84894510,
+      "target": 3603538956517305,
+      "terminal": 372208231,
+      "previous": 372208229,
+      "preceding_sum": 3603538431631391,
+      "predicted": [
+        28828305696806761,
+        28828308674472593
+      ],
+      "actual": [
+        28828307453051129,
+        28828310430716961
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 0,
+          "prime": 3,
+          "actual": -1,
+          "predicted": 1
+        },
+        {
+          "side": 1,
+          "prime": 5,
+          "actual": 1,
+          "predicted": -1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        22,
+        18
+      ]
+    },
+    {
+      "b": 304770375,
+      "t": 296651209,
+      "target": 44000970048906445,
+      "terminal": 1343338849,
+      "previous": 1343338847,
+      "preceding_sum": 44000968641882010,
+      "predicted": [
+        352007738897829993,
+        352007749644540769
+      ],
+      "actual": [
+        352007749135056081,
+        352007759881766857
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 0,
+          "prime": 5,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 1,
+          "prime": 5,
+          "actual": -1,
+          "predicted": 1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        23,
+        22
+      ]
+    },
+    {
+      "b": 419791181,
+      "t": 408795555,
+      "target": 83556903098276790,
+      "terminal": 1865955979,
+      "previous": 1865955947,
+      "preceding_sum": 83556899649460599,
+      "predicted": [
+        668455194930918913,
+        668455209858566489
+      ],
+      "actual": [
+        668455197195684793,
+        668455212123332369
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 0,
+          "prime": 17,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 1,
+          "prime": 29,
+          "actual": -1,
+          "predicted": 1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        22,
+        27
+      ]
+    },
+    {
+      "b": 663430730,
+      "t": 646460121,
+      "target": 208955344344897381,
+      "terminal": 2983842709,
+      "previous": 2983842671,
+      "preceding_sum": 208955339366375266,
+      "predicted": [
+        1671642707017696009,
+        1671642730888437377
+      ],
+      "actual": [
+        1671642714931002129,
+        1671642738801743497
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 1,
+          "prime": 3,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 0,
+          "prime": 11,
+          "actual": -1,
+          "predicted": 1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        23,
+        25
+      ]
+    },
+    {
+      "b": 17009850813,
+      "t": 16636712240,
+      "target": 138390097086601264920,
+      "terminal": 82559408543,
+      "previous": 82559408509,
+      "preceding_sum": 138390096952381054792,
+      "predicted": [
+        1107120775371859582945,
+        1107120776032334851017
+      ],
+      "actual": [
+        1107120775619048438337,
+        1107120776279523706409
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 1,
+          "prime": 5,
+          "actual": 1,
+          "predicted": -1
+        },
+        {
+          "side": 0,
+          "prime": 7,
+          "actual": -1,
+          "predicted": 1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        22,
+        27
+      ]
+    },
+    {
+      "b": 19124668901030,
+      "t": 18804014192964,
+      "target": 176795474884605178120649130,
+      "terminal": 106016100865679,
+      "previous": 106016100865673,
+      "preceding_sum": 176795474884431912899780254,
+      "predicted": [
+        1414363799075145167351342225,
+        1414363799075993296158267609
+      ],
+      "actual": [
+        1414363799075455303198242033,
+        1414363799076303432005167417
+      ],
+      "square_products": [
+        false,
+        false
+      ],
+      "first_single_coordinate_repeats": [
+        null,
+        null
+      ],
+      "witnesses": [
+        {
+          "side": 1,
+          "prime": 5,
+          "actual": -1,
+          "predicted": 1
+        },
+        {
+          "side": 0,
+          "prime": 17,
+          "actual": -1,
+          "predicted": 1
+        }
+      ],
+      "opposite_sign_counts_through_257": [
+        27,
+        26
+      ]
+    }
+  ],
+  "whole_jumps": [
+    {
+      "terminal": 1009,
+      "previous": 997,
+      "first_target": 76128,
+      "last_target": 77136,
+      "distinct_pairs": 1009,
+      "largest_single_coordinate_multiplicities": [
+        3,
+        2
+      ]
+    },
+    {
+      "terminal": 7919,
+      "previous": 7907,
+      "first_target": 3674995,
+      "last_target": 3682913,
+      "distinct_pairs": 7919,
+      "largest_single_coordinate_multiplicities": [
+        3,
+        3
+      ]
+    }
+  ]
+}

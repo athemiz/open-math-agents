@@ -1,0 +1,5 @@
+'OMA.S_mo_212985.PrimeHistory.sameHistory_in_prime_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PrimeHistory.mem_iff_two_predecessors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PrimeHistory.original_iff_excludesMatchingHistory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

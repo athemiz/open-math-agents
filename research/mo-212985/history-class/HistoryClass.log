@@ -1,0 +1,4 @@
+'OMA.S_mo_212985.HistoryClass.exists_square_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.HistoryClass.increment_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.HistoryClass.two_square_products_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.HistoryClass.square_products_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
