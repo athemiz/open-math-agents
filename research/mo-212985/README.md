@@ -390,3 +390,7 @@ The predicted density follows for an average over shifts of the two complementar
 ## A power saving away from the nearly tangent configurations
 
 For each fixed K > 0, the number of exact intersections in an upper-prime octave outside the specified nearly tangent configurations is O_K(X^(2/3 − 0.00001)). The estimates for the remaining configurations still allow an isolated intersection at arbitrarily large height. The proof also gives an example of a smooth cumulative sum satisfying the available first-derivative estimates while its tangent expression vanishes on a long interval. [Argument and remaining case](SmallNormalTangencyAtThreeWayHits.md).
+
+## Global exclusions for rational scalings of the prefix cutoffs
+
+No two distinct triangular prime prefixes can be obtained from each other by multiplying both centered coordinates by an integer. The same holds for triangular nonprime prefixes. The Lean kernel also checks both directions belonging to 28 at every height. Among nonprime prefixes, all 21 previously recorded directions are excluded forever after the search, and any repetition of a new direction would require an odd reduced denominator of at least 1867. [Proof and Lean certificates](NoIntegerScalingOfTriangularPrimePrefixes.md) · [Rational scales at lower cuts](RationalScalingOfTriangularNonprimePrefixes.md) · [Rational scales at prime endpoints](SmallDenominatorScalingOfTriangularPrimePrefixes.md).

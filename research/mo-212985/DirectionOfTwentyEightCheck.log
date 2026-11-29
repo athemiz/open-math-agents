@@ -1,0 +1,16 @@
+'OMA.S_mo_212985.DirectionOfTwentyEight.prime_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.DirectionOfTwentyEight.unique_lower_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.DirectionOfTwentyEight.lower_direction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.DirectionOfTwentyEight.unique_lower_direction_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.DirectionOfTwentyEight.unique_upper_direction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.DirectionOfTwentyEight.upper_direction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.DirectionOfTwentyEight.unique_upper_direction_int' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+DirectionOfTwentyEightCheck 36,378 seconds exit 0
