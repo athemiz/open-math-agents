@@ -149,6 +149,14 @@ theorem wheel_bound_1000 (n : ℕ) (hn : 1000 ≤ n) :
   have hQuad := mul_nonneg (sub_nonneg.mpr hMin) (Nat.cast_nonneg n : (0 : ℤ) ≤ n)
   nlinarith only [hWheel, hPrime, hMin, hQuad]
 
+/-- The full prime-sum estimate before absorbing the wheel's linear remainder. -/
+theorem wheel_mass_bound (n : ℕ) (hn : 11 ≤ n) :
+    77 * Progress.primes (n : ℤ) ≤ 2156 + 8 * (n : ℤ) ^ 2 + 231 * (n : ℤ) := by
+  have hWheel : 77 * ((wheelMoments n).2 : ℤ) ≤ 8 * (n : ℤ) ^ 2 + 231 * (n : ℤ) := by
+    exact_mod_cast wheel_moment_bound n
+  linarith only [primes_le_moment n hn, hWheel]
+
 end OMA.S_mo_212985.TerminalBound
 
 #print axioms OMA.S_mo_212985.TerminalBound.wheel_bound_1000
+#print axioms OMA.S_mo_212985.TerminalBound.wheel_mass_bound

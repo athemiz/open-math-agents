@@ -426,3 +426,7 @@ For every lower coincidence at a cutoff of at least 400,000,000, Lean bounds the
 ## Two-sided grid levels and the nonprime jump at 600,605,016,143,706,003
 
 Strictly adjacent grid levels around the true prime endpoint have label difference two exactly at a triple coincidence. All ten listed triangular prime prefixes have exact two-sided controls. Lean separately excludes the full open interval between two genuine consecutive nonprime sums around the listed value 600,605,016,143,706,003. [Two-sided proof and controls](upper-level-audit/BilateralLevelsAtPrimeEndpoints.md) · [Nonprime-prefix interval certificate](upper-triangle-lower-cut/Reproduction.md).
+
+## One candidate per prime jump at all heights
+
+For every prime, its entire half-open jump contains at most one value common to the official triangular and nonprime sum sets. Lean checks all cutoffs. A separate sieve gives the 17 small positive candidates and their distinct jumps. [Theorem, examples and proof](OneLowerValuePerPrimeJump.md).

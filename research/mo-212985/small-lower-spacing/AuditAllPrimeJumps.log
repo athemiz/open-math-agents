@@ -1,0 +1,8 @@
+'ThetaMass.theta_sq_le_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteChebyshev.mass_at_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteChebyshev.mass_at_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.MiddleLowerSpacing.no_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.AllPrimeJumps.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.AllPrimeJumps.official_lower_values_subsingleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

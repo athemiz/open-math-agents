@@ -1,0 +1,5 @@
+'OMA.S_mo_212985.TinyLowerSpacing.others_at_1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.TinyLowerSpacing.prime_jump_below_1000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.TinyLowerSpacing.no_larger_lower_pair_in_jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
