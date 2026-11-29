@@ -1,0 +1,7 @@
+'OMA.S_mo_212985.PivotCut.cutoff_above_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PivotCut.sum_excesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PivotCut.exact_cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PivotCut.nonprime_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PivotCut.exact_neighbor_cut_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.PivotCut.mem_intersection_iff_cut_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean work/pivot244_CongruenciaDoCorte.lean elapsed 00:00:36.6479229 exit 0

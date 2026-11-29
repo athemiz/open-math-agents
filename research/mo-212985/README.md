@@ -342,3 +342,7 @@ A block scan and a prime-gap scan found zero new triangular nonprime sums in the
 ## Formal interval through 4,720,790,338,332,705
 
 Lean verifies the two prime prefixes around the candidate at 3,603,538,956,517,305. Seven lower proof modules extend uniqueness through the next 11,924,374 nonprime cutoffs and isolate the following triangular boundary. A separate quotient-table sieve is proved correct for all natural inputs. [Theorem and reproduction](HundredMillionLowerCutoff.md) · [Quotient-table sieve](legendre244_note.md).
+
+## A necessary and sufficient residue test at one triangular value
+
+For a genuine nonprime cut and prime cut above a triangular target, two neighboring inequalities and a single congruence modulo the lower cutoff are exactly equivalent to both sums hitting the target. Lean checks the equivalence on the official sets. At actual coincidences the combined tail length h+k and the weighted count 2h+k are strictly increasing. [Lean theorem and exact test](ExactPivotCut.md) · [Ordered labels](PivotCountLevels.md) · [Bounds on the true tail counts](pivot244_tail_count_forms.md).
