@@ -6,6 +6,8 @@ The previous continuous search ended at 36,200,000,000,000. Across the next 9,30
 
 In the first 200 billion positions of the extension the two scans also listed every pair with \(\lvert T(t)-C(B)\rvert\le2048\). They agreed on 22 pairs. The smallest absolute difference is 66, at \(B=36{,}277{,}943{,}004{,}263\) and \(t=35{,}682{,}475{,}845{,}960\). The rest of the extension used thirteen adjoining intervals of length 700 billion and searched for exact equality. [Near pairs from blocks](blocks.json) · [Near pairs from prime gaps](gaps.json)
 
+For the 22 near pairs, an independent segmented sum of 39,793,725,034 primes also verified the upper prime brackets. Among these pairs the smallest span of the three sums is 5,667,866,237,899. For arbitrary triples of indices with nonprime cutoff in that 200-billion-position interval the proven lower bound on the span is 2,049. [Segmented audit and exact distances](../auditoria-segmentada/Reproducao.md)
+
 ## The last cutoffs
 
 At \(B_0=45{,}500{,}000{,}000{,}000\), the prime count is 1,496,051,223,771 and the prime sum is 33,455,470,950,934,207,901,161,118. The nonprime sum is 1,001,669,529,049,088,542,098,838,882. A larger triple must reach the first term of each sequence above this last value.

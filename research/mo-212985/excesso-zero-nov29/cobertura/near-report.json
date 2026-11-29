@@ -1,0 +1,44 @@
+{
+  "start": 36200000000000,
+  "end": 36400000000000,
+  "radius": 2048,
+  "nonprime_prefix_at_end": "640912913354883485719507861",
+  "checked_nonprime_endpoints": 193594352897,
+  "near_pairs": 22,
+  "triangle_hits": [],
+  "common_hits": [],
+  "closest_lower": 66,
+  "least_span_within_radius": 5667866237899,
+  "upper_distance_frontier": [
+    {
+      "threshold": 66,
+      "prime_distance": 9959732585448,
+      "witnesses": [
+        {
+          "b": 36277943004263,
+          "t": 35682475845960,
+          "p": 203225343604159,
+          "signed_lower_difference": -66,
+          "lower_distance": 66,
+          "prime_distance": 9959732585448,
+          "min_span": 9959732585448
+        }
+      ]
+    },
+    {
+      "threshold": 1429,
+      "prime_distance": 5667866237899,
+      "witnesses": [
+        {
+          "b": 36379558381513,
+          "t": 35782478128893,
+          "p": 203803827122239,
+          "signed_lower_difference": -1429,
+          "lower_distance": 1429,
+          "prime_distance": 5667866237899,
+          "min_span": 5667866237899
+        }
+      ]
+    }
+  ]
+}
