@@ -1,0 +1,9 @@
+{
+  "log_band": [
+    31,
+    10000
+  ],
+  "ticks_per_unit": 10000000,
+  "maximum_n": 3,
+  "directions": []
+}

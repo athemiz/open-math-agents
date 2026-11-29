@@ -1,0 +1,73 @@
+{
+  "rational_coefficients_checked": true,
+  "cuts": [
+    {
+      "B": 4000000000000,
+      "t": 3929218548753,
+      "P_B": 280620798065452056759757,
+      "C_B_minus_T_t": 2267615038362,
+      "g": 70781451247,
+      "floor_log_B": 29,
+      "pi_B": 142966208126,
+      "pi_t": 140526156192,
+      "prime_rank_2g": 3959287115857,
+      "twice_midpoint_minus_2v": 10644317039,
+      "tail_count_left_including_v": 1036746302,
+      "tail_count_right": 1403305632,
+      "balance": 366559330,
+      "tail_fraction_denominator": 1220025967,
+      "global_fraction_denominator": 142966208126
+    },
+    {
+      "B": 19124668901030,
+      "t": 18804014192964,
+      "P_B": 6081005402416398181331835,
+      "C_B_minus_T_t": 0,
+      "g": 320654708066,
+      "floor_log_B": 30,
+      "pi_B": 647294601028,
+      "pi_t": 636806594704,
+      "prime_rank_2g": 18941659424423,
+      "twice_midpoint_minus_2v": 45364245148,
+      "tail_count_left_including_v": 4502821428,
+      "tail_count_right": 5985184896,
+      "balance": 1482363468,
+      "tail_fraction_denominator": 291333509,
+      "global_fraction_denominator": 323647300514
+    },
+    {
+      "B": 50000000000000,
+      "t": 49187854713125,
+      "P_B": 40277474360243260520915546,
+      "C_B_minus_T_t": 10507528095079,
+      "g": 812145286875,
+      "floor_log_B": 31,
+      "pi_B": 1638923764567,
+      "pi_t": 1613169899567,
+      "prime_rank_2g": 49538490738599,
+      "twice_midpoint_minus_2v": 110873235927,
+      "tail_count_left_including_v": 11120674183,
+      "tail_count_right": 14633190817,
+      "balance": 3512516634,
+      "tail_fraction_denominator": 25753865000,
+      "global_fraction_denominator": 1638923764567
+    },
+    {
+      "B": 100000000000000,
+      "t": 98411490582037,
+      "P_B": 157589260710736940541561021,
+      "C_B_minus_T_t": 85279199613276,
+      "g": 1588509417963,
+      "floor_log_B": 32,
+      "pi_B": 3204941750802,
+      "pi_t": 3155652322888,
+      "prime_rank_2g": 99099996578909,
+      "twice_midpoint_minus_2v": 211497424219,
+      "tail_count_left_including_v": 21366513038,
+      "tail_count_right": 27922914876,
+      "balance": 6556401838,
+      "tail_fraction_denominator": 24644713957,
+      "global_fraction_denominator": 1068313916934
+    }
+  ]
+}

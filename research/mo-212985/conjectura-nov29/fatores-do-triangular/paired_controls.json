@@ -1,0 +1,543 @@
+{
+  "radius": 16,
+  "rows": [
+    {
+      "B": 9,
+      "t": 7,
+      "p": 11,
+      "excess": 0,
+      "pairs": 64,
+      "both_labels": 8,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": null,
+      "lower_level_gcds": [
+        1,
+        2
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 0,
+      "forward_immediate": [
+        1,
+        1,
+        5
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 34,
+      "t": 29,
+      "p": 59,
+      "excess": 5,
+      "pairs": 256,
+      "both_labels": 0,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": null,
+      "lower_level_gcds": [
+        1,
+        5
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 0,
+      "forward_immediate": [
+        1,
+        1,
+        4
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 160,
+      "t": 143,
+      "p": 347,
+      "excess": 242,
+      "pairs": 256,
+      "both_labels": 18,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        2,
+        7,
+        11,
+        3,
+        11
+      ],
+      "lower_level_gcds": [
+        1,
+        1
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        11,
+        2,
+        -44
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 989,
+      "t": 911,
+      "p": 2467,
+      "excess": 446,
+      "pairs": 256,
+      "both_labels": 11,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        1,
+        11,
+        911,
+        24,
+        21418
+      ],
+      "lower_level_gcds": [
+        1,
+        6
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        3,
+        3077
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 1575,
+      "t": 1457,
+      "p": 4091,
+      "excess": 3845,
+      "pairs": 256,
+      "both_labels": 0,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": null,
+      "lower_level_gcds": [
+        1,
+        2
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        2,
+        -1059
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 2923,
+      "t": 2721,
+      "p": 7937,
+      "excess": 3429,
+      "pairs": 256,
+      "both_labels": 49,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        2,
+        1,
+        3,
+        2,
+        3
+      ],
+      "lower_level_gcds": [
+        1,
+        2
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        2,
+        24917
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 30808,
+      "t": 29210,
+      "p": 96731,
+      "excess": 26412,
+      "pairs": 256,
+      "both_labels": 72,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        5,
+        3,
+        46,
+        3,
+        6
+      ],
+      "lower_level_gcds": [
+        2,
+        39
+      ],
+      "lower_successor_span": 2,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        13,
+        50917
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 41653,
+      "t": 39547,
+      "p": 132911,
+      "excess": 54813,
+      "pairs": 256,
+      "both_labels": 8,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        2,
+        9,
+        71,
+        2,
+        69
+      ],
+      "lower_level_gcds": [
+        1,
+        2
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        4,
+        581041
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 472830,
+      "t": 453621,
+      "p": 1686749,
+      "excess": 1597832,
+      "pairs": 256,
+      "both_labels": 56,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        3,
+        16,
+        7,
+        2,
+        6
+      ],
+      "lower_level_gcds": [
+        3,
+        2
+      ],
+      "lower_successor_span": 2,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        3,
+        1,
+        11487469
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 1877617,
+      "t": 1808976,
+      "p": 7065041,
+      "excess": 5970549,
+      "pairs": 256,
+      "both_labels": 0,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": null,
+      "lower_level_gcds": [
+        1,
+        1
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        1,
+        79834448
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 2432340,
+      "t": 2345107,
+      "p": 9239887,
+      "excess": 1321324,
+      "pairs": 256,
+      "both_labels": 0,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": null,
+      "lower_level_gcds": [
+        1,
+        1
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        4,
+        98722268
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 11504355,
+      "t": 11133026,
+      "p": 46077943,
+      "excess": 183437,
+      "pairs": 256,
+      "both_labels": 45,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        5,
+        1,
+        2,
+        3,
+        5
+      ],
+      "lower_level_gcds": [
+        1,
+        1
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        1,
+        154687854
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 41577291,
+      "t": 40338012,
+      "p": 173297087,
+      "excess": 101317265,
+      "pairs": 256,
+      "both_labels": 0,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": null,
+      "lower_level_gcds": [
+        3,
+        1
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        3,
+        1,
+        634702432
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 58350828,
+      "t": 56646153,
+      "p": 245648639,
+      "excess": 141989543,
+      "pairs": 256,
+      "both_labels": 36,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        1,
+        3,
+        3,
+        2,
+        1
+      ],
+      "lower_level_gcds": [
+        3,
+        1
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        9,
+        1,
+        888979096
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 87388600,
+      "t": 84894510,
+      "p": 372208231,
+      "excess": 219530546,
+      "pairs": 256,
+      "both_labels": 24,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        7,
+        1,
+        2,
+        13,
+        14
+      ],
+      "lower_level_gcds": [
+        10,
+        1
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        5,
+        1,
+        988598019
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 304770375,
+      "t": 296651209,
+      "p": 1343338849,
+      "excess": 1279653261,
+      "pairs": 256,
+      "both_labels": 0,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": null,
+      "lower_level_gcds": [
+        1,
+        2
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        2,
+        7564316587
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 419791181,
+      "t": 408795555,
+      "p": 1865955979,
+      "excess": 283095735,
+      "pairs": 256,
+      "both_labels": 90,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        1,
+        7,
+        7,
+        13,
+        78
+      ],
+      "lower_level_gcds": [
+        1,
+        2
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        2,
+        5503359637
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 663430730,
+      "t": 646460121,
+      "p": 2983842709,
+      "excess": 989163265,
+      "pairs": 256,
+      "both_labels": 40,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        1,
+        5,
+        3,
+        2,
+        5
+      ],
+      "lower_level_gcds": [
+        1,
+        1
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        1,
+        12548170804
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 17009850813,
+      "t": 16636712240,
+      "p": 82559408543,
+      "excess": 30898606924,
+      "pairs": 256,
+      "both_labels": 60,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        2,
+        4,
+        5,
+        3,
+        7
+      ],
+      "lower_level_gcds": [
+        1,
+        1
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        2,
+        1,
+        1548211529550
+      ],
+      "four_neighbor_exclusion": false
+    },
+    {
+      "B": 19124668901030,
+      "t": 18804014192964,
+      "p": 106016100865679,
+      "excess": 38766980862476,
+      "pairs": 256,
+      "both_labels": 24,
+      "strict_exclusions": 0,
+      "first_nonzero_joint_residue": [
+        3,
+        1,
+        12,
+        5,
+        36
+      ],
+      "lower_level_gcds": [
+        154,
+        1
+      ],
+      "lower_successor_span": 1,
+      "crt_bounds": 4,
+      "forward_immediate": [
+        1,
+        1,
+        44736667386099
+      ],
+      "four_neighbor_exclusion": false
+    }
+  ],
+  "pairs": 4928,
+  "both_labels": 541,
+  "strict_exclusions": 0,
+  "crt_bounds": 72,
+  "rejected_B": [
+    160,
+    989,
+    2923,
+    30808,
+    41653,
+    472830,
+    11504355,
+    58350828,
+    87388600,
+    419791181,
+    663430730,
+    17009850813,
+    19124668901030
+  ],
+  "four_neighbor_exclusions": []
+}
