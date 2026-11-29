@@ -1,0 +1,245 @@
+{
+  "genuine_canonical_cuts": [
+    {
+      "t": 7,
+      "B": 9,
+      "p": 11,
+      "T(t)": 28,
+      "P(B)": 17,
+      "C(B)": 28,
+      "P(p)": 28,
+      "S": 11,
+      "R": 0,
+      "sum_of_excesses": 0,
+      "failing_moduli_for_4S_plus_1": [],
+      "root_mod_2B_times_B_plus_1": 15
+    },
+    {
+      "t": 17,
+      "B": 21,
+      "p": 31,
+      "T(t)": 153,
+      "P(B)": 77,
+      "C(B)": 154,
+      "P(p)": 160,
+      "S": 83,
+      "R": 52,
+      "sum_of_excesses": 8,
+      "failing_moduli_for_4S_plus_1": [],
+      "root_mod_2B_times_B_plus_1": 93
+    },
+    {
+      "t": 23,
+      "B": 27,
+      "p": 43,
+      "T(t)": 276,
+      "P(B)": 100,
+      "C(B)": 278,
+      "P(p)": 281,
+      "S": 181,
+      "R": 138,
+      "sum_of_excesses": 7,
+      "failing_moduli_for_4S_plus_1": [
+        8,
+        27
+      ],
+      "forbidden_shift_modulus": 3,
+      "p_mod_forbidden_shift_modulus": 1
+    },
+    {
+      "t": 107,
+      "B": 121,
+      "p": 241,
+      "T(t)": 5778,
+      "P(B)": 1593,
+      "C(B)": 5788,
+      "P(p)": 5830,
+      "S": 4237,
+      "R": 3996,
+      "sum_of_excesses": 62,
+      "failing_moduli_for_4S_plus_1": [],
+      "root_mod_2B_times_B_plus_1": 3627
+    },
+    {
+      "t": 949,
+      "B": 1030,
+      "p": 2609,
+      "T(t)": 450775,
+      "P(B)": 80189,
+      "C(B)": 450776,
+      "P(p)": 451478,
+      "S": 371289,
+      "R": 368680,
+      "sum_of_excesses": 704,
+      "failing_moduli_for_4S_plus_1": [
+        5
+      ],
+      "forbidden_shift_modulus": 5,
+      "p_mod_forbidden_shift_modulus": 4
+    },
+    {
+      "t": 1645,
+      "B": 1775,
+      "p": 4651,
+      "T(t)": 1353835,
+      "P(B)": 222271,
+      "C(B)": 1353929,
+      "P(p)": 1354672,
+      "S": 1132401,
+      "R": 1127750,
+      "sum_of_excesses": 931,
+      "failing_moduli_for_4S_plus_1": [
+        32,
+        25
+      ],
+      "forbidden_shift_modulus": 25,
+      "p_mod_forbidden_shift_modulus": 1
+    },
+    {
+      "t": 2076,
+      "B": 2232,
+      "p": 5939,
+      "T(t)": 2155926,
+      "P(B)": 336042,
+      "C(B)": 2155986,
+      "P(p)": 2156813,
+      "S": 1820771,
+      "R": 1814832,
+      "sum_of_excesses": 947,
+      "failing_moduli_for_4S_plus_1": [
+        16,
+        9,
+        7,
+        11
+      ],
+      "forbidden_shift_modulus": 9,
+      "p_mod_forbidden_shift_modulus": 8
+    }
+  ],
+  "recorded_overlaps": [
+    {
+      "B": 4,
+      "p": 3,
+      "Y": 5,
+      "S": 0,
+      "failing_moduli_for_4S_plus_1": []
+    },
+    {
+      "B": 9,
+      "p": 11,
+      "Y": 28,
+      "S": 11,
+      "failing_moduli_for_4S_plus_1": []
+    },
+    {
+      "B": 414,
+      "p": 967,
+      "Y": 71208,
+      "S": 56511,
+      "failing_moduli_for_4S_plus_1": []
+    },
+    {
+      "B": 423,
+      "p": 983,
+      "Y": 74139,
+      "S": 58602,
+      "failing_moduli_for_4S_plus_1": [
+        47
+      ]
+    },
+    {
+      "B": 142511,
+      "p": 482593,
+      "Y": 9260197734,
+      "S": 8365631652,
+      "failing_moduli_for_4S_plus_1": [
+        17
+      ]
+    },
+    {
+      "B": 164637,
+      "p": 561199,
+      "Y": 12374540078,
+      "S": 11196326953,
+      "failing_moduli_for_4S_plus_1": [
+        9,
+        263
+      ]
+    },
+    {
+      "B": 4031808,
+      "p": 15592813,
+      "Y": 7574780746329,
+      "S": 7021821602322,
+      "failing_moduli_for_4S_plus_1": [
+        11,
+        43
+      ]
+    },
+    {
+      "B": 4878612,
+      "p": 18991039,
+      "Y": 11101148723618,
+      "S": 10301867484658,
+      "failing_moduli_for_4S_plus_1": [
+        9,
+        787,
+        4673,
+        6199
+      ]
+    },
+    {
+      "B": 14793444,
+      "p": 59735051,
+      "Y": 102581905748236,
+      "S": 95740811409182,
+      "failing_moduli_for_4S_plus_1": [
+        9,
+        433,
+        6833,
+        410929
+      ]
+    },
+    {
+      "B": 83961758,
+      "p": 357198967,
+      "Y": 3325997869054417,
+      "S": 3127207292902673,
+      "failing_moduli_for_4S_plus_1": [
+        7,
+        251,
+        937,
+        41980879
+      ]
+    },
+    {
+      "B": 77569266495,
+      "p": 388702976989,
+      "Y": 2886018916559052244845,
+      "S": 2763542280793155063930,
+      "failing_moduli_for_4S_plus_1": [
+        487
+      ]
+    },
+    {
+      "B": 310800308114,
+      "p": 1600816664717,
+      "Y": 46437379006448216748610,
+      "S": 44576342250862366224665,
+      "failing_moduli_for_4S_plus_1": [
+        449,
+        167987,
+        346102793
+      ]
+    },
+    {
+      "B": 499848655087,
+      "p": 2597969646739,
+      "Y": 120197329614203475099994,
+      "S": 115470320232015680383660,
+      "failing_moduli_for_4S_plus_1": [
+        183971
+      ]
+    }
+  ]
+}

@@ -354,3 +354,7 @@ Every sufficiently large interval [X,X+H] with X^(17/30+epsilon) <= H <= X conta
 ## Testing the first unresolved ranks with primes and certified composite offsets
 
 Five exact local prime enumerations and a second factor test exclude triangular nonprime sums over 40,247,716 nonprime ranks altogether. At the two largest anchors, certified composite offsets and bounds for the remaining tail extend the separate empty windows to 1,739,706,141 ranks after 10^25 and 2,150,712,802 after 10^26. Each window uses its published starting prime sum. [Five local enumerations](ActualPrimesAtDecimalCandidates.md) · [Two partial sieves and elementary bounds](remote248_moments.md).
+
+## Prime-prefix windows and adjacent divisors at a possible triple
+
+A Lean certificate excludes triangular prime sums throughout twelve separate windows from the stated decimal prime-sum anchors. The largest covers 484,984,500 physical cutoffs, including 10^26. For unrestricted hypothetical triples, the two consecutive lower endpoints impose an explicit quadratic-residue condition involving the last prime and the preceding interval sum. Genuine false candidates show what the local test leaves open. [Formal windows](upper248_note.md) · [Adjacent divisors and the preceding prime sum](cross248_adjacent_moduli.md).

@@ -1,0 +1,6 @@
+'OMA.S_mo_212985.UpperRankWindow.tail_card_le_wheel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.tail_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.tail_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.exclude_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.no_triangle_in_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean work/upper248_RankWindow.lean elapsed 00:00:45.3252574 exit 0

@@ -1,0 +1,13 @@
+'OMA.S_mo_212985.UpperRankWindow.decimal_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperRankWindow.decimal_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean work/upper248_DecimalWindows.lean elapsed 00:00:52.3970124 exit 0
