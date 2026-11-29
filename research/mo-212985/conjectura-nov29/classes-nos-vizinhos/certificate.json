@@ -1,0 +1,22 @@
+{
+  "cap": 1600,
+  "stats": {
+    "models": 1037,
+    "upper_mass": 1035,
+    "below_frontier": 2
+  },
+  "by_position": {
+    "-1": {
+      "upper_mass": 339,
+      "below_frontier": 1
+    },
+    "0": {
+      "upper_mass": 357
+    },
+    "1": {
+      "upper_mass": 339,
+      "below_frontier": 1
+    }
+  },
+  "survivors": []
+}

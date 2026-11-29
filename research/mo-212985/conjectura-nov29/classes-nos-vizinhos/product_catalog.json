@@ -1,0 +1,1383 @@
+{
+  "exhaustive_controls": 167155,
+  "random_controls": 5568,
+  "catalog_rows": 21,
+  "positive_U_solutions_enumerated": 9669,
+  "semiprime_lower_cutoffs": [],
+  "least_distance_to_another_square_product_in_prime_jumps": "26/11",
+  "canonical_jump_exceptions": [
+    1
+  ],
+  "closed_neighbor_span_exceptions": [
+    1
+  ],
+  "upper_canonical_square_products": [
+    1,
+    9
+  ],
+  "records": [
+    {
+      "B": 1,
+      "t": 1,
+      "target": "1",
+      "U": "0",
+      "prime_endpoints": [
+        0,
+        2,
+        3
+      ],
+      "prime_masses": [
+        "0",
+        "2",
+        "5"
+      ],
+      "square_at_prime_masses": [
+        true,
+        true,
+        true
+      ],
+      "solution_count": "all nonnegative integers",
+      "nearest_below": {
+        "mass": "0",
+        "odd_divisor": null
+      },
+      "target_witness": {
+        "mass": "1",
+        "odd_divisor": null
+      },
+      "nearest_above": {
+        "mass": "2",
+        "odd_divisor": null
+      },
+      "canonical_jump_solutions": [
+        "1",
+        "2"
+      ],
+      "closed_neighbor_span_solutions": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "B": 9,
+      "t": 7,
+      "target": "28",
+      "U": "17",
+      "prime_endpoints": [
+        7,
+        11,
+        13
+      ],
+      "prime_masses": [
+        "17",
+        "28",
+        "41"
+      ],
+      "square_at_prime_masses": [
+        false,
+        true,
+        false
+      ],
+      "h_factors": [
+        [
+          2,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          17,
+          1
+        ]
+      ],
+      "solution_count": 3,
+      "nearest_below": {
+        "mass": "2",
+        "odd_divisor": "17"
+      },
+      "target_witness": {
+        "mass": "28",
+        "odd_divisor": "289"
+      },
+      "nearest_above": {
+        "mass": "136",
+        "odd_divisor": "1"
+      },
+      "canonical_jump_solutions": [
+        "28"
+      ],
+      "closed_neighbor_span_solutions": [
+        "28"
+      ]
+    },
+    {
+      "B": 34,
+      "t": 29,
+      "target": "435",
+      "U": "160",
+      "prime_endpoints": [
+        53,
+        59,
+        61
+      ],
+      "prime_masses": [
+        "381",
+        "440",
+        "501"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          5,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "solution_count": 2,
+      "nearest_below": null,
+      "target_witness": {
+        "mass": "435",
+        "odd_divisor": "25"
+      },
+      "nearest_above": {
+        "mass": "12720",
+        "odd_divisor": "1"
+      },
+      "canonical_jump_solutions": [
+        "435"
+      ],
+      "closed_neighbor_span_solutions": [
+        "435"
+      ]
+    },
+    {
+      "B": 160,
+      "t": 143,
+      "target": "10296",
+      "U": "2584",
+      "prime_endpoints": [
+        337,
+        347,
+        349
+      ],
+      "prime_masses": [
+        "10191",
+        "10538",
+        "10887"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          17,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          2,
+          4
+        ],
+        [
+          19,
+          1
+        ]
+      ],
+      "solution_count": 6,
+      "nearest_below": {
+        "mass": "8001",
+        "odd_divisor": "361"
+      },
+      "target_witness": {
+        "mass": "10296",
+        "odd_divisor": "289"
+      },
+      "nearest_above": {
+        "mass": "11781",
+        "odd_divisor": "104329"
+      },
+      "canonical_jump_solutions": [
+        "10296"
+      ],
+      "closed_neighbor_span_solutions": [
+        "10296"
+      ]
+    },
+    {
+      "B": 989,
+      "t": 911,
+      "target": "415416",
+      "U": "74139",
+      "prime_endpoints": [
+        2459,
+        2467,
+        2473
+      ],
+      "prime_masses": [
+        "413395",
+        "415862",
+        "418335"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          1901,
+          1
+        ]
+      ],
+      "solution_count": 10,
+      "nearest_below": {
+        "mass": "77228",
+        "odd_divisor": "24713"
+      },
+      "target_witness": {
+        "mass": "415416",
+        "odd_divisor": "3613801"
+      },
+      "nearest_above": {
+        "mass": "1770021",
+        "odd_divisor": "1521"
+      },
+      "canonical_jump_solutions": [
+        "415416"
+      ],
+      "closed_neighbor_span_solutions": [
+        "415416"
+      ]
+    },
+    {
+      "B": 1575,
+      "t": 1457,
+      "target": "1062153",
+      "U": "178947",
+      "prime_endpoints": [
+        4079,
+        4091,
+        4093
+      ],
+      "prime_masses": [
+        "1061907",
+        "1065998",
+        "1070091"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          59,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          3,
+          2
+        ],
+        [
+          337,
+          1
+        ]
+      ],
+      "solution_count": 24,
+      "nearest_below": {
+        "mass": "500487",
+        "odd_divisor": "27297"
+      },
+      "target_witness": {
+        "mass": "1062153",
+        "odd_divisor": "9199089"
+      },
+      "nearest_above": {
+        "mass": "1231777",
+        "odd_divisor": "10557873"
+      },
+      "canonical_jump_solutions": [
+        "1062153"
+      ],
+      "closed_neighbor_span_solutions": [
+        "1062153"
+      ]
+    },
+    {
+      "B": 2923,
+      "t": 2721,
+      "target": "3703281",
+      "U": "570145",
+      "prime_endpoints": [
+        7933,
+        7937,
+        7949
+      ],
+      "prime_masses": [
+        "3698773",
+        "3706710",
+        "3714659"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          101,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          5,
+          1
+        ],
+        [
+          1129,
+          1
+        ]
+      ],
+      "solution_count": 15,
+      "nearest_below": {
+        "mass": "1168656",
+        "odd_divisor": "11516929"
+      },
+      "target_witness": {
+        "mass": "3703281",
+        "odd_divisor": "31866025"
+      },
+      "nearest_above": {
+        "mass": "5476920",
+        "odd_divisor": "28225"
+      },
+      "canonical_jump_solutions": [
+        "3703281"
+      ],
+      "closed_neighbor_span_solutions": [
+        "3703281"
+      ]
+    },
+    {
+      "B": 30808,
+      "t": 29210,
+      "target": "426626655",
+      "U": "47955181",
+      "prime_endpoints": [
+        96703,
+        96731,
+        96737
+      ],
+      "prime_masses": [
+        "426556336",
+        "426653067",
+        "426749804"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          47,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          47,
+          1
+        ],
+        [
+          1277,
+          1
+        ]
+      ],
+      "solution_count": 18,
+      "nearest_below": {
+        "mass": "212272710",
+        "odd_divisor": "4879681"
+      },
+      "target_witness": {
+        "mass": "426626655",
+        "odd_divisor": "3602280361"
+      },
+      "nearest_above": {
+        "mass": "681340155",
+        "odd_divisor": "1630729"
+      },
+      "canonical_jump_solutions": [
+        "426626655"
+      ],
+      "closed_neighbor_span_solutions": [
+        "426626655"
+      ]
+    },
+    {
+      "B": 41653,
+      "t": 39547,
+      "target": "782002378",
+      "U": "85504653",
+      "prime_endpoints": [
+        132893,
+        132911,
+        132929
+      ],
+      "prime_masses": [
+        "781924280",
+        "782057191",
+        "782190120"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          13,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          3,
+          1
+        ],
+        [
+          27067,
+          1
+        ]
+      ],
+      "solution_count": 34,
+      "nearest_below": {
+        "mass": "513850078",
+        "odd_divisor": "6577281"
+      },
+      "target_witness": {
+        "mass": "782002378",
+        "odd_divisor": "6593602401"
+      },
+      "nearest_above": {
+        "mass": "1208118628",
+        "odd_divisor": "10004044401"
+      },
+      "canonical_jump_solutions": [
+        "782002378"
+      ],
+      "closed_neighbor_span_solutions": [
+        "782002378"
+      ]
+    },
+    {
+      "B": 472830,
+      "t": 453621,
+      "target": "102886232631",
+      "U": "8898108234",
+      "prime_endpoints": [
+        1686743,
+        1686749,
+        1686779
+      ],
+      "prime_masses": [
+        "102886143714",
+        "102887830463",
+        "102889517242"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          3,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          337,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          2,
+          2
+        ],
+        [
+          231613,
+          1
+        ]
+      ],
+      "solution_count": 30,
+      "nearest_below": {
+        "mass": "55983097191",
+        "odd_divisor": "482801235921"
+      },
+      "target_witness": {
+        "mass": "102886232631",
+        "odd_divisor": "368985681"
+      },
+      "nearest_above": {
+        "mass": "377781537853",
+        "odd_divisor": "3057741160833"
+      },
+      "canonical_jump_solutions": [
+        "102886232631"
+      ],
+      "closed_neighbor_span_solutions": [
+        "102886232631"
+      ]
+    },
+    {
+      "B": 1877617,
+      "t": 1808976,
+      "target": "1636197988776",
+      "U": "126525749377",
+      "prime_endpoints": [
+        7065031,
+        7065041,
+        7065089
+      ],
+      "prime_masses": [
+        "1636196894284",
+        "1636203959325",
+        "1636211024414"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          83,
+          1
+        ],
+        [
+          827,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          311,
+          1
+        ],
+        [
+          5927,
+          1
+        ]
+      ],
+      "solution_count": 25,
+      "nearest_below": {
+        "mass": "1143223139526",
+        "odd_divisor": "6639026161"
+      },
+      "target_witness": {
+        "mass": "1636197988776",
+        "odd_divisor": "4711586881"
+      },
+      "nearest_above": {
+        "mass": "2940316137501",
+        "odd_divisor": "24025966853641"
+      },
+      "canonical_jump_solutions": [
+        "1636197988776"
+      ],
+      "closed_neighbor_span_solutions": [
+        "1636197988776"
+      ]
+    },
+    {
+      "B": 2432340,
+      "t": 2345107,
+      "target": "2749764593278",
+      "U": "208375560692",
+      "prime_endpoints": [
+        9239873,
+        9239887,
+        9239933
+      ],
+      "prime_masses": [
+        "2749756674715",
+        "2749765914602",
+        "2749775154535"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          83,
+          1
+        ],
+        [
+          1051,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          2,
+          3
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          71,
+          1
+        ],
+        [
+          647,
+          1
+        ]
+      ],
+      "solution_count": 66,
+      "nearest_below": {
+        "mass": "1714458477511",
+        "odd_divisor": "14537222698441"
+      },
+      "target_witness": {
+        "mass": "2749764593278",
+        "odd_divisor": "7609596289"
+      },
+      "nearest_above": {
+        "mass": "3145297881422",
+        "odd_divisor": "6682832897"
+      },
+      "canonical_jump_solutions": [
+        "2749764593278"
+      ],
+      "closed_neighbor_span_solutions": [
+        "2749764593278"
+      ]
+    },
+    {
+      "B": 11504355,
+      "t": 11133026,
+      "target": "61972139524851",
+      "U": "4202958210339",
+      "prime_endpoints": [
+        46077931,
+        46077943,
+        46077961
+      ],
+      "prime_masses": [
+        "61972093630345",
+        "61972139708288",
+        "61972185786249"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          7,
+          1
+        ],
+        [
+          53047,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          164039,
+          1
+        ]
+      ],
+      "solution_count": 82,
+      "nearest_below": {
+        "mass": "34399435628286",
+        "odd_divisor": "242179141689"
+      },
+      "target_witness": {
+        "mass": "61972139524851",
+        "odd_divisor": "137885226241"
+      },
+      "nearest_above": {
+        "mass": "79970920558266",
+        "odd_divisor": "656471562133401"
+      },
+      "canonical_jump_solutions": [
+        "61972139524851"
+      ],
+      "closed_neighbor_span_solutions": [
+        "61972139524851"
+      ]
+    },
+    {
+      "B": 41577291,
+      "t": 40338012,
+      "target": "813577626225078",
+      "U": "50757958012908",
+      "prime_endpoints": [
+        173297077,
+        173297087,
+        173297107
+      ],
+      "prime_masses": [
+        "813577554245256",
+        "813577727542343",
+        "813577900839450"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          3,
+          1
+        ],
+        [
+          413093,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          2,
+          3
+        ],
+        [
+          10239413,
+          1
+        ]
+      ],
+      "solution_count": 10,
+      "nearest_below": {
+        "mass": "279697497800295",
+        "odd_divisor": "4229829834409"
+      },
+      "target_witness": {
+        "mass": "813577626225078",
+        "odd_divisor": "1535812439841"
+      },
+      "nearest_above": {
+        "mass": "7523524009810845",
+        "odd_divisor": "170645826649"
+      },
+      "canonical_jump_solutions": [
+        "813577626225078"
+      ],
+      "closed_neighbor_span_solutions": [
+        "813577626225078"
+      ]
+    },
+    {
+      "B": 58350828,
+      "t": 56646153,
+      "target": "1604393353172781",
+      "U": "98016240145425",
+      "prime_endpoints": [
+        245648617,
+        245648639,
+        245648659
+      ],
+      "prime_masses": [
+        "1604393249513685",
+        "1604393495162324",
+        "1604393740810983"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          191,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          449,
+          1
+        ],
+        [
+          1621,
+          1
+        ]
+      ],
+      "solution_count": 2835,
+      "nearest_below": {
+        "mass": "1598313083957428",
+        "odd_divisor": "2916647347425"
+      },
+      "target_witness": {
+        "mass": "1604393353172781",
+        "odd_divisor": "2905916855625"
+      },
+      "nearest_above": {
+        "mass": "1609494989626296",
+        "odd_divisor": "13265127903389569"
+      },
+      "canonical_jump_solutions": [
+        "1604393353172781"
+      ],
+      "closed_neighbor_span_solutions": [
+        "1604393353172781"
+      ]
+    },
+    {
+      "B": 87388600,
+      "t": 84894510,
+      "target": "3603538956517305",
+      "U": "214844792156995",
+      "prime_endpoints": [
+        372208229,
+        372208231,
+        372208247
+      ],
+      "prime_masses": [
+        "3603538803839620",
+        "3603539176047851",
+        "3603539548256098"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          443,
+          1
+        ],
+        [
+          563,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          109,
+          1
+        ],
+        [
+          1579,
+          1
+        ]
+      ],
+      "solution_count": 1668,
+      "nearest_below": {
+        "mass": "3587379747744300",
+        "odd_divisor": "6247701685225"
+      },
+      "target_witness": {
+        "mass": "3603538956517305",
+        "odd_divisor": "29681470335838321"
+      },
+      "nearest_above": {
+        "mass": "3625099422086449",
+        "odd_divisor": "29853990007211825"
+      },
+      "canonical_jump_solutions": [
+        "3603538956517305"
+      ],
+      "closed_neighbor_span_solutions": [
+        "3603538956517305"
+      ]
+    },
+    {
+      "B": 304770375,
+      "t": 296651209,
+      "target": "44000970048906445",
+      "U": "2441520842299055",
+      "prime_endpoints": [
+        1343338847,
+        1343338849,
+        1343338879
+      ],
+      "prime_masses": [
+        "44000969985220857",
+        "44000971328559706",
+        "44000972671898585"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          1277,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          5,
+          1
+        ],
+        [
+          541,
+          1
+        ],
+        [
+          222337,
+          1
+        ]
+      ],
+      "solution_count": 420,
+      "nearest_below": {
+        "mass": "39095000825718376",
+        "odd_divisor": "73946154648025"
+      },
+      "target_witness": {
+        "mass": "44000970048906445",
+        "odd_divisor": "361707922903912225"
+      },
+      "nearest_above": {
+        "mass": "44396584766343523",
+        "odd_divisor": "65348954661265"
+      },
+      "canonical_jump_solutions": [
+        "44000970048906445"
+      ],
+      "closed_neighbor_span_solutions": [
+        "44000970048906445"
+      ]
+    },
+    {
+      "B": 419791181,
+      "t": 408795555,
+      "target": "83556903098276790",
+      "U": "4555414934306181",
+      "prime_endpoints": [
+        1865955947,
+        1865955979,
+        1865955997
+      ],
+      "prime_masses": [
+        "83556901515416546",
+        "83556903381372525",
+        "83556905247328522"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          41,
+          1
+        ],
+        [
+          134093,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          3,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          43,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          3299,
+          1
+        ]
+      ],
+      "solution_count": 1218,
+      "nearest_below": {
+        "mass": "80206569245698865",
+        "odd_divisor": "125816479803801"
+      },
+      "target_witness": {
+        "mass": "83556903098276790",
+        "odd_divisor": "686555980732307169"
+      },
+      "nearest_above": {
+        "mass": "84005960040962803",
+        "odd_divisor": "690149065728531177"
+      },
+      "canonical_jump_solutions": [
+        "83556903098276790"
+      ],
+      "closed_neighbor_span_solutions": [
+        "83556903098276790"
+      ]
+    },
+    {
+      "B": 663430730,
+      "t": 646460121,
+      "target": "208955344344897381",
+      "U": "11114822740984434",
+      "prime_endpoints": [
+        2983842671,
+        2983842709,
+        2983842733
+      ],
+      "prime_masses": [
+        "208955342350217937",
+        "208955345334060646",
+        "208955348317903379"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          31,
+          1
+        ],
+        [
+          89,
+          1
+        ],
+        [
+          6151,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4042873,
+          1
+        ]
+      ],
+      "solution_count": 225,
+      "nearest_below": {
+        "mass": "169231310415628946",
+        "odd_divisor": "1397956288888759241"
+      },
+      "target_witness": {
+        "mass": "208955344344897381",
+        "odd_divisor": "288001569830881"
+      },
+      "nearest_above": {
+        "mass": "217494778867982119",
+        "odd_divisor": "276972090738417"
+      },
+      "canonical_jump_solutions": [
+        "208955344344897381"
+      ],
+      "closed_neighbor_span_solutions": [
+        "208955344344897381"
+      ]
+    },
+    {
+      "B": 17009850813,
+      "t": 16636712240,
+      "target": "138390097086601264920",
+      "U": "6277415262162040971",
+      "prime_endpoints": [
+        82559408509,
+        82559408543,
+        82559408641
+      ],
+      "prime_masses": [
+        "138390097034940463301",
+        "138390097117499871844",
+        "138390097200059280485"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          127,
+          1
+        ],
+        [
+          953,
+          1
+        ],
+        [
+          3083,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          179,
+          1
+        ],
+        [
+          267763,
+          1
+        ]
+      ],
+      "solution_count": 1422,
+      "nearest_below": {
+        "mass": "137335993539297892165",
+        "odd_divisor": "1123657331927005333809"
+      },
+      "target_witness": {
+        "mass": "138390097086601264920",
+        "odd_divisor": "139232394660476329"
+      },
+      "nearest_above": {
+        "mass": "140823021637051878280",
+        "odd_divisor": "1151556955314392182569"
+      },
+      "canonical_jump_solutions": [
+        "138390097086601264920"
+      ],
+      "closed_neighbor_span_solutions": [
+        "138390097086601264920"
+      ]
+    },
+    {
+      "B": 19124668901030,
+      "t": 18804014192964,
+      "target": "176795474884605178120649130",
+      "U": "6081005402416398181331835",
+      "prime_endpoints": [
+        106016100865673,
+        106016100865679,
+        106016100865687
+      ],
+      "prime_masses": [
+        "176795474884537929000645927",
+        "176795474884643945101511606",
+        "176795474884749961202377293"
+      ],
+      "square_at_prime_masses": [
+        false,
+        false,
+        false
+      ],
+      "h_factors": [
+        [
+          2,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          297453347,
+          1
+        ]
+      ],
+      "J_factors": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          643,
+          1
+        ],
+        [
+          1310823677,
+          1
+        ]
+      ],
+      "solution_count": 1556,
+      "nearest_below": {
+        "mass": "176239269397219542294267831",
+        "odd_divisor": "103138479198832614748225"
+      },
+      "target_witness": {
+        "mass": "176795474884605178120649130",
+        "odd_divisor": "1438585001244702126005060025"
+      },
+      "nearest_above": {
+        "mass": "179064518003266481191943648",
+        "odd_divisor": "101538123602500155161385"
+      },
+      "canonical_jump_solutions": [
+        "176795474884605178120649130"
+      ],
+      "closed_neighbor_span_solutions": [
+        "176795474884605178120649130"
+      ]
+    }
+  ]
+}

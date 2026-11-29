@@ -1,0 +1,49 @@
+{
+  "cap": 1600,
+  "certified_fields": 488,
+  "norm_equations": 1952,
+  "orbits_with_checked_endpoints": 10992,
+  "exact_exp_endpoint_checks": 21984,
+  "models_identical": 1037,
+  "independent_classifications": {
+    "upper_mass_below": 425,
+    "below_lower_frontier": 2,
+    "upper_mass_above": 610
+  },
+  "independent_classifications_by_position": {
+    "-1": {
+      "upper_mass_below": 137,
+      "below_lower_frontier": 1,
+      "upper_mass_above": 202
+    },
+    "0": {
+      "upper_mass_below": 151,
+      "upper_mass_above": 206
+    },
+    "1": {
+      "upper_mass_below": 137,
+      "below_lower_frontier": 1,
+      "upper_mass_above": 202
+    }
+  },
+  "minimum_positive_margins": {
+    "upper_mass_below": 16498225097887426054140725,
+    "upper_mass_above": 21472064722273870940431988
+  },
+  "models_below_verified_range": [
+    [
+      128,
+      1,
+      -1,
+      2584123765442,
+      58472046015008
+    ],
+    [
+      128,
+      1,
+      1,
+      2584123765441,
+      58472046015008
+    ]
+  ]
+}
