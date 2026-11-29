@@ -1,0 +1,43 @@
+{
+  "anchor": 663438922,
+  "start_exclusive": 663471690,
+  "end_inclusive": 665568842,
+  "start_prime_sum": 11116146989767888,
+  "end_prime_sum": 11184710123205133,
+  "end_nonprime_sum": 210306231930189770,
+  "previous_formal_bound": 208981195057696006,
+  "formal_bound": 210306231930189769,
+  "milestone": 210000000000000000,
+  "sieve_radius": 25798,
+  "primes": 103177,
+  "factor_candidates": 49708,
+  "parts": [
+    {
+      "module": "BeyondSixthPart001",
+      "theorem": "part001",
+      "start": 663471690,
+      "end": 664520266,
+      "initial": 11116146989767888,
+      "prime_sum": 11150417087012508,
+      "primes": 51612,
+      "factor_candidates": 24861,
+      "sha256": "6a72c56d7b1e85eb9dbc3901e44fd138439d8c5d4ed67f2358583a361c69622a"
+    },
+    {
+      "module": "BeyondSixthPart002",
+      "theorem": "part002",
+      "start": 664520266,
+      "end": 665568842,
+      "initial": 11150417087012508,
+      "prime_sum": 11184710123205133,
+      "primes": 51565,
+      "factor_candidates": 24847,
+      "sha256": "6b1b6bfe5c6e843441bc50132878914283b5a108685e956a4528cdd868ab75bd"
+    }
+  ],
+  "other_source_hashes": {
+    "BeyondSixthRows": "1c3256190f5d904808f3c9462dc55605855c06a48517755cfa95357fd051eb5b",
+    "BeyondSixthCoverage": "2c6e643c2b13cf252066db164728deb446bec4d5527f5b137d3a84f392937fc5",
+    "AuditBeyondSixthCoverage": "63203bae83df5f4dfb6f670460caa2d978e06ee1dc6cb2600c1b94d980e58125"
+  }
+}

@@ -1,0 +1,6 @@
+'OMA.S_mo_212985.LowerFactors.Range.AfterSixthExtension.certified_exact_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterSixthExtension.certified_milestone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

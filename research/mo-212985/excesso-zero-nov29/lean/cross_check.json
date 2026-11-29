@@ -1,0 +1,18 @@
+{
+  "start_exclusive": 663471690,
+  "end_inclusive": 665568842,
+  "weighted_endpoints": {
+    "663471690": {
+      "--deleglise_rivat": 11116146989767888,
+      "--lmo": 11116146989767888
+    },
+    "665568842": {
+      "--deleglise_rivat": 11184710123205133,
+      "--lmo": 11184710123205133
+    }
+  },
+  "primes": 103177,
+  "nonprimes_checked": 1993975,
+  "triangular_hits": [],
+  "elapsed_seconds": 0.988
+}

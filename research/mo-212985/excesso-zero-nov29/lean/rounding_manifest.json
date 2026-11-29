@@ -1,0 +1,10 @@
+{
+  "module": "AuditBeyondSixthRounded",
+  "source_sha256": "ac859f2bd36853467b62d03cf34c504ee7d41d46c90c0ebbcd192175d13d6db1",
+  "unrounded_bound": 210306231930189769,
+  "triangular_index": 648546423,
+  "triangle_at_index": 210306231717320676,
+  "next_triangle": 210306232365867100,
+  "rounded_bound": 210306232365867099,
+  "increase": 435677330
+}

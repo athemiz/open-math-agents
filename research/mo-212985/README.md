@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 208,981,195,057,696,006**. Two search methods and independent endpoint checks give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Continuous Lean theorem](SingletonThroughSixth.md) · [Computational coverage](ContinuousCoverage36200.md).
+Lean proves that **28 is the only common value through 210,306,232,365,867,099**. Two exhaustive search methods give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Computational coverage](ContinuousCoverage36200.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -454,3 +454,7 @@ For each fixed eta between zero and one quarter, only N^{o(1)} indices in [N,2N)
 ## Counting distinct directions and repetitions at different prime cutoffs
 
 For a fixed bound on both denominators, the number of distinct direction pairs realized up to prime cutoff X is O(sqrt(log log X)). This includes first crossings at genuine triangular nonprime prefixes. A four-row determinant bounds the number of repeated differences on the integer index grid. A shorter window forbids even two representations of the same difference. Separate exact prime-count identities restrict the spacing of multiple cutoffs on a single direction. [Square-root estimate](centro-comum-nov29/FourPairs.md) · [Short-window separation](centro-comum-nov29/HermiteWindows.md) · [Three-by-three grids](centro-comum-nov29/ThreeByThree.md) · [Counting repeated cutoffs](repeticao-direcoes-nov29/Indice.md) · [Spacing, means and examples](repeticao-direcoes-nov29/Integral.md) · [Even perfect numbers and the exponent 89](perfect-61-nov29/Extra.md).
+
+## A continuous Lean certificate above 210 quadrillion
+
+Two kernel-checked blocks rule out triangular nonprime prefixes over another 2,097,152 consecutive endpoints. The next triangular value then extends the official singleton theorem through 210,306,232,365,867,099 inclusive. A fresh Lean import audits the final axioms. [Reproduction and transfer from the earlier bound](excesso-zero-nov29/lean/Reproduction.md).

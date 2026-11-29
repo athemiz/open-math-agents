@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "unrounded_bound": 210306231930189769,
+  "closed_value_bound": 210306232365867099,
+  "module": {
+    "module": "AuditBeyondSixthRounded",
+    "pid": 23776,
+    "elapsed_seconds": 71.81,
+    "source_sha256": "ac859f2bd36853467b62d03cf34c504ee7d41d46c90c0ebbcd192175d13d6db1",
+    "olean_sha256": "825c31b925cc37fe50a184ae493377c80ec47cfa853d66a8fa6e9853f4c96e72",
+    "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+  },
+  "axioms": {
+    "next_triangle_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "certified_rounded_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

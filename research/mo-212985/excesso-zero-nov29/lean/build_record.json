@@ -1,0 +1,61 @@
+{
+  "complete": true,
+  "workers": 2,
+  "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "elapsed_seconds": 71.765,
+  "modules": [
+    {
+      "module": "BeyondSixthRows",
+      "pid": 15456,
+      "elapsed_seconds": 304.02,
+      "source_sha256": "1c3256190f5d904808f3c9462dc55605855c06a48517755cfa95357fd051eb5b",
+      "olean_sha256": "707cc4b7dcd1b0e3f7c68919b075e2b0efd0951917959b21d663239d6f6e6e06",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    },
+    {
+      "module": "BeyondSixthPart001",
+      "pid": 35764,
+      "elapsed_seconds": 516.797,
+      "source_sha256": "6a72c56d7b1e85eb9dbc3901e44fd138439d8c5d4ed67f2358583a361c69622a",
+      "olean_sha256": "2124332d25005dee5b3bdc60d596e92c2198222dbb15b8b577db34fde2754252",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    },
+    {
+      "module": "BeyondSixthPart002",
+      "pid": 21168,
+      "elapsed_seconds": 515.763,
+      "source_sha256": "6b1b6bfe5c6e843441bc50132878914283b5a108685e956a4528cdd868ab75bd",
+      "olean_sha256": "dc58afb7293cddf71fe56f2d33f391bd6fa5bf81e726064628ce12408a75b06b",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    },
+    {
+      "module": "BeyondSixthCoverage",
+      "pid": 28504,
+      "elapsed_seconds": 80.162,
+      "source_sha256": "2c6e643c2b13cf252066db164728deb446bec4d5527f5b137d3a84f392937fc5",
+      "olean_sha256": "b6d820008d7c612c1e155f0fc1b18f2e054944a2a9797f08995d72f9df814d26",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    },
+    {
+      "module": "AuditBeyondSixthCoverage",
+      "pid": 29276,
+      "elapsed_seconds": 71.67,
+      "source_sha256": "63203bae83df5f4dfb6f670460caa2d978e06ee1dc6cb2600c1b94d980e58125",
+      "olean_sha256": "3e9c2dbab282147732afa2e63801666c157881109ea1842f94116038d5924821",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    }
+  ],
+  "closed_value_bound": 210306231930189769,
+  "axioms": {
+    "certified_exact_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "certified_milestone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
