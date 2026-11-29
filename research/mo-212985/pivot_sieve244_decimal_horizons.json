@@ -1,0 +1,2616 @@
+{
+  "source_readme": "https://github.com/kimwalisch/primesum#benchmark",
+  "source_readme_blob_sha": "e8b12408cd9e6f7d2bfc683ce85364d28fed4fb5",
+  "source_readme_world_records": "https://github.com/kimwalisch/primesum#a046731-world-records",
+  "sequence_entry": "https://oeis.org/A046731",
+  "second_table": "https://sequencedb.net/s/A046731",
+  "official_bfile_pointer": "https://github.com/oeis/oeisdata/blob/main/files/A046/b046731.txt",
+  "official_bfile_size": 774,
+  "official_bfile_sha256": "b592a22dbd89ee205681d5eaca3c5cdf9646d5352bb250b62923f7d199ee4527",
+  "source_limitation": "README matches the reconstructed b-file whose hash matches the official pointer. The anchor sums were not recomputed locally.",
+  "rows": [
+    {
+      "exponent": 15,
+      "base": 1000000000000000,
+      "published_prime_sum": 14692398516908006398225702366,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 72717,
+        "first_nonempty_tube_radius": 72718,
+        "first_candidate_rank_at_nonempty_radius": 47163,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 1887272855729895590502870456463110488138756254029611267,
+        "threshold_at_empty_radius": 1887252855434275186358356297165179380820561260854770385
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 47162,
+        "first_nonempty_tube_radius": 47163,
+        "first_candidate_rank_at_nonempty_radius": 47163,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 8378958886747064903245624259240991753253459946466797587,
+        "threshold_at_empty_radius": 2291870964401845520811755960339419005962074080255373097
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 222411,
+        "unresolved_candidate_rank": 222412,
+        "interval_probes": 31,
+        "initial_uniform_prefix": 72717,
+        "additional_empty_rank_intervals": [
+          [
+            72718,
+            145434
+          ],
+          [
+            145435,
+            218151
+          ],
+          [
+            218152,
+            220424
+          ],
+          [
+            220425,
+            221560
+          ],
+          [
+            221561,
+            222128
+          ],
+          [
+            222129,
+            222270
+          ],
+          [
+            222271,
+            222341
+          ],
+          [
+            222342,
+            222377
+          ],
+          [
+            222378,
+            222395
+          ],
+          [
+            222396,
+            222404
+          ],
+          [
+            222405,
+            222408
+          ],
+          [
+            222409,
+            222410
+          ],
+          [
+            222411,
+            222411
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 222411,
+        "unresolved_candidate_rank": 222412,
+        "interval_probes": 34,
+        "initial_uniform_prefix": 47162,
+        "additional_empty_rank_intervals": [
+          [
+            47163,
+            94324
+          ],
+          [
+            94325,
+            141486
+          ],
+          [
+            141487,
+            165067
+          ],
+          [
+            165068,
+            176858
+          ],
+          [
+            176859,
+            188648
+          ],
+          [
+            188649,
+            212229
+          ],
+          [
+            212230,
+            218125
+          ],
+          [
+            218126,
+            221073
+          ],
+          [
+            221074,
+            221810
+          ],
+          [
+            221811,
+            222179
+          ],
+          [
+            222180,
+            222363
+          ],
+          [
+            222364,
+            222409
+          ],
+          [
+            222410,
+            222411
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 222411,
+        "unresolved_candidate_rank": 222412,
+        "interval_probes": 28,
+        "initial_uniform_prefix": 47162,
+        "additional_empty_rank_intervals": [
+          [
+            47163,
+            94324
+          ],
+          [
+            94325,
+            188648
+          ],
+          [
+            188649,
+            212229
+          ],
+          [
+            212230,
+            218125
+          ],
+          [
+            218126,
+            221073
+          ],
+          [
+            221074,
+            221810
+          ],
+          [
+            221811,
+            222179
+          ],
+          [
+            222180,
+            222363
+          ],
+          [
+            222364,
+            222409
+          ],
+          [
+            222410,
+            222411
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        1000000000000000,
+        1000000000222411
+      ],
+      "common_value_interval_inclusive": [
+        485307601483092493601774297634,
+        485307601705503493626507735300
+      ]
+    },
+    {
+      "exponent": 16,
+      "base": 10000000000000000,
+      "published_prime_sum": 1376110854313351899159632866552,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 199432,
+        "first_nonempty_tube_radius": 199433,
+        "first_candidate_rank_at_nonempty_radius": 34009,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 13080361670555088222506522938106985649120573571774324721472,
+        "threshold_at_empty_radius": 13080231924753523380519887325278214821206121533484742388012
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 112778,
+        "first_nonempty_tube_radius": 112779,
+        "first_candidate_rank_at_nonempty_radius": 34009,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 13080361670555088222506522938106985649120573571774324721472,
+        "threshold_at_empty_radius": 13080166366804407934444553098356946174667558489259174262354
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 719897,
+        "unresolved_candidate_rank": 719898,
+        "interval_probes": 31,
+        "initial_uniform_prefix": 199432,
+        "additional_empty_rank_intervals": [
+          [
+            199433,
+            398864
+          ],
+          [
+            398865,
+            598296
+          ],
+          [
+            598297,
+            698012
+          ],
+          [
+            698013,
+            710477
+          ],
+          [
+            710478,
+            716709
+          ],
+          [
+            716710,
+            719825
+          ],
+          [
+            719826,
+            719874
+          ],
+          [
+            719875,
+            719887
+          ],
+          [
+            719888,
+            719893
+          ],
+          [
+            719894,
+            719896
+          ],
+          [
+            719897,
+            719897
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 339662,
+        "unresolved_candidate_rank": 339663,
+        "interval_probes": 25,
+        "initial_uniform_prefix": 112778,
+        "additional_empty_rank_intervals": [
+          [
+            112779,
+            225556
+          ],
+          [
+            225557,
+            338334
+          ],
+          [
+            338335,
+            339216
+          ],
+          [
+            339217,
+            339657
+          ],
+          [
+            339658,
+            339661
+          ],
+          [
+            339662,
+            339662
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 719897,
+        "unresolved_candidate_rank": 719898,
+        "interval_probes": 30,
+        "initial_uniform_prefix": 112778,
+        "additional_empty_rank_intervals": [
+          [
+            112779,
+            225556
+          ],
+          [
+            225557,
+            451112
+          ],
+          [
+            451113,
+            676668
+          ],
+          [
+            676669,
+            704863
+          ],
+          [
+            704864,
+            718960
+          ],
+          [
+            718961,
+            719842
+          ],
+          [
+            719843,
+            719870
+          ],
+          [
+            719871,
+            719884
+          ],
+          [
+            719885,
+            719891
+          ],
+          [
+            719892,
+            719895
+          ],
+          [
+            719896,
+            719897
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        10000000000000000,
+        10000000000719897
+      ],
+      "common_value_interval_inclusive": [
+        48623889145686653100840367133448,
+        48623889152885623101099493338701
+      ]
+    },
+    {
+      "exponent": 17,
+      "base": 100000000000000000,
+      "published_prime_sum": 129408626276669278966252031311350,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 604264,
+        "first_nonempty_tube_radius": 604265,
+        "first_candidate_rank_at_nonempty_radius": 511358,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 110578995336639137162129632288359419714951867125763662801622183,
+        "threshold_at_empty_radius": 110578882137506192371253033762693293461042687669868178484687836
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 347320,
+        "first_nonempty_tube_radius": 347321,
+        "first_candidate_rank_at_nonempty_radius": 305260,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 123847612396090679919589016861008294718451207318264947903210639,
+        "threshold_at_empty_radius": 123847099124075082747446660392035507542085407316878542322766336
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 1026602,
+        "unresolved_candidate_rank": 1026603,
+        "interval_probes": 31,
+        "initial_uniform_prefix": 604264,
+        "additional_empty_rank_intervals": [
+          [
+            604265,
+            906396
+          ],
+          [
+            906397,
+            981929
+          ],
+          [
+            981930,
+            1019696
+          ],
+          [
+            1019697,
+            1024417
+          ],
+          [
+            1024418,
+            1025598
+          ],
+          [
+            1025599,
+            1026188
+          ],
+          [
+            1026189,
+            1026483
+          ],
+          [
+            1026484,
+            1026557
+          ],
+          [
+            1026558,
+            1026594
+          ],
+          [
+            1026595,
+            1026599
+          ],
+          [
+            1026600,
+            1026602
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 511357,
+        "unresolved_candidate_rank": 511358,
+        "interval_probes": 31,
+        "initial_uniform_prefix": 347320,
+        "additional_empty_rank_intervals": [
+          [
+            347321,
+            434150
+          ],
+          [
+            434151,
+            477565
+          ],
+          [
+            477566,
+            499273
+          ],
+          [
+            499274,
+            510127
+          ],
+          [
+            510128,
+            510806
+          ],
+          [
+            510807,
+            511145
+          ],
+          [
+            511146,
+            511315
+          ],
+          [
+            511316,
+            511337
+          ],
+          [
+            511338,
+            511348
+          ],
+          [
+            511349,
+            511353
+          ],
+          [
+            511354,
+            511356
+          ],
+          [
+            511357,
+            511357
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 1026602,
+        "unresolved_candidate_rank": 1026603,
+        "interval_probes": 32,
+        "initial_uniform_prefix": 347320,
+        "additional_empty_rank_intervals": [
+          [
+            347321,
+            694640
+          ],
+          [
+            694641,
+            868300
+          ],
+          [
+            868301,
+            955130
+          ],
+          [
+            955131,
+            998545
+          ],
+          [
+            998546,
+            1020253
+          ],
+          [
+            1020254,
+            1025680
+          ],
+          [
+            1025681,
+            1026359
+          ],
+          [
+            1026360,
+            1026529
+          ],
+          [
+            1026530,
+            1026572
+          ],
+          [
+            1026573,
+            1026593
+          ],
+          [
+            1026594,
+            1026599
+          ],
+          [
+            1026600,
+            1026602
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        100000000000000000,
+        100000000001026602
+      ],
+      "common_value_interval_inclusive": [
+        4870591373723330771033747968688650,
+        4870591373825990971034274925035153
+      ]
+    },
+    {
+      "exponent": 18,
+      "base": 1000000000000000000,
+      "published_prime_sum": 12212914292949226570880576733896687,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 1188866,
+        "first_nonempty_tube_radius": 1188867,
+        "first_candidate_rank_at_nonempty_radius": 1188867,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 572011765081311840423490610545890706014220389900346585962127069064,
+        "threshold_at_empty_radius": 407785222356273455624122156145624330924616062893713599204851738007
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 746991,
+        "first_nonempty_tube_radius": 746992,
+        "first_candidate_rank_at_nonempty_radius": 285746,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 572011765081311840423490610545890706014220389900346585962127069064,
+        "threshold_at_empty_radius": 572010405363203456205587355054554765598042352007749830823105246925
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 2091987,
+        "unresolved_candidate_rank": 2091988,
+        "interval_probes": 31,
+        "initial_uniform_prefix": 1188866,
+        "additional_empty_rank_intervals": [
+          [
+            1188867,
+            1783299
+          ],
+          [
+            1783300,
+            2080516
+          ],
+          [
+            2080517,
+            2089804
+          ],
+          [
+            2089805,
+            2090965
+          ],
+          [
+            2090966,
+            2091546
+          ],
+          [
+            2091547,
+            2091836
+          ],
+          [
+            2091837,
+            2091981
+          ],
+          [
+            2091982,
+            2091986
+          ],
+          [
+            2091987,
+            2091987
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 1188866,
+        "unresolved_candidate_rank": 1188867,
+        "interval_probes": 32,
+        "initial_uniform_prefix": 746991,
+        "additional_empty_rank_intervals": [
+          [
+            746992,
+            1120487
+          ],
+          [
+            1120488,
+            1167174
+          ],
+          [
+            1167175,
+            1178846
+          ],
+          [
+            1178847,
+            1184682
+          ],
+          [
+            1184683,
+            1187600
+          ],
+          [
+            1187601,
+            1188330
+          ],
+          [
+            1188331,
+            1188695
+          ],
+          [
+            1188696,
+            1188786
+          ],
+          [
+            1188787,
+            1188832
+          ],
+          [
+            1188833,
+            1188855
+          ],
+          [
+            1188856,
+            1188866
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 2091987,
+        "unresolved_candidate_rank": 2091988,
+        "interval_probes": 33,
+        "initial_uniform_prefix": 746991,
+        "additional_empty_rank_intervals": [
+          [
+            746992,
+            1493982
+          ],
+          [
+            1493983,
+            1867478
+          ],
+          [
+            1867479,
+            2054226
+          ],
+          [
+            2054227,
+            2077570
+          ],
+          [
+            2077571,
+            2089242
+          ],
+          [
+            2089243,
+            2090701
+          ],
+          [
+            2090702,
+            2091431
+          ],
+          [
+            2091432,
+            2091796
+          ],
+          [
+            2091797,
+            2091978
+          ],
+          [
+            2091979,
+            2091984
+          ],
+          [
+            2091985,
+            2091987
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        1000000000000000000,
+        1000000000002091987
+      ],
+      "common_value_interval_inclusive": [
+        487787085707050773929119423266103313,
+        487787085709142760929121611471953391
+      ]
+    },
+    {
+      "exponent": 19,
+      "base": 10000000000000000000,
+      "published_prime_sum": 1156251260549368082781614413945980126,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 4697993,
+        "first_nonempty_tube_radius": 4697994,
+        "first_candidate_rank_at_nonempty_radius": 43262,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 5827629250598688154864060579774125202664047884513346587242972719688279,
+        "threshold_at_empty_radius": 5827623589914252591661112903403456173333305539131251753755156407790375
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 2385890,
+        "first_nonempty_tube_radius": 2385891,
+        "first_candidate_rank_at_nonempty_radius": 43262,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 5827629250598688154864060579774125202664047884513346587242972719688279,
+        "threshold_at_empty_radius": 5827625776708725364690463916016581403109083944952890193643994458837599
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 6001027,
+        "unresolved_candidate_rank": 6001028,
+        "interval_probes": 36,
+        "initial_uniform_prefix": 4697993,
+        "additional_empty_rank_intervals": [
+          [
+            4697994,
+            5285243
+          ],
+          [
+            5285244,
+            5578868
+          ],
+          [
+            5578869,
+            5725680
+          ],
+          [
+            5725681,
+            5872492
+          ],
+          [
+            5872493,
+            5945899
+          ],
+          [
+            5945900,
+            5982602
+          ],
+          [
+            5982603,
+            6000954
+          ],
+          [
+            6000955,
+            6001026
+          ],
+          [
+            6001027,
+            6001027
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 3944852,
+        "unresolved_candidate_rank": 3944853,
+        "interval_probes": 33,
+        "initial_uniform_prefix": 2385890,
+        "additional_empty_rank_intervals": [
+          [
+            2385891,
+            3578835
+          ],
+          [
+            3578836,
+            3877072
+          ],
+          [
+            3877073,
+            3914352
+          ],
+          [
+            3914353,
+            3932992
+          ],
+          [
+            3932993,
+            3942312
+          ],
+          [
+            3942313,
+            3944642
+          ],
+          [
+            3944643,
+            3944788
+          ],
+          [
+            3944789,
+            3944825
+          ],
+          [
+            3944826,
+            3944843
+          ],
+          [
+            3944844,
+            3944852
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 5589792,
+        "unresolved_candidate_rank": 5589793,
+        "interval_probes": 36,
+        "initial_uniform_prefix": 2385890,
+        "additional_empty_rank_intervals": [
+          [
+            2385891,
+            4771780
+          ],
+          [
+            4771781,
+            5368253
+          ],
+          [
+            5368254,
+            5517371
+          ],
+          [
+            5517372,
+            5554651
+          ],
+          [
+            5554652,
+            5573291
+          ],
+          [
+            5573292,
+            5582611
+          ],
+          [
+            5582612,
+            5587271
+          ],
+          [
+            5587272,
+            5589601
+          ],
+          [
+            5589602,
+            5589747
+          ],
+          [
+            5589748,
+            5589784
+          ],
+          [
+            5589785,
+            5589789
+          ],
+          [
+            5589790,
+            5589791
+          ],
+          [
+            5589792,
+            5589792
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        10000000000000000000,
+        10000000000006001027
+      ],
+      "common_value_interval_inclusive": [
+        48843748739450631922218385586054019874,
+        48843748739510642192218403592219547752
+      ]
+    },
+    {
+      "exponent": 20,
+      "base": 100000000000000000000,
+      "published_prime_sum": 109778913483063648128485839045703833541,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 5339130,
+        "first_nonempty_tube_radius": 5339131,
+        "first_candidate_rank_at_nonempty_radius": 5339131,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 12355871580302547342026918784628319696259239385744325450305022917374017036,
+        "threshold_at_empty_radius": 7447853186195233140928870643157956785854922979242879006763885491380994765
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 3476182,
+        "first_nonempty_tube_radius": 3476183,
+        "first_candidate_rank_at_nonempty_radius": 2357327,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 12355871580302547342026918784628319696259239385744325450305022917374017036,
+        "threshold_at_empty_radius": 12355870278265143318393893308235032507665817294416126661779856428703810450
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 11302738,
+        "unresolved_candidate_rank": 11302739,
+        "interval_probes": 45,
+        "initial_uniform_prefix": 5339130,
+        "additional_empty_rank_intervals": [
+          [
+            5339131,
+            8008695
+          ],
+          [
+            8008696,
+            8342391
+          ],
+          [
+            8342392,
+            8676087
+          ],
+          [
+            8676088,
+            9343478
+          ],
+          [
+            9343479,
+            10678260
+          ],
+          [
+            10678261,
+            11011956
+          ],
+          [
+            11011957,
+            11178804
+          ],
+          [
+            11178805,
+            11262228
+          ],
+          [
+            11262229,
+            11283084
+          ],
+          [
+            11283085,
+            11293512
+          ],
+          [
+            11293513,
+            11298726
+          ],
+          [
+            11298727,
+            11301333
+          ],
+          [
+            11301334,
+            11302637
+          ],
+          [
+            11302638,
+            11302719
+          ],
+          [
+            11302720,
+            11302730
+          ],
+          [
+            11302731,
+            11302735
+          ],
+          [
+            11302736,
+            11302738
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 10854791,
+        "unresolved_candidate_rank": 10854792,
+        "interval_probes": 51,
+        "initial_uniform_prefix": 3476182,
+        "additional_empty_rank_intervals": [
+          [
+            3476183,
+            6952364
+          ],
+          [
+            6952365,
+            7821410
+          ],
+          [
+            7821411,
+            7930041
+          ],
+          [
+            7930042,
+            8038672
+          ],
+          [
+            8038673,
+            8255933
+          ],
+          [
+            8255934,
+            8473194
+          ],
+          [
+            8473195,
+            8690455
+          ],
+          [
+            8690456,
+            10428546
+          ],
+          [
+            10428547,
+            10645808
+          ],
+          [
+            10645809,
+            10754439
+          ],
+          [
+            10754440,
+            10808754
+          ],
+          [
+            10808755,
+            10835912
+          ],
+          [
+            10835913,
+            10849491
+          ],
+          [
+            10849492,
+            10852886
+          ],
+          [
+            10852887,
+            10854583
+          ],
+          [
+            10854584,
+            10854690
+          ],
+          [
+            10854691,
+            10854743
+          ],
+          [
+            10854744,
+            10854770
+          ],
+          [
+            10854771,
+            10854783
+          ],
+          [
+            10854784,
+            10854790
+          ],
+          [
+            10854791,
+            10854791
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 11302738,
+        "unresolved_candidate_rank": 11302739,
+        "interval_probes": 41,
+        "initial_uniform_prefix": 3476182,
+        "additional_empty_rank_intervals": [
+          [
+            3476183,
+            6952364
+          ],
+          [
+            6952365,
+            7821410
+          ],
+          [
+            7821411,
+            8255933
+          ],
+          [
+            8255934,
+            8473194
+          ],
+          [
+            8473195,
+            8690455
+          ],
+          [
+            8690456,
+            10428546
+          ],
+          [
+            10428547,
+            11297592
+          ],
+          [
+            11297593,
+            11300987
+          ],
+          [
+            11300988,
+            11302685
+          ],
+          [
+            11302686,
+            11302712
+          ],
+          [
+            11302713,
+            11302726
+          ],
+          [
+            11302727,
+            11302733
+          ],
+          [
+            11302734,
+            11302736
+          ],
+          [
+            11302737,
+            11302738
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        100000000000000000000,
+        100000000000011302738
+      ],
+      "common_value_interval_inclusive": [
+        4890221086516936351921514160954296166459,
+        4890221086518066625721514224830244966150
+      ]
+    },
+    {
+      "exponent": 21,
+      "base": 1000000000000000000000,
+      "published_prime_sum": 10449550362130704786220283253063405651965,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 21527764,
+        "first_nonempty_tube_radius": 21527765,
+        "first_candidate_rank_at_nonempty_radius": 21301664,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 111578394635773315832704406627184195650440078016228916809853428213902308941622,
+        "threshold_at_empty_radius": 111578393458162283439308969280393629059835873755834904014707824459418099454739
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 17227375,
+        "first_nonempty_tube_radius": 17227376,
+        "first_candidate_rank_at_nonempty_radius": 16979703,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 303134253098633705147973502166894876486425287365882929929515629995315187095431,
+        "threshold_at_empty_radius": 303134239620066905628124063046470706723881513728580282583677344898432707242192
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 23081294,
+        "unresolved_candidate_rank": 23081295,
+        "interval_probes": 37,
+        "initial_uniform_prefix": 21527764,
+        "additional_empty_rank_intervals": [
+          [
+            21527765,
+            22873250
+          ],
+          [
+            22873251,
+            23041436
+          ],
+          [
+            23041437,
+            23062460
+          ],
+          [
+            23062461,
+            23072972
+          ],
+          [
+            23072973,
+            23078228
+          ],
+          [
+            23078229,
+            23080856
+          ],
+          [
+            23080857,
+            23081185
+          ],
+          [
+            23081186,
+            23081267
+          ],
+          [
+            23081268,
+            23081288
+          ],
+          [
+            23081289,
+            23081293
+          ],
+          [
+            23081294,
+            23081294
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 19776265,
+        "unresolved_candidate_rank": 19776266,
+        "interval_probes": 39,
+        "initial_uniform_prefix": 17227375,
+        "additional_empty_rank_intervals": [
+          [
+            17227376,
+            19380797
+          ],
+          [
+            19380798,
+            19515386
+          ],
+          [
+            19515387,
+            19582681
+          ],
+          [
+            19582682,
+            19649975
+          ],
+          [
+            19649976,
+            19717270
+          ],
+          [
+            19717271,
+            19750917
+          ],
+          [
+            19750918,
+            19767741
+          ],
+          [
+            19767742,
+            19776153
+          ],
+          [
+            19776154,
+            19776219
+          ],
+          [
+            19776220,
+            19776252
+          ],
+          [
+            19776253,
+            19776261
+          ],
+          [
+            19776262,
+            19776265
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 23081294,
+        "unresolved_candidate_rank": 23081295,
+        "interval_probes": 41,
+        "initial_uniform_prefix": 17227375,
+        "additional_empty_rank_intervals": [
+          [
+            17227376,
+            21534219
+          ],
+          [
+            21534220,
+            22610930
+          ],
+          [
+            22610931,
+            22880108
+          ],
+          [
+            22880109,
+            23014697
+          ],
+          [
+            23014698,
+            23048345
+          ],
+          [
+            23048346,
+            23065169
+          ],
+          [
+            23065170,
+            23073581
+          ],
+          [
+            23073582,
+            23077787
+          ],
+          [
+            23077788,
+            23079890
+          ],
+          [
+            23079891,
+            23080941
+          ],
+          [
+            23080942,
+            23081204
+          ],
+          [
+            23081205,
+            23081270
+          ],
+          [
+            23081271,
+            23081287
+          ],
+          [
+            23081288,
+            23081291
+          ],
+          [
+            23081292,
+            23081293
+          ],
+          [
+            23081294,
+            23081294
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        1000000000000000000000,
+        1000000000000023081294
+      ],
+      "common_value_interval_inclusive": [
+        489550449637869295214279716746936594348035,
+        489550449637892376508279717013309672245900
+      ]
+    },
+    {
+      "exponent": 22,
+      "base": 10000000000000000000000,
+      "published_prime_sum": 996973504763259668279213971353794878368213,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 34679750,
+        "first_nonempty_tube_radius": 34679751,
+        "first_candidate_rank_at_nonempty_radius": 30140367,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 281507040620206182059993598499112741902808244828144105244266662368229777606034629,
+        "threshold_at_empty_radius": 281507038998452213164069326566830473887146543101312190930752748390121290833261049
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 22886178,
+        "first_nonempty_tube_radius": 22886179,
+        "first_candidate_rank_at_nonempty_radius": 17915713,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 534460590951259993612908017810651409247519658855398839003099712399333354746053625,
+        "threshold_at_empty_radius": 534460574925457968767079550123182872310083955665484517325252590168083457490713338
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 48477347,
+        "unresolved_candidate_rank": 48477348,
+        "interval_probes": 42,
+        "initial_uniform_prefix": 34679750,
+        "additional_empty_rank_intervals": [
+          [
+            34679751,
+            43349688
+          ],
+          [
+            43349689,
+            47684657
+          ],
+          [
+            47684658,
+            48226528
+          ],
+          [
+            48226529,
+            48361996
+          ],
+          [
+            48361997,
+            48429730
+          ],
+          [
+            48429731,
+            48463597
+          ],
+          [
+            48463598,
+            48472064
+          ],
+          [
+            48472065,
+            48476298
+          ],
+          [
+            48476299,
+            48476828
+          ],
+          [
+            48476829,
+            48477093
+          ],
+          [
+            48477094,
+            48477225
+          ],
+          [
+            48477226,
+            48477291
+          ],
+          [
+            48477292,
+            48477324
+          ],
+          [
+            48477325,
+            48477341
+          ],
+          [
+            48477342,
+            48477345
+          ],
+          [
+            48477346,
+            48477347
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 48477347,
+        "unresolved_candidate_rank": 48477348,
+        "interval_probes": 39,
+        "initial_uniform_prefix": 22886178,
+        "additional_empty_rank_intervals": [
+          [
+            22886179,
+            45772356
+          ],
+          [
+            45772357,
+            47202743
+          ],
+          [
+            47202744,
+            47917936
+          ],
+          [
+            47917937,
+            48275533
+          ],
+          [
+            48275534,
+            48454331
+          ],
+          [
+            48454332,
+            48476681
+          ],
+          [
+            48476682,
+            48477031
+          ],
+          [
+            48477032,
+            48477206
+          ],
+          [
+            48477207,
+            48477293
+          ],
+          [
+            48477294,
+            48477337
+          ],
+          [
+            48477338,
+            48477343
+          ],
+          [
+            48477344,
+            48477346
+          ],
+          [
+            48477347,
+            48477347
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 48477347,
+        "unresolved_candidate_rank": 48477348,
+        "interval_probes": 39,
+        "initial_uniform_prefix": 22886178,
+        "additional_empty_rank_intervals": [
+          [
+            22886179,
+            45772356
+          ],
+          [
+            45772357,
+            47202743
+          ],
+          [
+            47202744,
+            47917936
+          ],
+          [
+            47917937,
+            48275533
+          ],
+          [
+            48275534,
+            48454331
+          ],
+          [
+            48454332,
+            48476681
+          ],
+          [
+            48476682,
+            48477031
+          ],
+          [
+            48477032,
+            48477206
+          ],
+          [
+            48477207,
+            48477293
+          ],
+          [
+            48477294,
+            48477337
+          ],
+          [
+            48477338,
+            48477343
+          ],
+          [
+            48477344,
+            48477346
+          ],
+          [
+            48477347,
+            48477347
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        10000000000000000000000,
+        10000000000000048477347
+      ],
+      "common_value_interval_inclusive": [
+        49003026495236740331725786028646205121631787,
+        49003026495237225105195786029821231731949665
+      ]
+    },
+    {
+      "exponent": 23,
+      "base": 100000000000000000000000,
+      "published_prime_sum": 95320530117168404458544684912403185555509650,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 8351855,
+        "first_nonempty_tube_radius": 8351856,
+        "first_candidate_rank_at_nonempty_radius": 13903,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 17623203900007361210035047657020292378170062281765675940440159306437834207351360015,
+        "threshold_at_empty_radius": 17623201944600139290184647280030800985162256869883329392359357591331979149182746239
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 4157695,
+        "first_nonempty_tube_radius": 4157696,
+        "first_candidate_rank_at_nonempty_radius": 13903,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 17623203900007361210035047657020292378170062281765675940440159306437834207351360015,
+        "threshold_at_empty_radius": 17623200909178859739197766271299210290894930845672440320974647048682885739585187806
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 135585475,
+        "unresolved_candidate_rank": 135585476,
+        "interval_probes": 59,
+        "initial_uniform_prefix": 8351855,
+        "additional_empty_rank_intervals": [
+          [
+            8351856,
+            16703710
+          ],
+          [
+            16703711,
+            33407420
+          ],
+          [
+            33407421,
+            66814840
+          ],
+          [
+            66814841,
+            100222260
+          ],
+          [
+            100222261,
+            102310224
+          ],
+          [
+            102310225,
+            102832215
+          ],
+          [
+            102832216,
+            103354206
+          ],
+          [
+            103354207,
+            104398188
+          ],
+          [
+            104398189,
+            108574115
+          ],
+          [
+            108574116,
+            116925970
+          ],
+          [
+            116925971,
+            133629680
+          ],
+          [
+            133629681,
+            134673662
+          ],
+          [
+            134673663,
+            135195653
+          ],
+          [
+            135195654,
+            135456649
+          ],
+          [
+            135456650,
+            135521898
+          ],
+          [
+            135521899,
+            135554523
+          ],
+          [
+            135554524,
+            135570835
+          ],
+          [
+            135570836,
+            135578991
+          ],
+          [
+            135578992,
+            135583069
+          ],
+          [
+            135583070,
+            135585108
+          ],
+          [
+            135585109,
+            135585363
+          ],
+          [
+            135585364,
+            135585427
+          ],
+          [
+            135585428,
+            135585459
+          ],
+          [
+            135585460,
+            135585475
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 69039691,
+        "unresolved_candidate_rank": 69039692,
+        "interval_probes": 45,
+        "initial_uniform_prefix": 4157695,
+        "additional_empty_rank_intervals": [
+          [
+            4157696,
+            8315390
+          ],
+          [
+            8315391,
+            16630780
+          ],
+          [
+            16630781,
+            33261560
+          ],
+          [
+            33261561,
+            49892340
+          ],
+          [
+            49892341,
+            66523120
+          ],
+          [
+            66523121,
+            68601968
+          ],
+          [
+            68601969,
+            68861824
+          ],
+          [
+            68861825,
+            68991752
+          ],
+          [
+            68991753,
+            69024234
+          ],
+          [
+            69024235,
+            69032355
+          ],
+          [
+            69032356,
+            69036415
+          ],
+          [
+            69036416,
+            69038445
+          ],
+          [
+            69038446,
+            69039460
+          ],
+          [
+            69039461,
+            69039587
+          ],
+          [
+            69039588,
+            69039651
+          ],
+          [
+            69039652,
+            69039683
+          ],
+          [
+            69039684,
+            69039691
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 102312583,
+        "unresolved_candidate_rank": 102312584,
+        "interval_probes": 42,
+        "initial_uniform_prefix": 4157695,
+        "additional_empty_rank_intervals": [
+          [
+            4157696,
+            8315390
+          ],
+          [
+            8315391,
+            16630780
+          ],
+          [
+            16630781,
+            33261560
+          ],
+          [
+            33261561,
+            66523120
+          ],
+          [
+            66523121,
+            99784680
+          ],
+          [
+            99784681,
+            101863528
+          ],
+          [
+            101863529,
+            102123384
+          ],
+          [
+            102123385,
+            102253312
+          ],
+          [
+            102253313,
+            102285794
+          ],
+          [
+            102285795,
+            102302035
+          ],
+          [
+            102302036,
+            102310156
+          ],
+          [
+            102310157,
+            102312186
+          ],
+          [
+            102312187,
+            102312440
+          ],
+          [
+            102312441,
+            102312567
+          ],
+          [
+            102312568,
+            102312583
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        100000000000000000000000,
+        100000000000000135585475
+      ],
+      "common_value_interval_inclusive": [
+        4904679469882831595541505315087596814444490350,
+        4904679469882845154089005315096788525027770900
+      ]
+    },
+    {
+      "exponent": 24,
+      "base": 1000000000000000000000000,
+      "published_prime_sum": 9131187511156941634384410084928380134453142199,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 74351206,
+        "first_nonempty_tube_radius": 74351207,
+        "first_candidate_rank_at_nonempty_radius": 53467642,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 1237873172955030321098624953459864020328230709545259725171605227501323431974107745789197,
+        "threshold_at_empty_radius": 1237873166957428357465100382339251012474567262677334098876728837494759655700694604013886
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 53467641,
+        "first_nonempty_tube_radius": 53467642,
+        "first_candidate_rank_at_nonempty_radius": 53467642,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 7248997189512620004476137169760221144290753981682835131526505946210487308698925767917558,
+        "threshold_at_empty_radius": 2912091767870117984652643019177763675070832697770247232086084325190202109204691887492338
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 282208580,
+        "unresolved_candidate_rank": 282208581,
+        "interval_probes": 45,
+        "initial_uniform_prefix": 74351206,
+        "additional_empty_rank_intervals": [
+          [
+            74351207,
+            148702412
+          ],
+          [
+            148702413,
+            223053618
+          ],
+          [
+            223053619,
+            260229221
+          ],
+          [
+            260229222,
+            278817023
+          ],
+          [
+            278817024,
+            281140499
+          ],
+          [
+            281140500,
+            281721368
+          ],
+          [
+            281721369,
+            282011803
+          ],
+          [
+            282011804,
+            282157020
+          ],
+          [
+            282157021,
+            282193325
+          ],
+          [
+            282193326,
+            282202401
+          ],
+          [
+            282202402,
+            282206939
+          ],
+          [
+            282206940,
+            282208074
+          ],
+          [
+            282208075,
+            282208358
+          ],
+          [
+            282208359,
+            282208500
+          ],
+          [
+            282208501,
+            282208571
+          ],
+          [
+            282208572,
+            282208580
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 149212817,
+        "unresolved_candidate_rank": 149212818,
+        "interval_probes": 39,
+        "initial_uniform_prefix": 53467641,
+        "additional_empty_rank_intervals": [
+          [
+            53467642,
+            106935282
+          ],
+          [
+            106935283,
+            133669103
+          ],
+          [
+            133669104,
+            147036013
+          ],
+          [
+            147036014,
+            148706877
+          ],
+          [
+            148706878,
+            149124593
+          ],
+          [
+            149124594,
+            149176808
+          ],
+          [
+            149176809,
+            149202915
+          ],
+          [
+            149202916,
+            149209442
+          ],
+          [
+            149209443,
+            149212706
+          ],
+          [
+            149212707,
+            149212808
+          ],
+          [
+            149212809,
+            149212815
+          ],
+          [
+            149212816,
+            149212817
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 282208580,
+        "unresolved_candidate_rank": 282208581,
+        "interval_probes": 43,
+        "initial_uniform_prefix": 53467641,
+        "additional_empty_rank_intervals": [
+          [
+            53467642,
+            106935282
+          ],
+          [
+            106935283,
+            213870564
+          ],
+          [
+            213870565,
+            267338205
+          ],
+          [
+            267338206,
+            280705116
+          ],
+          [
+            280705117,
+            281540548
+          ],
+          [
+            281540549,
+            281958264
+          ],
+          [
+            281958265,
+            282167122
+          ],
+          [
+            282167123,
+            282193230
+          ],
+          [
+            282193231,
+            282206284
+          ],
+          [
+            282206285,
+            282207916
+          ],
+          [
+            282207917,
+            282208324
+          ],
+          [
+            282208325,
+            282208528
+          ],
+          [
+            282208529,
+            282208579
+          ],
+          [
+            282208580,
+            282208580
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        1000000000000000000000000,
+        1000000000000000282208580
+      ],
+      "common_value_interval_inclusive": [
+        490868812488843058365616089915071619865546857801,
+        490868812488843340574196089915111440707000770291
+      ]
+    },
+    {
+      "exponent": 25,
+      "base": 10000000000000000000000000,
+      "published_prime_sum": 876268031750623105684911815303505535704119354853,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 240435128,
+        "first_nonempty_tube_radius": 240435129,
+        "first_candidate_rank_at_nonempty_radius": 70813554,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 12189838907428296648862129885613566390671376970058654454295031758140067525610228963188423349,
+        "threshold_at_empty_radius": 12189838878682422520731917224714702866649566938030511864298840601792895081073054455291926248
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 109433722,
+        "first_nonempty_tube_radius": 109433723,
+        "first_candidate_rank_at_nonempty_radius": 70813554,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 12189838907428296648862129885613566390671376970058654454295031758140067525610228963188423349,
+        "threshold_at_empty_radius": 12189838855344100433953118259834904118250457578383318360831269451609000791293170465167234358
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 1347736848,
+        "unresolved_candidate_rank": 1347736849,
+        "interval_probes": 64,
+        "initial_uniform_prefix": 240435128,
+        "additional_empty_rank_intervals": [
+          [
+            240435129,
+            480870256
+          ],
+          [
+            480870257,
+            721305384
+          ],
+          [
+            721305385,
+            961740512
+          ],
+          [
+            961740513,
+            1081958076
+          ],
+          [
+            1081958077,
+            1202175640
+          ],
+          [
+            1202175641,
+            1262284422
+          ],
+          [
+            1262284423,
+            1277311618
+          ],
+          [
+            1277311619,
+            1292338813
+          ],
+          [
+            1292338814,
+            1322393204
+          ],
+          [
+            1322393205,
+            1337420400
+          ],
+          [
+            1337420401,
+            1344933998
+          ],
+          [
+            1344933999,
+            1346812398
+          ],
+          [
+            1346812399,
+            1347281998
+          ],
+          [
+            1347281999,
+            1347516798
+          ],
+          [
+            1347516799,
+            1347634198
+          ],
+          [
+            1347634199,
+            1347692898
+          ],
+          [
+            1347692899,
+            1347722248
+          ],
+          [
+            1347722249,
+            1347729586
+          ],
+          [
+            1347729587,
+            1347733255
+          ],
+          [
+            1347733256,
+            1347735089
+          ],
+          [
+            1347735090,
+            1347736006
+          ],
+          [
+            1347736007,
+            1347736465
+          ],
+          [
+            1347736466,
+            1347736694
+          ],
+          [
+            1347736695,
+            1347736809
+          ],
+          [
+            1347736810,
+            1347736838
+          ],
+          [
+            1347736839,
+            1347736845
+          ],
+          [
+            1347736846,
+            1347736847
+          ],
+          [
+            1347736848,
+            1347736848
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 221039823,
+        "unresolved_candidate_rank": 221039824,
+        "interval_probes": 44,
+        "initial_uniform_prefix": 109433722,
+        "additional_empty_rank_intervals": [
+          [
+            109433723,
+            164150583
+          ],
+          [
+            164150584,
+            218867444
+          ],
+          [
+            218867445,
+            220577346
+          ],
+          [
+            220577347,
+            221004822
+          ],
+          [
+            221004823,
+            221031540
+          ],
+          [
+            221031541,
+            221038220
+          ],
+          [
+            221038221,
+            221039055
+          ],
+          [
+            221039056,
+            221039473
+          ],
+          [
+            221039474,
+            221039682
+          ],
+          [
+            221039683,
+            221039786
+          ],
+          [
+            221039787,
+            221039812
+          ],
+          [
+            221039813,
+            221039819
+          ],
+          [
+            221039820,
+            221039822
+          ],
+          [
+            221039823,
+            221039823
+          ]
+        ]
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 1047284308,
+        "unresolved_candidate_rank": 1047284309,
+        "interval_probes": 61,
+        "initial_uniform_prefix": 109433722,
+        "additional_empty_rank_intervals": [
+          [
+            109433723,
+            218867444
+          ],
+          [
+            218867445,
+            437734888
+          ],
+          [
+            437734889,
+            656602332
+          ],
+          [
+            656602333,
+            766036054
+          ],
+          [
+            766036055,
+            875469776
+          ],
+          [
+            875469777,
+            930186637
+          ],
+          [
+            930186638,
+            957545068
+          ],
+          [
+            957545069,
+            971224283
+          ],
+          [
+            971224284,
+            978063891
+          ],
+          [
+            978063892,
+            984903498
+          ],
+          [
+            984903499,
+            1039620359
+          ],
+          [
+            1039620360,
+            1046459967
+          ],
+          [
+            1046459968,
+            1046887443
+          ],
+          [
+            1046887444,
+            1047101181
+          ],
+          [
+            1047101182,
+            1047208050
+          ],
+          [
+            1047208051,
+            1047261484
+          ],
+          [
+            1047261485,
+            1047274843
+          ],
+          [
+            1047274844,
+            1047281522
+          ],
+          [
+            1047281523,
+            1047283192
+          ],
+          [
+            1047283193,
+            1047284027
+          ],
+          [
+            1047284028,
+            1047284236
+          ],
+          [
+            1047284237,
+            1047284289
+          ],
+          [
+            1047284290,
+            1047284302
+          ],
+          [
+            1047284303,
+            1047284306
+          ],
+          [
+            1047284307,
+            1047284308
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        10000000000000000000000000,
+        10000000000000001347736848
+      ],
+      "common_value_interval_inclusive": [
+        49123731968249376894315093184696494464295880645147,
+        49123731968249390371683573184697402661602283001123
+      ]
+    },
+    {
+      "exponent": 26,
+      "base": 100000000000000000000000000,
+      "published_prime_sum": 84227651431208862537105979544170116745778105437780,
+      "base_discriminant_nonsquare": true,
+      "brun_titchmarsh": {
+        "empty_ranks": 347500220,
+        "first_nonempty_tube_radius": 347500221,
+        "first_candidate_rank_at_nonempty_radius": 347500221,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 206410593184153444433767031902852817835412339867070125385872963695998201552888904330578697788010,
+        "threshold_at_empty_radius": 24970661735075365609032782879192709489755354994036193831867412325983003081895892424594972306985
+      },
+      "elementary_even_nonprimes": {
+        "empty_ranks": 347500220,
+        "first_nonempty_tube_radius": 347500221,
+        "first_candidate_rank_at_nonempty_radius": 347500221,
+        "candidate_count_at_nonempty_radius": 1,
+        "minimum_residue_distance_at_empty_radius": 206410593184153444433767031902852817835412339867070125385872963695998201552888904330578697788010,
+        "threshold_at_empty_radius": 122829894503379127568038149289377571019038700526561087720499151147271340964315573269504031103130
+      },
+      "refined_brun_titchmarsh": {
+        "certified_empty_ranks": 1249106511,
+        "unresolved_candidate_rank": 1249106512,
+        "interval_probes": 45,
+        "initial_uniform_prefix": 347500220,
+        "additional_empty_rank_intervals": [
+          [
+            347500221,
+            521250330
+          ],
+          [
+            521250331,
+            695000440
+          ],
+          [
+            695000441,
+            1042500660
+          ],
+          [
+            1042500661,
+            1216250770
+          ],
+          [
+            1216250771,
+            1237969534
+          ],
+          [
+            1237969535,
+            1248828916
+          ],
+          [
+            1248828917,
+            1248998594
+          ],
+          [
+            1248998595,
+            1249083433
+          ],
+          [
+            1249083434,
+            1249104643
+          ],
+          [
+            1249104644,
+            1249105969
+          ],
+          [
+            1249105970,
+            1249106301
+          ],
+          [
+            1249106302,
+            1249106467
+          ],
+          [
+            1249106468,
+            1249106509
+          ],
+          [
+            1249106510,
+            1249106511
+          ]
+        ]
+      },
+      "refined_elementary_even_nonprimes": {
+        "certified_empty_ranks": 347500220,
+        "unresolved_candidate_rank": 347500221,
+        "interval_probes": 30,
+        "initial_uniform_prefix": 347500220,
+        "additional_empty_rank_intervals": []
+      },
+      "refined_elementary_wheel": {
+        "certified_empty_ranks": 1249106511,
+        "unresolved_candidate_rank": 1249106512,
+        "interval_probes": 47,
+        "initial_uniform_prefix": 347500220,
+        "additional_empty_rank_intervals": [
+          [
+            347500221,
+            434375275
+          ],
+          [
+            434375276,
+            521250330
+          ],
+          [
+            521250331,
+            695000440
+          ],
+          [
+            695000441,
+            1042500660
+          ],
+          [
+            1042500661,
+            1216250770
+          ],
+          [
+            1216250771,
+            1237969534
+          ],
+          [
+            1237969535,
+            1248828916
+          ],
+          [
+            1248828917,
+            1248998594
+          ],
+          [
+            1248998595,
+            1249083433
+          ],
+          [
+            1249083434,
+            1249104643
+          ],
+          [
+            1249104644,
+            1249105969
+          ],
+          [
+            1249105970,
+            1249106301
+          ],
+          [
+            1249106302,
+            1249106467
+          ],
+          [
+            1249106468,
+            1249106509
+          ],
+          [
+            1249106510,
+            1249106511
+          ]
+        ]
+      },
+      "physical_interval_inclusive": [
+        100000000000000000000000000,
+        100000000000000001249106511
+      ],
+      "common_value_interval_inclusive": [
+        4915772348568791137462894070455829883254221894562220,
+        4915772348568791262373545170455830663387760430412036
+      ]
+    }
+  ]
+}

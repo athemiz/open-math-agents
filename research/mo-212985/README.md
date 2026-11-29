@@ -346,3 +346,7 @@ Lean verifies the two prime prefixes around the candidate at 3,603,538,956,517,3
 ## A necessary and sufficient residue test at one triangular value
 
 For a genuine nonprime cut and prime cut above a triangular target, two neighboring inequalities and a single congruence modulo the lower cutoff are exactly equivalent to both sums hitting the target. Lean checks the equivalence on the official sets. At actual coincidences the combined tail length h+k and the weighted count 2h+k are strictly increasing. [Lean theorem and exact test](ExactPivotCut.md) · [Ordered labels](PivotCountLevels.md) · [Bounds on the true tail counts](pivot244_tail_count_forms.md).
+
+## Empty blocks inside prescribed short intervals and beyond the continuous frontier
+
+Every sufficiently large interval [X,X+H] with X^(17/30+epsilon) <= H <= X contains a run of order sqrt(H) cutoffs whose nonprime sums stay at least a constant times H/log X from every triangular number. Two exact modular methods also certify distant windows following twelve decimal anchors, including more than a billion physical positions each after 10^25 and 10^26. [Short-interval theorem and finite crossing](EmptyBlocksInShortIntervals.md) · [Twelve decimal windows and source verification](pivot_sieve244_decimal_horizons.md).

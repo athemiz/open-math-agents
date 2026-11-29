@@ -1,0 +1,12 @@
+{
+  "inclusive_lower_cut_range": [
+    1000000000000000,
+    1000000000222411
+  ],
+  "recomputed_initial_prime_sum": "14692398516908006398225702366",
+  "end_prime_sum": "14692398523291006398945054693",
+  "end_nonprime_sum": "485307601699120493625788382973",
+  "primes_after_start": 6383,
+  "nonprimes_after_start": 216028,
+  "triangular_nonprime_hits": []
+}

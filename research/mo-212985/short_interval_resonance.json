@@ -1,0 +1,28 @@
+{
+  "interval": [
+    1000000000000,
+    1100000000000
+  ],
+  "a": 160,
+  "q": 8446,
+  "detuning_constant": 100,
+  "endpoint_denominators": [
+    8439,
+    8454
+  ],
+  "crossing_even_cutoffs": [
+    1024708988372,
+    1024708988374
+  ],
+  "prime_sum_at_anchor": "19340469665813911246522",
+  "relative_rank_interval": [
+    399,
+    449
+  ],
+  "excluded_physical_interval": [
+    1024708988785,
+    1024708988837
+  ],
+  "physical_positions": 53,
+  "minimum_distance_to_a_triangular": 1728606673
+}
