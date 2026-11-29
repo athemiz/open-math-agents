@@ -306,3 +306,7 @@ The Lean kernel now verifies the exact singleton equality through 813,577,626,22
 ## Continuous coverage through 630,386,234,177,496,617,696,922,238
 
 Across 86,513,362,944 additional integer positions, both the block search and the consecutive-prime-gap search found zero triangular nonprime prefixes. Together with the previous overlap this raises the inclusive uniqueness bound to 630,386,234,177,496,617,696,922,238. Four endpoint counts and four endpoint sums verified the join and final value. [Records and reproduction](ContinuousCoverage36100.md) · [Continuous search history](ContinuousCoverage.md).
+
+## The penultimate prime cannot divide a triple overlap
+
+Among triangular nonprime prefixes, the penultimate lower prime divides the value only at 435, which lies strictly between consecutive prime sums. No second triple can have a divisor of the common value or the lower prime sum among the last sixteen lower primes. Large divisors farther down the interval have explicit classifications. A Lean-checked descent for x²−8h²=1 excludes a strip of divisors of the true lower difference when the triangular index is odd. [Proofs, effective estimates and finite checks](legendre235_rank_note.md) · [Independent prime-sum computation by weighted Legendre recurrence](legendre235_note.md).

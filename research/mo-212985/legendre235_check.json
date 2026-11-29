@@ -1,0 +1,72 @@
+{
+  "complete": true,
+  "small_check_through": 256,
+  "method": "decreasing_floor_quotients",
+  "coverage_file": "cobertura_36t.json",
+  "brackets": [
+    {
+      "p": 173297087,
+      "triangular_index": 40338012,
+      "lower_nonprime_cut": 41577291,
+      "lower_target": 813577626225078,
+      "below": 71979822,
+      "above": 101317265,
+      "lower": {
+        "n": 41577291,
+        "prime_count": 2523621,
+        "prime_sum": 50757958012908,
+        "states": 12895,
+        "prime_levels": 836,
+        "updates": 332410
+      },
+      "previous": {
+        "n": 173297086,
+        "prime_count": 9677065,
+        "prime_sum": 813577554245256,
+        "states": 26327,
+        "prime_levels": 1566,
+        "updates": 903713
+      },
+      "current": {
+        "n": 173297087,
+        "prime_count": 9677066,
+        "prime_sum": 813577727542343,
+        "states": 26327,
+        "prime_levels": 1566,
+        "updates": 903713
+      }
+    },
+    {
+      "p": 245648639,
+      "triangular_index": 56646153,
+      "lower_nonprime_cut": 58350828,
+      "lower_target": 1604393353172781,
+      "below": 103659096,
+      "above": 141989543,
+      "lower": {
+        "n": 58350828,
+        "prime_count": 3469970,
+        "prime_sum": 98016240145425,
+        "states": 15276,
+        "prime_levels": 968,
+        "updates": 421382
+      },
+      "previous": {
+        "n": 245648638,
+        "prime_count": 13454250,
+        "prime_sum": 1604393249513685,
+        "states": 31345,
+        "prime_levels": 1829,
+        "updates": 1153511
+      },
+      "current": {
+        "n": 245648639,
+        "prime_count": 13454251,
+        "prime_sum": 1604393495162324,
+        "states": 31345,
+        "prime_levels": 1829,
+        "updates": 1153511
+      }
+    }
+  ]
+}
