@@ -506,3 +506,7 @@ At a triple write t for the triangular rank, i and j for the prime and nonprime 
 ## A gap after removing the common factor of all three ranks
 
 Put d = 2t + 1 − 2j and g = gcd(i,j,d), where t, i and j count the triangular, prime and nonprime terms. At 28, jd − i² vanishes. Every possible second common value must have jd − i² ≥ 513g², i/g ≥ 88 and j/g ≥ 487. The proof covers all heights and all primitive numerators, using exact interval arithmetic and unconditional bounds for the Chebyshev function. [Proof, data and replay](conjectura-nov29/ranks/PrimitiveDeterminant.md) · [Lean algebra](conjectura-nov29/ranks/PrimitiveDeterminant.lean).
+
+## A power saving for repeated primitive ranks and four exact denominator exclusions
+
+At fixed positive primitive numerator k, the number of triples through last nonprime cutoff X is O_k(Y^(39/40) (log Y)^(1/40)), with Y = log log X. Integer differences and a quantitative estimate for exponential expressions exclude additive cubes of four steps in the primitive determinants. Independent summatory calculations also show that 28 is unique when the reduced denominator of (2t+1)/j is at most 33. A separate result realizes prescribed pairs of modular overshoots with the prime cutoff canonical for both masses. [Proof of the counting estimate](conjectura-nov29/ranks/PrimitivePatterns.md) · [Four exact crossings](conjectura-nov29/ranks/LowerRankBrackets.md) · [Modular overshoots](conjectura-nov29/contagem/TwoCanonicalOvershoots.md).
