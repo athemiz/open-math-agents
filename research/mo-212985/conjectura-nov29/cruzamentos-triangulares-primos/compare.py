@@ -7,18 +7,15 @@ import json
 from math import log
 from pathlib import Path
 
-from verify import FRONTIER, HERE, WORK, ceiling, save, tool_value, triangle
+from verify import FRONTIER, HERE, WORK, ceiling, previous_endpoint, save, tool_value, triangle
 
 
 def check_certificate(cert, prior):
     assert cert["complete"]
-    bracket = prior["prime_prefix_bracket"]
-    mass = int(bracket["preceding_sum"])
-    rank = bracket["direct_prime_counts"]["--gourdon"][0]
-    cursor = bracket["terminal_prime"] - 1
+    cursor, mass, rank, expected_first = previous_endpoint(prior)
     assert (cert["interval"][0], cert["start_sum"], cert["start_rank"]) == (cursor, mass, rank)
-    assert cert["certified_segments"][0]["filtered"]["first"] == cursor + 1
-    assert mass + cursor == int(prior["inclusive_value_bound"])
+    if expected_first is not None:
+        assert cert["certified_segments"][0]["filtered"]["first"] == expected_first
     candidates = fallbacks = 0
     hits = []
     for row in cert["certified_segments"]:
@@ -87,6 +84,7 @@ def lower_bracket(t, lower_sum):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--certificate", type=Path, default=HERE / "upper-frontier.json")
+    parser.add_argument("--previous", type=Path, default=FRONTIER)
     parser.add_argument("--primesum", type=Path, default=WORK / "primesum-1.8" / "primesum.exe")
     parser.add_argument("--primecount", type=Path, default=WORK / "primecount-9.1" / "primecount.exe")
     anchor_options = parser.add_mutually_exclusive_group()
@@ -114,7 +112,7 @@ def main():
 
     if not args.rank_anchor_only:
         cert = json.loads(args.certificate.read_text(encoding="utf-8"))
-        prior = json.loads(FRONTIER.read_text(encoding="utf-8-sig"))
+        prior = json.loads(args.previous.read_text(encoding="utf-8-sig"))
         final = check_certificate(cert, prior)
         checked["last_prime"] = final["last"]
         checked["upper_sum"] = final["sum"]

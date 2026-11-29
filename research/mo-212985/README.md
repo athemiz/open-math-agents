@@ -624,3 +624,7 @@ For every positive triple, the product Q=P(B)C(p)/G⁴ has at least three distin
 ## Growth after removing the two largest prime powers
 
 For any hypothetical sequence of coincidences at increasing heights, remove the two largest full prime powers from the primitive product Q at each coincidence. The remaining cofactor tends to infinity, with an effective lower bound in terms of the ratio of the two lower factors. When the centered indices have gcd one, a stronger bound follows directly from the prime sum estimates. [Proof and quantitative bounds](conjectura-nov29/suporte-dos-cortes/MovingPrimeFactors.md).
+
+## Continuous upper scan beyond 267 trillion
+
+28 is the unique common value through 1,092,867,394,239,123,834,007,000,235 inclusive. Two exact scans compared 60,211,948,344 additional prime prefixes with triangular numbers. An independent final segment reproduced the terminal sum. In the first twenty million positions, counts and prime sums at seven endpoints suffice to rule out every candidate. [New continuous bound](conjectura-nov29/cruzamentos-triangulares-primos/Range267.md) · [Endpoint method](conjectura-nov29/blocos-por-cordas/CertificadosDeCordas.md).

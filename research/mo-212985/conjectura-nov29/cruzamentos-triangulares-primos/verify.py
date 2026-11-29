@@ -57,6 +57,23 @@ def anchor(args, n, two_methods=False):
     return mass, rank
 
 
+def previous_endpoint(certificate):
+    """Accept either the lower frontier's prime bracket or a complete upper scan."""
+    if "prime_prefix_bracket" in certificate:
+        bracket = certificate["prime_prefix_bracket"]
+        first = bracket["terminal_prime"]
+        mass = int(bracket["preceding_sum"])
+        assert mass + first - 1 == int(certificate["inclusive_value_bound"])
+        return first - 1, mass, bracket["direct_prime_counts"]["--gourdon"][0], first
+    assert certificate["complete"] is True
+    last_segment = certificate["certified_segments"][-1]
+    assert last_segment["interval"][1] == certificate["interval"][1]
+    out = last_segment["filtered"]
+    assert out["sum"] == certificate["end_sum"] == triangle(out["t"]) - out["slack"]
+    assert last_segment["start_rank"] + out["primes"] == certificate["end_rank"]
+    return certificate["interval"][1], certificate["end_sum"], certificate["end_rank"], None
+
+
 def scan(native, lo, hi, start_sum, rank, use_filter):
     storage = (Hit * 128)()
     result = Result()
@@ -140,6 +157,7 @@ def main():
     parser.add_argument("--primesum", type=Path, default=WORK / "primesum-1.8" / "primesum.exe")
     parser.add_argument("--primecount", type=Path, default=WORK / "primecount-9.1" / "primecount.exe")
     parser.add_argument("--controls", action="store_true")
+    parser.add_argument("--previous", type=Path, default=FRONTIER)
     parser.add_argument("--output", type=Path)
     parser.add_argument("--end", type=int)
     parser.add_argument("--step", type=int, default=50_000_000_000)
@@ -159,16 +177,12 @@ def main():
         print(json.dumps(checked, indent=2))
         return
 
-    preceding = json.loads(FRONTIER.read_text(encoding="utf-8-sig"))
-    bracket = preceding["prime_prefix_bracket"]
-    lo = bracket["terminal_prime"] - 1
+    preceding = json.loads(args.previous.read_text(encoding="utf-8-sig"))
+    lo, mass, rank, expected_first = previous_endpoint(preceding)
     if not args.end or args.end <= lo or args.step <= 0 or args.workers <= 0:
         parser.error("pass an end index above the previous frontier and positive step and workers")
-    assert int(bracket["preceding_sum"]) + bracket["terminal_prime"] - 1 == int(
-        preceding["inclusive_value_bound"]
-    )
     intervals = [(x, min(x + args.step, args.end)) for x in range(lo, args.end, args.step)]
-    prior_anchor = int(bracket["preceding_sum"]), bracket["direct_prime_counts"]["--gourdon"][0]
+    prior_anchor = mass, rank
 
     def run(interval):
         left, right = interval
@@ -194,7 +208,8 @@ def main():
                     save(args.output, dict(complete=False, certified_segments=joined))
             high_sum, high_rank = endpoint.result()
     assert (mass, rank) == (high_sum, high_rank)
-    assert joined[0]["filtered"]["first"] == bracket["terminal_prime"]
+    if expected_first is not None:
+        assert joined[0]["filtered"]["first"] == expected_first
     combined = dict(
         complete=True,
         interval=[lo, args.end],
