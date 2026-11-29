@@ -386,3 +386,7 @@ The lower certificate classifies all integer cutoffs from 100,000,000 through 30
 ## Translation-averaged coincidences and the estimate needed at zero shift
 
 The predicted density follows for an average over shifts of the two complementary prime masses. For the unshifted sequences a signed correlation with auxiliary primes below the square-root scale counts exact intersections up to controlled error. A uniform bound strictly below one would give eventual absence; proving that bound and obtaining an effective threshold remain open. [Translation average](DensityHeuristicAtExactPrimePrefixes.md) · [Two-form criterion and finite controls](TwoFormsAtSquareRootModuli.md).
+
+## A power saving away from the nearly tangent configurations
+
+For each fixed K > 0, the number of exact intersections in an upper-prime octave outside the specified nearly tangent configurations is O_K(X^(2/3 − 0.00001)). The estimates for the remaining configurations still allow an isolated intersection at arbitrarily large height. The proof also gives an example of a smooth cumulative sum satisfying the available first-derivative estimates while its tangent expression vanishes on a long interval. [Argument and remaining case](SmallNormalTangencyAtThreeWayHits.md).
