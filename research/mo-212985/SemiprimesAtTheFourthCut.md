@@ -1,6 +1,6 @@
 # The semiprime correction at the fourth candidate
 
-The triangular number $T(296651209)=44000970048906445$ also occurs among the nonprime prefixes. Exact prime-summation programs place it between the prime sums at the integer cutoffs 1343338848 and 1343338849. This package certifies one of the two integer calculations needed to establish that bracket in Lean.
+The triangular number $T(296651209)=44000970048906445$ also occurs among the nonprime prefixes. It is their fourth coincidence above $10^{14}$. Exact prime-summation programs place it between the prime sums at the integer cutoffs 1343338848 and 1343338849. This package certifies one of the two integer calculations needed to establish that bracket in Lean.
 
 At $n=1343338849$, sieve by every prime through $r=1103$, retaining the primes themselves. Since $n<(r+1)^3$, each composite that survives is a product of exactly two primes. Writing the smaller factor first counts a square once and counts each product of unequal primes once. The total weight of these composites is
 

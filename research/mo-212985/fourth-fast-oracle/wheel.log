@@ -1,0 +1,3 @@
+'OMA.S_mo_212985.RoughRecursion.fastWheel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.RoughRecursion.evalFastWheel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+FastRoughWheel elapsed 00:01:09.5987321 exit 0

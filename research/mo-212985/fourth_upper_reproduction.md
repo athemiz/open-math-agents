@@ -1,6 +1,6 @@
 # Certificado superior do quarto encontro inferior
 
-Seja `P(n)` a soma dos primos até o corte inteiro `n`. O quarto encontro inferior tem valor `Y = 44.000.970.048.906.445`, triangular de índice 296.651.209. A exclusão de `Y` de `primeSums` usa estes cortes adjacentes.
+Seja `P(n)` a soma dos primos até o corte inteiro `n`. O quarto encontro entre triangulares e somas de não primos acima de 10¹⁴ tem valor `Y = 44.000.970.048.906.445`, triangular de índice 296.651.209. A exclusão de `Y` de `primeSums` usa estes cortes adjacentes.
 
 | Corte | `P(n)` |
 | ---: | ---: |

@@ -374,3 +374,7 @@ Every sufficiently large interval [X,8X] contains a consecutive run of order X^(
 ## The semiprime correction and checked prefix tables at the fourth candidate
 
 At cutoff 1,343,338,849, Lean proves the exact semiprime correction 28,397,779,524,081,127. The larger certified prime-prefix lookup covers 0 through 1,216,847 and the dense lookup covers 0 through 36,863. The endpoint theorem takes the remaining full sifted sum as an explicit hypothesis. [Proof, values and reproduction](SemiprimesAtTheFourthCut.md).
+
+## A kernel-checked prime-prefix jump over 44,000,970,048,906,445
+
+Lean certifies the sifted sum 72,398,750,852,640,833 and therefore the exact prime sums immediately below and above the fourth triangular nonprime prefix beyond 10^14. A separate import checks the exclusion in the original prime-prefix set. [Proof and reproducible computation](CubeRootSieveAtTheFourthEndpoint.md).
