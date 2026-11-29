@@ -1,0 +1,42 @@
+{
+  "catalog_rows": 21,
+  "witness_count": 19,
+  "minimum_fixed_radius": 52,
+  "immediate_witness_count": 17,
+  "prime_modulus_count": 19,
+  "DR_neighbor_calls": 194,
+  "LMO_neighbor_calls": 3,
+  "controls": [
+    {
+      "target": 1,
+      "reason": "no divisor greater than one"
+    },
+    {
+      "target": 28,
+      "reason": "genuine hit",
+      "previous_prime": 7,
+      "P_previous_DR": "17"
+    }
+  ],
+  "witnesses": [
+    {"B":34,"t":29,"p":59,"tested_neighbors":2,"lag":-1,"q":53,"factor_side":1,"modulus":3,"base_prime":3,"interval_modulus":2,"interval_sum":"59","P_q_DR":"381"},
+    {"B":160,"t":143,"p":347,"tested_neighbors":2,"lag":-1,"q":337,"factor_side":1,"modulus":3,"base_prime":3,"interval_modulus":2,"interval_sum":"347","P_q_DR":"10191"},
+    {"B":989,"t":911,"p":2467,"tested_neighbors":2,"lag":1,"q":2473,"factor_side":1,"modulus":3,"base_prime":3,"interval_modulus":1,"interval_sum":"2473","P_q_DR":"418335"},
+    {"B":1575,"t":1457,"p":4091,"tested_neighbors":2,"lag":-1,"q":4079,"factor_side":1,"modulus":3,"base_prime":3,"interval_modulus":2,"interval_sum":"4091","P_q_DR":"1061907"},
+    {"B":2923,"t":2721,"p":7937,"tested_neighbors":56,"lag":28,"q":8221,"factor_side":1,"modulus":1361,"base_prime":1361,"interval_modulus":654,"interval_sum":"226580","P_q_DR":"3933290"},
+    {"B":30808,"t":29210,"p":96731,"tested_neighbors":2,"lag":1,"q":96737,"factor_side":1,"modulus":13,"base_prime":13,"interval_modulus":4,"interval_sum":"96737","P_q_DR":"426749804"},
+    {"B":41653,"t":39547,"p":132911,"tested_neighbors":2,"lag":-1,"q":132893,"factor_side":1,"modulus":2,"base_prime":2,"interval_modulus":1,"interval_sum":"132911","P_q_DR":"781924280"},
+    {"B":472830,"t":453621,"p":1686749,"tested_neighbors":2,"lag":-1,"q":1686743,"factor_side":0,"modulus":3,"base_prime":3,"interval_modulus":2,"interval_sum":"1686749","P_q_DR":"102886143714"},
+    {"B":1877617,"t":1808976,"p":7065041,"tested_neighbors":2,"lag":-1,"q":7065031,"factor_side":0,"modulus":2,"base_prime":2,"interval_modulus":1,"interval_sum":"7065041","P_q_DR":"1636196894284"},
+    {"B":2432340,"t":2345107,"p":9239887,"tested_neighbors":104,"lag":52,"q":9240769,"factor_side":0,"modulus":461,"base_prime":461,"interval_modulus":363,"interval_sum":"480497436","P_q_DR":"2750246412038"},
+    {"B":11504355,"t":11133026,"p":46077943,"tested_neighbors":2,"lag":1,"q":46077961,"factor_side":1,"modulus":3,"base_prime":3,"interval_modulus":1,"interval_sum":"46077961","P_q_DR":"61972185786249"},
+    {"B":41577291,"t":40338012,"p":173297087,"tested_neighbors":2,"lag":-1,"q":173297077,"factor_side":0,"modulus":2,"base_prime":2,"interval_modulus":1,"interval_sum":"173297087","P_q_DR":"813577554245256"},
+    {"B":58350828,"t":56646153,"p":245648639,"tested_neighbors":2,"lag":-1,"q":245648617,"factor_side":0,"modulus":3,"base_prime":3,"interval_modulus":2,"interval_sum":"245648639","P_q_DR":"1604393249513685"},
+    {"B":87388600,"t":84894510,"p":372208231,"tested_neighbors":2,"lag":-1,"q":372208229,"factor_side":0,"modulus":5,"base_prime":5,"interval_modulus":1,"interval_sum":"372208231","P_q_DR":"3603538803839620"},
+    {"B":304770375,"t":296651209,"p":1343338849,"tested_neighbors":2,"lag":1,"q":1343338879,"factor_side":1,"modulus":5,"base_prime":5,"interval_modulus":4,"interval_sum":"1343338879","P_q_DR":"44000972671898585"},
+    {"B":419791181,"t":408795555,"p":1865955979,"tested_neighbors":2,"lag":-1,"q":1865955947,"factor_side":1,"modulus":2,"base_prime":2,"interval_modulus":1,"interval_sum":"1865955979","P_q_DR":"83556901515416546"},
+    {"B":663430730,"t":646460121,"p":2983842709,"tested_neighbors":2,"lag":-1,"q":2983842671,"factor_side":0,"modulus":3,"base_prime":3,"interval_modulus":1,"interval_sum":"2983842709","P_q_DR":"208955342350217937","P_q_LMO":"208955342350217937"},
+    {"B":17009850813,"t":16636712240,"p":82559408543,"tested_neighbors":2,"lag":1,"q":82559408641,"factor_side":0,"modulus":5,"base_prime":5,"interval_modulus":1,"interval_sum":"82559408641","P_q_DR":"138390097200059280485","P_q_LMO":"138390097200059280485"},
+    {"B":19124668901030,"t":18804014192964,"p":106016100865679,"tested_neighbors":2,"lag":-1,"q":106016100865673,"factor_side":0,"modulus":3,"base_prime":3,"interval_modulus":2,"interval_sum":"106016100865679","P_q_DR":"176795474884537929000645927","P_q_LMO":"176795474884537929000645927"}
+  ]
+}
