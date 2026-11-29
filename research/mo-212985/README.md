@@ -270,3 +270,7 @@ A further 393,972 prime prefixes extend the formal uniqueness interval by 24.18%
 ## Triangular nonprime sums between two full coincidences
 
 Two sufficiently large coincidences with a repeated or decreasing intervening prime count must be consecutive among all triangular nonprime sums. The proof gives a two-sided prime-density condition for three nearby triangular nonprime sums. [Theorems and finite determinant test](PrimeCountsBetweenUnrestrictedHits.md) · [58,020 exact interior checks](LowerChordControls.md) · [A companion restriction on upper prime prefixes](SlidingPrimeIntervalAtFixedCount.md).
+
+## The prime mean and large divisors at one prospective coincidence
+
+The interval mean exceeds the upper median by rank and lies below the midpoint of the two endpoint primes. At most one endpoint prime divides the product of the interval sum and its total midpoint deficit. If distinct primes in the block divide these two integers, the reduced denominator of the mean determines exactly which divisors of the prime count yield a representation of a multiple of the endpoint sum. [Effective bounds and reflections](MediaNoIntervaloPrimo.md) · [Rigidity theorem and controls](RigidezDaRepresentacaoDaMedia.md).

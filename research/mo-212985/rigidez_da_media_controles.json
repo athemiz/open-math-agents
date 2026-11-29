@@ -1,0 +1,382 @@
+{
+  "limit": 100000,
+  "distinct_factor_pairs": 113,
+  "selected": {
+    "gcd_bound_beyond_plain_bound": {
+      "B": 395,
+      "p": 911,
+      "r": 397,
+      "Y": 64615,
+      "U": 13490,
+      "C_B": 64720,
+      "m": 79,
+      "S": 51125,
+      "M": 654,
+      "K": 541,
+      "A": 51125,
+      "d": 79,
+      "k": 541,
+      "X": 30281,
+      "Z": 1082,
+      "floor_mean": 647,
+      "mean_remainder": 12,
+      "hypotheses": true,
+      "S_mod_p": 109,
+      "S_mod_r": 309,
+      "K_mod_p": 541,
+      "K_mod_r": 144,
+      "endpoint_gcd": 1,
+      "a": 541,
+      "b": 409,
+      "N": 1308,
+      "last_plain": 2,
+      "search_cap": 250,
+      "first_representation": {
+        "l": 23,
+        "target": 30084,
+        "denominator_divides": false,
+        "plain_bound": false,
+        "gcd_bound": false,
+        "representations": [
+          [
+            18,
+            42
+          ]
+        ],
+        "signed_multiples": [
+          -8
+        ]
+      },
+      "first_denominator_representation": {
+        "l": 79,
+        "target": 103332,
+        "denominator_divides": true,
+        "plain_bound": false,
+        "gcd_bound": true,
+        "representations": [
+          [
+            250,
+            2
+          ]
+        ],
+        "signed_multiples": [
+          0
+        ]
+      },
+      "first_off_denominator_representation": {
+        "l": 23,
+        "target": 30084,
+        "denominator_divides": false,
+        "plain_bound": false,
+        "gcd_bound": false,
+        "representations": [
+          [
+            18,
+            42
+          ]
+        ],
+        "signed_multiples": [
+          -8
+        ]
+      },
+      "gcd_range_gain": {
+        "l": 79,
+        "target": 103332,
+        "denominator_divides": true,
+        "plain_bound": false,
+        "gcd_bound": true,
+        "representations": [
+          [
+            250,
+            2
+          ]
+        ],
+        "signed_multiples": [
+          0
+        ]
+      }
+    },
+    "off_denominator_precedes_first_denominator": {
+      "B": 395,
+      "p": 911,
+      "r": 397,
+      "Y": 64615,
+      "U": 13490,
+      "C_B": 64720,
+      "m": 79,
+      "S": 51125,
+      "M": 654,
+      "K": 541,
+      "A": 51125,
+      "d": 79,
+      "k": 541,
+      "X": 30281,
+      "Z": 1082,
+      "floor_mean": 647,
+      "mean_remainder": 12,
+      "hypotheses": true,
+      "S_mod_p": 109,
+      "S_mod_r": 309,
+      "K_mod_p": 541,
+      "K_mod_r": 144,
+      "endpoint_gcd": 1,
+      "a": 541,
+      "b": 409,
+      "N": 1308,
+      "last_plain": 2,
+      "search_cap": 250,
+      "first_representation": {
+        "l": 23,
+        "target": 30084,
+        "denominator_divides": false,
+        "plain_bound": false,
+        "gcd_bound": false,
+        "representations": [
+          [
+            18,
+            42
+          ]
+        ],
+        "signed_multiples": [
+          -8
+        ]
+      },
+      "first_denominator_representation": {
+        "l": 79,
+        "target": 103332,
+        "denominator_divides": true,
+        "plain_bound": false,
+        "gcd_bound": true,
+        "representations": [
+          [
+            250,
+            2
+          ]
+        ],
+        "signed_multiples": [
+          0
+        ]
+      },
+      "first_off_denominator_representation": {
+        "l": 23,
+        "target": 30084,
+        "denominator_divides": false,
+        "plain_bound": false,
+        "gcd_bound": false,
+        "representations": [
+          [
+            18,
+            42
+          ]
+        ],
+        "signed_multiples": [
+          -8
+        ]
+      },
+      "gcd_range_gain": {
+        "l": 79,
+        "target": 103332,
+        "denominator_divides": true,
+        "plain_bound": false,
+        "gcd_bound": true,
+        "representations": [
+          [
+            250,
+            2
+          ]
+        ],
+        "signed_multiples": [
+          0
+        ]
+      }
+    },
+    "any_real_pair_with_outside_counterexample": {
+      "B": 395,
+      "p": 911,
+      "r": 397,
+      "Y": 64615,
+      "U": 13490,
+      "C_B": 64720,
+      "m": 79,
+      "S": 51125,
+      "M": 654,
+      "K": 541,
+      "A": 51125,
+      "d": 79,
+      "k": 541,
+      "X": 30281,
+      "Z": 1082,
+      "floor_mean": 647,
+      "mean_remainder": 12,
+      "hypotheses": true,
+      "S_mod_p": 109,
+      "S_mod_r": 309,
+      "K_mod_p": 541,
+      "K_mod_r": 144,
+      "endpoint_gcd": 1,
+      "a": 541,
+      "b": 409,
+      "N": 1308,
+      "last_plain": 2,
+      "search_cap": 250,
+      "first_representation": {
+        "l": 23,
+        "target": 30084,
+        "denominator_divides": false,
+        "plain_bound": false,
+        "gcd_bound": false,
+        "representations": [
+          [
+            18,
+            42
+          ]
+        ],
+        "signed_multiples": [
+          -8
+        ]
+      },
+      "first_denominator_representation": {
+        "l": 79,
+        "target": 103332,
+        "denominator_divides": true,
+        "plain_bound": false,
+        "gcd_bound": true,
+        "representations": [
+          [
+            250,
+            2
+          ]
+        ],
+        "signed_multiples": [
+          0
+        ]
+      },
+      "first_off_denominator_representation": {
+        "l": 23,
+        "target": 30084,
+        "denominator_divides": false,
+        "plain_bound": false,
+        "gcd_bound": false,
+        "representations": [
+          [
+            18,
+            42
+          ]
+        ],
+        "signed_multiples": [
+          -8
+        ]
+      },
+      "gcd_range_gain": {
+        "l": 79,
+        "target": 103332,
+        "denominator_divides": true,
+        "plain_bound": false,
+        "gcd_bound": true,
+        "representations": [
+          [
+            250,
+            2
+          ]
+        ],
+        "signed_multiples": [
+          0
+        ]
+      }
+    },
+    "first_denominator_inside_plain_bound": {
+      "B": 5629,
+      "p": 15959,
+      "r": 5639,
+      "Y": 13921570,
+      "U": 1919826,
+      "C_B": 13925809,
+      "m": 1120,
+      "S": 12001744,
+      "M": 10799,
+      "K": 93136,
+      "A": 750109,
+      "d": 70,
+      "k": 5821,
+      "X": 383088,
+      "Z": 11642,
+      "floor_mean": 10715,
+      "mean_remainder": 944,
+      "hypotheses": true,
+      "S_mod_p": 576,
+      "S_mod_r": 1952,
+      "K_mod_p": 13341,
+      "K_mod_r": 2912,
+      "endpoint_gcd": 1,
+      "a": 5821,
+      "b": 14153,
+      "N": 21598,
+      "last_plain": 54,
+      "search_cap": 3851,
+      "first_representation": {
+        "l": 35,
+        "target": 755930,
+        "denominator_divides": true,
+        "plain_bound": true,
+        "gcd_bound": true,
+        "representations": [
+          [
+            53,
+            1
+          ]
+        ],
+        "signed_multiples": [
+          0
+        ]
+      },
+      "first_denominator_representation": {
+        "l": 35,
+        "target": 755930,
+        "denominator_divides": true,
+        "plain_bound": true,
+        "gcd_bound": true,
+        "representations": [
+          [
+            53,
+            1
+          ]
+        ],
+        "signed_multiples": [
+          0
+        ]
+      },
+      "first_off_denominator_representation": {
+        "l": 127,
+        "target": 2742946,
+        "denominator_divides": false,
+        "plain_bound": false,
+        "gcd_bound": false,
+        "representations": [
+          [
+            26,
+            408
+          ]
+        ],
+        "signed_multiples": [
+          -2
+        ]
+      },
+      "gcd_range_gain": {
+        "l": 70,
+        "target": 1511860,
+        "denominator_divides": true,
+        "plain_bound": false,
+        "gcd_bound": true,
+        "representations": [
+          [
+            106,
+            2
+          ]
+        ],
+        "signed_multiples": [
+          0
+        ]
+      }
+    }
+  }
+}
