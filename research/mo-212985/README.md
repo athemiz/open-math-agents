@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 210,306,232,365,867,099**. Exhaustive computations extend the inclusive bound to **1,023,828,416,264,468,708,305,655,810**. The unrestricted uniqueness conjecture remains open. [Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Latest computational certificate](conjectura-nov29/novo-fronte/README.md) · [Counting bound for the three sums](conjectura-nov29/contagem/ExactCountParameters.md).
+Lean proves that **28 is the only common value through 210,306,232,365,867,099**. It also proves uniqueness at every height when there are at most three times as many nonprime terms as prime terms. Exhaustive computations extend the inclusive bound for arbitrary ranks to **1,023,828,416,264,468,708,305,655,810**. The unrestricted conjecture remains open. [Unbounded three-to-one theorem](conjectura-nov29/ranks/ThreeToOne.md) · [Finite Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Latest computational certificate](conjectura-nov29/novo-fronte/README.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -514,3 +514,7 @@ At fixed positive primitive numerator k, the number of triples through last nonp
 ## Half a trillion consecutive positions beyond the previous frontier
 
 Two exact triangularity checks agree on the next 500,000,000,000 positions. Both use libprimesieve and find no triangular nonprime prefix. Direct Deléglise–Rivat and Lagarias–Miller–Odlyzko sums confirm the two ends of the range and the consecutive prime prefix sums used to extend the inclusive bound. The ranks also imply that any second common value must have over 5.52981492 times as many nonprime as prime summands. [Certificate, endpoints and replay](conjectura-nov29/novo-fronte/README.md).
+
+## Unbounded three-to-one uniqueness in the official sums
+
+Lean proves an explicit maximum common value for any prescribed integer upper bound on the ratio of nonprime to prime ranks. At a ratio of at most three, only 28 is triangular. Two independent prime/nonprime scans find the other overlapping sums in this rank range at 5, 71,208 and 74,139. Monotonicity extends the complete pairwise table to ratios through 327155751/76098848. [Formal theorem and derivation](conjectura-nov29/ranks/ThreeToOne.md) · [Independent scans and table](conjectura-nov29/encontros-3-para-1/README.md).

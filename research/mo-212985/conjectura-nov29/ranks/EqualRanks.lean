@@ -6,19 +6,19 @@ namespace OMA.S_mo_212985.EqualRanks
 
 open scoped BigOperators
 
-private def positiveNonprime (n : ℕ) : Prop := 0 < n ∧ ¬ n.Prime
+def positiveNonprime (n : ℕ) : Prop := 0 < n ∧ ¬ n.Prime
 
 private instance : DecidablePred positiveNonprime :=
   fun n => inferInstanceAs (Decidable (0 < n ∧ ¬ n.Prime))
 
-private theorem primes_infinite : (Set.ofPred Nat.Prime).Infinite :=
+theorem primes_infinite : (Set.ofPred Nat.Prime).Infinite :=
   Set.infinite_of_not_bddAbove Nat.not_bddAbove_setOfPred_prime
 
 private theorem nonprime_even (n : ℕ) (hn : 2 ≤ n) : positiveNonprime (2 * n) := by
   refine ⟨by omega, fun hp => ?_⟩
   rcases hp.eq_two_or_odd with h | h <;> omega
 
-private theorem nonprimes_infinite : (Set.ofPred positiveNonprime).Infinite := by
+theorem nonprimes_infinite : (Set.ofPred positiveNonprime).Infinite := by
   apply Set.infinite_of_not_bddAbove
   rw [not_bddAbove_iff]
   intro n
@@ -38,7 +38,7 @@ private theorem evenBound_strictMono : StrictMono evenBound := by
   intro n
   cases n <;> simp only [evenBound] <;> omega
 
-private theorem nth_nonprime_bound (n : ℕ) : Nat.nth positiveNonprime n ≤ 2 * (n + 1) := by
+theorem nth_nonprime_bound (n : ℕ) : Nat.nth positiveNonprime n ≤ 2 * (n + 1) := by
   have bound : Nat.nth positiveNonprime n ≤ evenBound n :=
     Nat.nth_le_of_strictMonoOn_of_mapsTo (p := positiveNonprime) evenBound
       (fun k _ => evenBound_nonprime k) (evenBound_strictMono.strictMonoOn _)
@@ -118,7 +118,7 @@ private theorem rank_sum_strict (n : ℕ) (hn : 6 ≤ n) :
     rw [Finset.sum_range_succ, Finset.sum_range_succ]
     exact add_lt_add_of_le_of_lt hh hlt
 
-private theorem nonprime_sum_mono : Monotone nonprimeRankSum := by
+theorem nonprime_sum_mono : Monotone nonprimeRankSum := by
   apply monotone_nat_of_le_succ
   intro n
   simp only [nonprimeRankSum, Finset.sum_range_succ, le_add_iff_nonneg_right]
@@ -207,10 +207,10 @@ private theorem nth_prefix_sum_card (q : ℕ → Prop) [DecidablePred q]
   exact ⟨by rw [Finset.card_image_of_injective _ hi, Finset.card_range],
     Finset.sum_image (fun _ _ _ _ h => hi h)⟩
 
-private noncomputable def primeTerms (p : ℤ) := (Finset.Icc 2 p).filter (fun z => z.toNat.Prime)
-private noncomputable def nonprimeTerms (b : ℤ) := (Finset.Icc 1 b).filter (fun z => ¬ z.toNat.Prime)
+noncomputable def primeTerms (p : ℤ) := (Finset.Icc 2 p).filter (fun z => z.toNat.Prime)
+noncomputable def nonprimeTerms (b : ℤ) := (Finset.Icc 1 b).filter (fun z => ¬ z.toNat.Prime)
 
-private theorem primeTerms_rank (p : ℤ) (hp : p.toNat.Prime) :
+theorem primeTerms_rank (p : ℤ) (hp : p.toNat.Prime) :
     ∃ n : ℕ, 0 < n ∧ (primeTerms p).card = n ∧ (∑ z ∈ primeTerms p, z) = primeRankSum n := by
   have hpos : 0 ≤ p := by
     have := hp.two_le
@@ -225,7 +225,7 @@ private theorem primeTerms_rank (p : ℤ) (hp : p.toNat.Prime) :
   rw [hcast] at hi
   exact ⟨_, by omega, hi⟩
 
-private theorem nonprimeTerms_rank (b : ℤ) (hb : ¬ b.toNat.Prime) (hpos : 0 < b) :
+theorem nonprimeTerms_rank (b : ℤ) (hb : ¬ b.toNat.Prime) (hpos : 0 < b) :
     ∃ n : ℕ, 0 < n ∧ (nonprimeTerms b).card = n ∧
       (∑ z ∈ nonprimeTerms b, z) = nonprimeRankSum n := by
   have hm : positiveNonprime b.toNat := ⟨by omega, hb⟩
