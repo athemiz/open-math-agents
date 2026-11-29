@@ -1,0 +1,24 @@
+{
+  "J_inclusive": 67108864,
+  "counts": [
+    {
+      "h": 1,
+      "lower_factors": 16777187,
+      "lower_sparse": 7810110,
+      "upper_power_choices": 77227848,
+      "upper_geometry": 150500488,
+      "F_bounds": 120,
+      "supported_directions": 0
+    },
+    {
+      "h": 2,
+      "lower_factors": 33554316,
+      "lower_sparse": 15149040,
+      "upper_power_choices": 140145229,
+      "upper_geometry": 272761002,
+      "F_bounds": 344,
+      "supported_directions": 0
+    }
+  ],
+  "survivors": []
+}

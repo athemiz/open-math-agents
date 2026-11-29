@@ -1,0 +1,9 @@
+{
+  "J_min": 16777216,
+  "counts": {
+    "upper_choices": 58740,
+    "integer_shapes": 659539,
+    "log_trials": 32322
+  },
+  "survivors": []
+}

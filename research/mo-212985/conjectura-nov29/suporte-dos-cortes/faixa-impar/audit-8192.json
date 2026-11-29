@@ -1,0 +1,16 @@
+{
+  "J_inclusive": 8192,
+  "counts": [
+    {
+      "h": 1,
+      "lower_sparse": 1616,
+      "direct_F_and_parity": 156819
+    },
+    {
+      "h": 2,
+      "lower_sparse": 3019,
+      "direct_F_and_parity": 386796
+    }
+  ],
+  "survivors": []
+}
