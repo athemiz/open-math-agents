@@ -1,0 +1,9 @@
+'OMA.S_mo_212985.FourBlocks.mean_difference_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.FourBlocks.mean_difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.FourBlocks.block_geometry' depends on axioms: [propext, Quot.sound]
+'OMA.S_mo_212985.FourBlocks.integer_mean_difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.FourBlocks.mean_gap_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.FourBlocks.four_blocks_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.FourBlocks.slope_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.FourBlocks.slopes_eq_if_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean work/FourBlocksAtAPrimeGap.lean elapsed 00:00:47.7612890 exit 0

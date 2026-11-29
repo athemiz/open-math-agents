@@ -358,3 +358,7 @@ Five exact local prime enumerations and a second factor test exclude triangular 
 ## Prime-prefix windows and adjacent divisors at a possible triple
 
 A Lean certificate excludes triangular prime sums throughout twelve separate windows from the stated decimal prime-sum anchors. The largest covers 484,984,500 physical cutoffs, including 10^26. For unrestricted hypothetical triples, the two consecutive lower endpoints impose an explicit quadratic-residue condition involving the last prime and the preceding interval sum. Genuine false candidates show what the local test leaves open. [Formal windows](upper248_note.md) · [Adjacent divisors and the preceding prime sum](cross248_adjacent_moduli.md).
+
+## Simultaneous gaps on the triangular index and the empty-prefix convention
+
+A prescribed polynomial window of triangular indices contains a run across multiple prime-prefix steps with a growing lower bound on the distance to any prime sum. Combined with the lower-block theorem, the same triangles stay away from both prefix sums. The four-block arithmetic is verified in Lean. Direct prime-sum brackets also exclude both sequences on 903,014 consecutive triangular indices near the lower 10^15 anchor. [Proof and finite checks](GapsInBothPrefixSums.md). A separate Lean result relates the displayed MathOverflow formula to the zero-inclusive OEIS convention. [Empty-prefix equivalence](OeisEmptyPrefix.md).

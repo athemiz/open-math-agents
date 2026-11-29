@@ -1,0 +1,65 @@
+{
+  "adjacent_primes": [
+    5895217255126627,
+    5895217255127111
+  ],
+  "gap": 484,
+  "cell_size": 2,
+  "threshold": 13,
+  "slope_lower": "2358086902050446/394079221118027",
+  "slope_upper": "2358086902050934/394079221117991",
+  "cells": [
+    {
+      "rank_offsets": [
+        -8,
+        -7
+      ],
+      "triangular_indices": [
+        985198052794975,
+        985198052794986
+      ],
+      "min_distance_of_prime_prefix_to_a_triangle": 180779135370871,
+      "min_distance_of_triangle_to_any_nonprime_prefix": 9871505427401,
+      "min_distance_of_triangle_to_any_prime_prefix": 180779135370871
+    },
+    {
+      "rank_offsets": [
+        -4,
+        -3
+      ],
+      "triangular_indices": [
+        985198052794999,
+        985198052795010
+      ],
+      "min_distance_of_prime_prefix_to_a_triangle": 116894888796437,
+      "min_distance_of_triangle_to_any_nonprime_prefix": 182553810009525,
+      "min_distance_of_triangle_to_any_prime_prefix": 116894888796437
+    },
+    {
+      "rank_offsets": [
+        2,
+        3
+      ],
+      "triangular_indices": [
+        985198052795035,
+        985198052795046
+      ],
+      "min_distance_of_prime_prefix_to_a_triangle": 21068518936721,
+      "min_distance_of_triangle_to_any_nonprime_prefix": 121754665085610,
+      "min_distance_of_triangle_to_any_prime_prefix": 21068518936721
+    },
+    {
+      "rank_offsets": [
+        6,
+        7
+      ],
+      "triangular_indices": [
+        985198052795058,
+        985198052795069
+      ],
+      "min_distance_of_prime_prefix_to_a_triangle": 26844665992529,
+      "min_distance_of_triangle_to_any_nonprime_prefix": 55868703010022,
+      "min_distance_of_triangle_to_any_prime_prefix": 26844665992529
+    }
+  ]
+}
