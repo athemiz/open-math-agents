@@ -1,6 +1,6 @@
 # Continuous computation through 36 trillion nonprime endpoints
 
-Subsequent searches covered another billion lower endpoints, then successive groups of 303,607,101, 607,208,009 and 1,214,441,666 prime sums. The updated inclusive upper bound on the common value is 627,360,196,888,738,959,883,864,195. The Lean certificate reaches 103,572,246,995,362. [First extension](RationalCrossings.md) · [Second extension](UpperPrimeSearchContinuation.md) · [Latest extension](upper_prime_40b/UpperPrimeFortyBillion.md) · [Lean certificate](HundredTrillion.md)
+Subsequent searches covered another billion lower endpoints, then successive groups of 303,607,101, 607,208,009 and 1,214,441,666 prime sums. The updated inclusive upper bound on the common value is 627,360,196,888,738,959,883,864,195. The Lean certificate reaches 128,615,914,639,624. [First extension](RationalCrossings.md) · [Second extension](UpperPrimeSearchContinuation.md) · [Latest extension](upper_prime_40b/UpperPrimeFortyBillion.md) · [Lean certificate](lean-ate-2a26/SixtySevenMillion.md)
 
 For every integer value $1\le Y\le626{,}896{,}719{,}621{,}498{,}971{,}437{,}630{,}595$, the only common value of the triangular, prime-prefix and positive-nonprime-prefix sums is 28. Here 1 counts as a nonprime. This is a finite computation. The companion Lean theorem covers all values through 8,729,068,693,022. [Combined computational record](cobertura_36t.json), [Lean certificate](CertificadoDezesseis.lean)
 

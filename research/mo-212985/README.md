@@ -262,3 +262,7 @@ Reducing the two factorial series modulo a prime gives a quadratic bound on the 
 ## Multiplicity by the number of primes between the endpoints
 
 Any further hit requires over five trillion intervening primes. For every sufficiently large number of intervening primes there can be at most two hits with that count. A separate Lean proof shows that the sum of those primes determines at most one genuine triple. [Count-level theorem and numerical bound](MultiplicityByPrimeIntervalLength.md) · [Uniqueness for a fixed interval sum and angular multiplicity](MultiplicidadeAngularDaNorma.md) · [Pairwise counting estimates](TwoSequenceLogarithmicSaving.md) · [Limit of using two norms and the terminal jump](ExactPrimeJumpAndTwoSmallNorms.md) · [Minimum linear-relation heights in 31 actual prefixes](AlturaMinimaDasRelacoesLineares.md).
+
+## Kernel-checked uniqueness through 128,615,914,639,624
+
+A further 393,972 prime prefixes extend the formal uniqueness interval by 24.18%. The proof reuses the preceding certificate and composes four checked implications through the endpoint 2^26. [Theorem, source hashes and reproduction](lean-ate-2a26/SixtySevenMillion.md).

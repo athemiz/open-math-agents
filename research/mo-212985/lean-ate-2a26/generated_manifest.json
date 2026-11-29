@@ -1,0 +1,47 @@
+{
+  "start_exclusive": 60030976,
+  "end_inclusive": 67108864,
+  "anchor_prime_sum": 103572246995362,
+  "end_prime_sum": 128615914639624,
+  "new_primes": 393972,
+  "width": 262144,
+  "certified_base_prime_limit": 8192,
+  "parts": [
+    {
+      "module": "PrefixosAteDois26Parte1",
+      "start_exclusive": 60030976,
+      "end_inclusive": 61079552,
+      "start_prime_sum": 103572246995362,
+      "end_prime_sum": 107122438097683,
+      "new_primes": 58627,
+      "sha256": "23b7d72925f2a7c39c75d203634301a689c44a34d44ae0184b777f054f2ffdf6"
+    },
+    {
+      "module": "PrefixosAteDois26Parte2",
+      "start_exclusive": 61079552,
+      "end_inclusive": 62914560,
+      "start_prime_sum": 107122438097683,
+      "end_prime_sum": 113453321282703,
+      "new_primes": 102114,
+      "sha256": "211b2e73ac161c98787c73d9cb3b7418e7083bdf4910c8afceb3ec7b4d71699e"
+    },
+    {
+      "module": "PrefixosAteDois26Parte3",
+      "start_exclusive": 62914560,
+      "end_inclusive": 65011712,
+      "start_prime_sum": 113453321282703,
+      "end_prime_sum": 120912373102608,
+      "new_primes": 116617,
+      "sha256": "e43b0e01e67ea85bcc69a7eef65da88097939f9ff85b6cb79e52fe98abcdb7bc"
+    },
+    {
+      "module": "PrefixosAteDois26Parte4",
+      "start_exclusive": 65011712,
+      "end_inclusive": 67108864,
+      "start_prime_sum": 120912373102608,
+      "end_prime_sum": 128615914639624,
+      "new_primes": 116614,
+      "sha256": "fc67fe9ae702d0f03b041d895aa06fa8777663f0fc870f8a54cf4530b4b09c2f"
+    }
+  ]
+}
