@@ -434,3 +434,7 @@ For every prime, its entire half-open jump contains at most one value common to 
 ## Continuous formal interval through 208,981,195,057,696,006
 
 The lower certificate covers every nonprime cutoff strictly after 419,791,181 through 663,430,729. This joins the previous continuous interval to the sixth prime window. A second cutoff certificate extends the range beyond that window. [Combined theorems and reproduction](SingletonThroughSixth.md).
+
+## Two distinct prime divisors at triangular nonprime prefixes
+
+At every genuine triangular nonprime cutoff from 4 onward, two of four specified coprime factors each have a prime divisor greater than 5. Both separate sequences of triangular prefixes also satisfy a growing lower bound on two prime factors. At actual prime/nonprime overlaps with one further square, a Lean proof and S-unit computations exclude additional supports. [Unrestricted lower-prefix result](prime-nonprime-nov29/FourFactorsAtActualPrefixes.md) · [One-square branch](prime-nonprime-nov29/SmoothPrimeFactorsAtOneOuterSquare.md).

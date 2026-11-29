@@ -1,0 +1,8 @@
+'OMA.S_mo_212985.OrdinaryFormRatio.ratio_from_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.OrdinaryFormRatio.lower_prefix_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.OrdinaryFormRatio.lower_prefix_ratio_gt_eighty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.OrdinaryFormRatio.normalized_lower_prefix_ratio_gt_eighty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
