@@ -1,0 +1,4 @@
+'OMA.S_mo_212985.DiscriminantSupport.cut_discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.S_mo_212985.DiscriminantSupport.terminal_dvd_discriminant' depends on axioms: [propext, Quot.sound]
+'OMA.S_mo_212985.DiscriminantSupport.terminal_not_dvd_c4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean work/IntegralQuarticModel.lean elapsed 00:01:29.6346692 exit 0

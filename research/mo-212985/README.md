@@ -406,3 +406,7 @@ At the true prime prefix through 401 and its canonical nonprime cutoff 188, both
 ## Formal interval through 83,556,903,507,072,345
 
 Lean excludes every triangular nonprime prefix from the preceding cutoff through 419,791,180. At the next cutoff the triangular value lies strictly between two certified prime-prefix sums. Together with the gap to the next triangular number, this extends the theorem on the original integer sets. [Proof and reproduction](SingletonThroughFifth.md).
+
+## Distinct quartic isogeny classes at prefix hits
+
+The quartic curves associated with distinct three-way hits have different prime divisors in their reduced j-denominators. Lean checks the separation from explicit prime-sum envelopes and rules out every bidirectionally monic polynomial path through any extension field. The written proof obtains the envelopes from Axler and applies the modular-polynomial theorem to exclude isogenies over the algebraic closure. A separate argument extends separation to triangular nonprime prefixes with the first prime sum reaching their value, including when that sum overshoots. [Exact hits](IsogenySupportAtTwoHits.md) · [Triangular nonprime prefixes](QuarticCurvesAtLowerPrefixes.md).

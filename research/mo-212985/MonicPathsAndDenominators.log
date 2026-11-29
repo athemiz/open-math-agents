@@ -1,0 +1,4 @@
+'OMA.S_mo_212985.DiscriminantSupport.denominator_primes_eq_of_monic_path' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean work/MonicPathsAndDenominators.lean elapsed 00:00:34.8698355 exit 0

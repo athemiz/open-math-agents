@@ -1,0 +1,4 @@
+'OMA.S_mo_212985.QuarticSupport.quartic_support_from_prime_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean work/QuarticSupportFromPrimeBounds.lean elapsed 00:00:39.6450833 exit 0

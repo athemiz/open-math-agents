@@ -1,0 +1,10 @@
+'OMA.S_mo_212985.DiscriminantSupport.terminal_in_j_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.DiscriminantSupport.cutJ_eq_mathlib_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.DiscriminantSupport.terminal_primes_distinguish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.DiscriminantSupport.distinct_denominator_primes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.DiscriminantSupport.known_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean work/DistinctQuarticDenominators.lean elapsed 00:00:36.0769737 exit 0

@@ -1,0 +1,4 @@
+'OMA.S_mo_212985.DiscriminantSupport.j_den_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.DiscriminantSupport.j_den_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.DiscriminantSupport.terminal_dvd_j_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean work/RationalModelDenominator.lean elapsed 00:00:10.1946347 exit 0

@@ -1,0 +1,3 @@
+'OMA.S_mo_212985.DiscriminantSupport.distinct_denominator_primes_at_hits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
