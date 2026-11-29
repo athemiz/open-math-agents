@@ -266,3 +266,7 @@ Any further hit requires over five trillion intervening primes. For every suffic
 ## Kernel-checked uniqueness through 128,615,914,639,624
 
 A further 393,972 prime prefixes extend the formal uniqueness interval by 24.18%. The proof reuses the preceding certificate and composes four checked implications through the endpoint 2^26. [Theorem, source hashes and reproduction](lean-ate-2a26/SixtySevenMillion.md).
+
+## Triangular nonprime sums between two full coincidences
+
+Two sufficiently large coincidences with a repeated or decreasing intervening prime count must be consecutive among all triangular nonprime sums. The proof gives a two-sided prime-density condition for three nearby triangular nonprime sums. [Theorems and finite determinant test](PrimeCountsBetweenUnrestrictedHits.md) · [58,020 exact interior checks](LowerChordControls.md) · [A companion restriction on upper prime prefixes](SlidingPrimeIntervalAtFixedCount.md).
