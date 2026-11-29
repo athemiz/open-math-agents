@@ -1,0 +1,36 @@
+{
+  "upper_blocks": 256,
+  "lower_blocks": 2882,
+  "upper_prime_ranks": 32601017,
+  "lower_nonprime_ranks": 182823430,
+  "start_exclusive": "627360196888738959883864195",
+  "end_inclusive": "627366773146652585339346584",
+  "upper_model_pairs": 28957,
+  "joint_model_survivors": [],
+  "fine_joint_before_parity": 0,
+  "coarse_lower_blocks": 91,
+  "coarse_joint_before_parity": 13,
+  "coarse_joint_after_parity": 12,
+  "coarse_example": {
+    "t": 35422037827917,
+    "upper_block": 7,
+    "upper_rank": 25941,
+    "coarse_lower_block": 2,
+    "lower_rank": 1178468,
+    "cut": 36013303296270,
+    "lower_primes_before_cut": 30122,
+    "lower_prime_sum_before_cut": "1084792686392717632"
+  },
+  "reconstructed_coarse_example": {
+    "value": "627360381941209160671193403",
+    "lower_chosen_count": 67115,
+    "upper_chosen_count": 127431,
+    "lower_list_sha256": "a714863dc1c257ce87457d5c4f129aed2f6ee965ce5e524cfc68d890e8402bb2",
+    "upper_list_sha256": "36748199ee25e2d956b802a6669c4d7ff3b62983e0852d4c533005e7192f0bb7"
+  },
+  "candidate_checks_sha256": "bbbb6941475f18f4f97c5ed73aec0202bc0cdb6a482a70de905939f03563f703",
+  "agrees_with_previous_boundary_and_direct_scan": true,
+  "small_exhaustive_rank_tests": 1845,
+  "small_exhaustive_complement_tests": 6947,
+  "input_sha256": "5eab2b9adcd5118e8f659461ce6ed3a501e3e6507e953172286901201937a1cf"
+}

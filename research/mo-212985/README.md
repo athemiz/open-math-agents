@@ -282,3 +282,7 @@ A finite Lean determinant test forces collinearity at short spans. For sufficien
 ## Opposite chord inequalities for the two prime-count coordinates
 
 For three exact overlaps of the prime and nonprime sums the ratio of new prime to new nonprime terms strictly decreases across the split when the outer span exceeds the short-interval threshold. This includes nontriangular overlaps, arbitrarily unbalanced cuts and different octaves. A finite determinant test gives exact collinearity at short spans. [Proof and signed checks](OppositeCurvaturesAtPrimeNonprimeOverlaps.md).
+
+## Sharp prefix ranges and a further 32,601,017 genuine prime prefixes
+
+The only positive common value through 627,366,773,146,652,585,339,346,584 is 28. Every prime prefix in the new interval was checked directly. Independently, ordered subset bounds on 256 upper and 2,882 lower blocks excluded all 28,957 potential combinations of triangular value and upper rank. [Proof, controls and reproduction](ExactPrefixEnvelopes.md).
