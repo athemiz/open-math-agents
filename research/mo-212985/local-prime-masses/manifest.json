@@ -1,0 +1,49 @@
+{
+  "radius": 54625,
+  "window": 131072,
+  "count_bound": 5000,
+  "windows": [
+    {
+      "name": "fifth_left",
+      "first_exclusive": 1865824907,
+      "last_inclusive": 1865955979,
+      "prime_count": 6103,
+      "prime_mass": 11387529835131
+    },
+    {
+      "name": "fifth_right",
+      "first_exclusive": 1865955979,
+      "last_inclusive": 1866087051,
+      "prime_count": 6114,
+      "prime_mass": 11408855477370
+    },
+    {
+      "name": "sixth_left",
+      "first_exclusive": 2983711637,
+      "last_inclusive": 2983842709,
+      "prime_count": 6091,
+      "prime_mass": 18174185727399
+    },
+    {
+      "name": "sixth_right",
+      "first_exclusive": 2983842709,
+      "last_inclusive": 2983973781,
+      "prime_count": 6021,
+      "prime_mass": 17966114403015
+    }
+  ],
+  "modules": [
+    {
+      "module": "LocalPrimeMassRows",
+      "source": "LocalPrimeMassRows.lean",
+      "sha256": "5145ab41baf2c7aa237109ab33980d3e50f7ed4a4e2b7142ebe28dec2bc4b4ef",
+      "size_bytes": 41105
+    },
+    {
+      "module": "LocalPrimeMasses",
+      "source": "LocalPrimeMasses.lean",
+      "sha256": "17bb68e05fc7cea0ab950bd7a71ea3da69f43045deab15d17c47c8b671201cca",
+      "size_bytes": 135031
+    }
+  ]
+}

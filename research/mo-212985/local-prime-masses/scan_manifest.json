@@ -1,0 +1,37 @@
+{
+  "block": 8192,
+  "intervals": [
+    {
+      "name": "fifth",
+      "first_index": 1865824907,
+      "last_index": 1866087051,
+      "first_value": 83545515851537394,
+      "last_value": 83568312236849895,
+      "center": 83556903381372525,
+      "blocks": 32
+    },
+    {
+      "name": "sixth",
+      "first_index": 2983711637,
+      "last_index": 2983973781,
+      "first_value": 208937171148333247,
+      "last_value": 208973311448463661,
+      "center": 208955345334060646,
+      "blocks": 32
+    }
+  ],
+  "modules": [
+    {
+      "module": "LocalPrimeScans",
+      "source": "LocalPrimeScans.lean",
+      "sha256": "8c034aa788b29525a9a34005433b3f628dd87c9bd8e0ef1cfb38a32de7a1ef85",
+      "size_bytes": 98875
+    },
+    {
+      "module": "LocalPrimeWindows",
+      "source": "LocalPrimeWindows.lean",
+      "sha256": "a04f56a3f52412f20494dd63c6af6018dbec9c198ddd7ea29c78b090816ec052",
+      "size_bytes": 842
+    }
+  ]
+}

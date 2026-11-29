@@ -1,0 +1,22 @@
+{
+  "cutoff": 663430730,
+  "triangular_index": 646460121,
+  "triangular_value": 208955344344897381,
+  "radius": 1103,
+  "sqrt": 25757,
+  "rough_levels": 181,
+  "rough_states": 104386,
+  "rough_leaf_max": 753042,
+  "semiprime_quotient_max": 600933,
+  "sifted": 17688752606989182,
+  "semiprime_correction": 6573929866004748,
+  "prime_sum": 11114822740984434,
+  "independent_checks": {
+    "--deleglise_rivat": 11114822740984434,
+    "--lmo": 11114822740984434
+  },
+  "module": "LowerSixthEndpoint",
+  "source": "LowerSixthEndpoint.lean",
+  "sha256": "7ce5900c08929e45e6a3ece80a3e91d40401c4f43c9f3e127f5a2a44e03166f6",
+  "size_bytes": 72895
+}

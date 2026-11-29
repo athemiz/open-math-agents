@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 83,556,903,507,072,345**. Two finite search methods and independent endpoint checks give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Formal theorem](SingletonThroughFifth.md) · [Computational coverage](ContinuousCoverage36200.md).
+Lean proves that **28 is the only common value through 83,568,312,562,891,379**. Two finite search methods and independent endpoint checks give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Formal theorem](SixthCrossingAndWindows.md) · [Computational coverage](ContinuousCoverage36200.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -410,3 +410,7 @@ Lean excludes every triangular nonprime prefix from the preceding cutoff through
 ## Distinct quartic isogeny classes at prefix hits
 
 The quartic curves associated with distinct three-way hits have different prime divisors in their reduced j-denominators. Lean checks the separation from explicit prime-sum envelopes and rules out every bidirectionally monic polynomial path through any extension field. The written proof obtains the envelopes from Axler and applies the modular-polynomial theorem to exclude isogenies over the algebraic closure. A separate argument extends separation to triangular nonprime prefixes with the first prime sum reaching their value, including when that sum overshoots. [Exact hits](IsogenySupportAtTwoHits.md) · [Triangular nonprime prefixes](QuarticCurvesAtLowerPrefixes.md).
+
+## Sixth crossing and formal interval through 83,568,312,562,891,379
+
+Lean excludes the triangular nonprime prefix at 663,430,730 by an exact prime jump of 2,983,842,709. Kernel-checked prime windows extend the continuous singleton through 83,568,312,562,891,379 and exclude a separate interval containing the sixth target. [Theorems, endpoints and reproduction](SixthCrossingAndWindows.md).

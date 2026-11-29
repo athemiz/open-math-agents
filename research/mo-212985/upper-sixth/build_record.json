@@ -1,0 +1,259 @@
+{
+  "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "workers": 1,
+  "dependencies": {
+    "upper-fifth/FifthRoughCore.lean": "72c44d40f5387b1fd245e21e59bdeef70b4877702540a9cd60049152dd583f76",
+    "upper-fifth/FifthRoughLevels.lean": "02b1e6e2e6f290fa17850044cfceb54020a24f2c6284180ca26de3b2840b476f",
+    "upper-fifth/FifthRoughCorrect.lean": "a0652de011f00b4a57b9b37797f2b257eb9843f7fcdf2ca0476dec0ac563f382",
+    "upper-fifth/FifthPrimeTable.lean": "302b297b0ecb36d8627f1a5411df680ee39dd45a3f59b58ead1ece724a8ed01c",
+    "upper-fifth/FifthRows.lean": "2e1b75827f6ec5fe13d6551c70f8c75d7d540bc9a6cc5d1c8c3276ebddc126ca",
+    "lean-after-fourth/FourthPrefixTable.lean": "d1829007ab42920c5d1e37e0bbb316e4cb23be13f1cdcbc769a1ab0d755fa73e",
+    "lean-after-fourth/FourthSemiprimeEval.lean": "d63eb5019111cc992bd7d7e1fd59a23a3b5d12fbf2ae75ad701097d3acb1521f",
+    "lean-after-fourth/FourthMeissel.lean": "7421da4b2dec940bdb6444ae34c60c84e3cc0e7804c7a9f68a56e953264f8458",
+    "lean-after-first/ContinuarDepoisDoEncontro.lean": "05e49f00f65378e19899adbe85f0003ac086bcc46c06285b43cf779b2861f894",
+    "TabelaParaSomasAgregadas.lean": "cbe109c1c0b7b725941de01384971e09c28d4ea5b103e7699f03ffa165b1a3f9"
+  },
+  "modules": {
+    "SixthPrimality": {
+      "seconds": 17.5,
+      "source_sha256": "7d5eb26752a026773a0a3b27beeeebbcd82046d3a566eb8f4a913ee9d4bba89d",
+      "object_sha256": "65f044faa5c87be03269c78de9d8e1815496b38b1e030250e52e67ffb4933a6e",
+      "checked_axioms": {
+        "OMA.S_mo_212985.SixthPrimality.terminal_prime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "SixthRows": {
+      "seconds": 22.8,
+      "source_sha256": "194888afee5e76e0d50197798eb00504b0dac162f0938ceb87c161940d3ba1b2",
+      "object_sha256": "2aa3268bdd146386275f9ab7db6df73aaa8f9b00e7edf17ce06e1d3f6d129b77",
+      "checked_axioms": {
+        "OMA.S_mo_212985.BitSieve.Certified.SixthRows.rows_ok": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "SixthPrimeTable": {
+      "seconds": 47.8,
+      "source_sha256": "b07227990c7945ad2aa472bfce18a59f765a5c0e91404835509765d76f8e13ca",
+      "object_sha256": "a88deee3d4be77a4168b74f34889ff1a7e6ecc846085540c7fcca9dcdf7a02e4",
+      "checked_axioms": {
+        "OMA.S_mo_212985.SixthPrimeTable.read_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "SixthRoughLevels": {
+      "seconds": 214.7,
+      "source_sha256": "99f5a644daa1b268bfa54b50400b1fa1bdb4e942770ff5184be39fc596b68cdf",
+      "object_sha256": "d005d577753fe02367737a6506c426a6bf528a50bc3b9f4be337de3f1bf0e130",
+      "checked_axioms": {
+        "OMA.S_mo_212985.SixthRough.sound224": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthRough.levels_ok": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "SixthRoughNumeric": {
+      "seconds": 265.2,
+      "timing": "Lean log creation to object completion",
+      "source_sha256": "4baeaffc3dadbb59eaf827108ccb35ce8b4e53970f053e798db31a23ec8fef5d",
+      "object_sha256": "e315dafcc854fa69d20f5018164a54fbb5d4c3cf99e3d30043f0f9b3a6bdaff0",
+      "checked_axioms": {
+        "OMA.S_mo_212985.SixthRough.part00": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthRough.part01": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthRough.part02": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthRough.part03": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthRough.part04": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthRough.part05": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthRough.part06": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthRough.part07": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [
+        {
+          "text": "this tactic is never executed",
+          "count": 224
+        },
+        {
+          "text": "try 'simp' instead of 'simpa'",
+          "count": 224
+        },
+        {
+          "text": "Unused tactic linter: `decide` does nothing",
+          "count": 224
+        }
+      ]
+    },
+    "SixthSifted": {
+      "seconds": 38.1,
+      "timing": "Stopwatch",
+      "source_sha256": "4166b81665178a96966e194f17ce1fc5841f3a8581097f2db56d54d214802275",
+      "object_sha256": "8aa801b1df6aaabd0080a97febab996a45f96f6550e13ec8af704772e76be225",
+      "checked_axioms": {
+        "OMA.S_mo_212985.SixthRough.sifted": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": []
+    },
+    "SixthSemiprimeCore": {
+      "seconds": 37.4,
+      "timing": "Stopwatch",
+      "source_sha256": "33b27df40e697cdf6f0cf90e3946270d9646bdeaa2e2e01bcdffb16200283886",
+      "object_sha256": "5a9f16ba7a69b051b9b957620d0a9225ef6e477f6062c7e30e7ca0af39a3c286",
+      "checked_axioms": {
+        "OMA.S_mo_212985.SixthSemiprime.computed_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": []
+    },
+    "SixthSemiNumeric": {
+      "seconds": 68.7,
+      "timing": "Stopwatch",
+      "source_sha256": "6d47a20f5c88722d9ae1ad10dc92d428079b6020e2515a99260782b6ea994976",
+      "object_sha256": "cb468656bb91ff757969f0b866641833e2cecad9303f6f3d44196126fb8d4426",
+      "checked_axioms": {
+        "OMA.S_mo_212985.SixthSemiprime.part00": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthSemiprime.part01": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthSemiprime.part02": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthSemiprime.part03": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthSemiprime.part04": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthSemiprime.part05": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.SixthSemiprime.part06": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": []
+    },
+    "SixthSemiprimes": {
+      "seconds": 40.6,
+      "timing": "Stopwatch",
+      "source_sha256": "c3f27f022ca986369f1243cbdefa69574e87fd4cd33d443ad094369b3a5b1b6c",
+      "object_sha256": "68564198a55867a8506f4058c9dd7cb18e6bfce048f32fa9447bfb0b7db196c7",
+      "checked_axioms": {
+        "OMA.S_mo_212985.SixthSemiprime.corrected": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": []
+    },
+    "SixthUpper": {
+      "seconds": 41.7,
+      "timing": "Stopwatch",
+      "source_sha256": "6353362c47be1f59291a4ddab1ce3d4330d67ebcaabbd6e54227c2dfcc29ee8c",
+      "object_sha256": "8ae7d8a499dc7a68504a0ae6bcc0bd2b1e0d5cf7a542793f84088f8b9f0fe01c",
+      "checked_axioms": {
+        "OMA.S_mo_212985.LowerFactors.Range.AfterSixth.terminal_prime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.LowerFactors.Range.AfterSixth.sixth_prime_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.LowerFactors.Range.AfterSixth.sixth_bracket": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.LowerFactors.Range.AfterSixth.sixth_crossing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.LowerFactors.Range.AfterSixth.sixth_excess": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.LowerFactors.Range.AfterSixth.sixth_skipped": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": []
+    }
+  },
+  "total_module_seconds": 794.5
+}

@@ -1,0 +1,45 @@
+{
+  "cutoff": 2983842709,
+  "radius": 1439,
+  "sqrt": 54624,
+  "triangular_index": 646460121,
+  "triangular_candidate": 208955344344897381,
+  "preceding_prime_sum": 208955342350217937,
+  "prime_sum": 208955345334060646,
+  "excess": 989163265,
+  "sifted": 345198871058718268,
+  "semiprime_correction": 136243525724657622,
+  "added_oracle_positions": 557568,
+  "semiprime_oracle_cap": 2072143,
+  "rough_levels": 224,
+  "reused_levels": 198,
+  "rough_states": 285069,
+  "rough_terminals": 12822,
+  "largest_rough_terminal": 51803,
+  "primesum_controls": {
+    "2983842708": {
+      "--deleglise_rivat": 208955342350217937,
+      "--lmo": 208955342350217937
+    },
+    "2983842709": {
+      "--deleglise_rivat": 208955345334060646,
+      "--lmo": 208955345334060646
+    },
+    "2072143": {
+      "--deleglise_rivat": 153069457506,
+      "--lmo": 153069457506
+    }
+  },
+  "modules": [
+    "SixthPrimality",
+    "SixthRows",
+    "SixthPrimeTable",
+    "SixthRoughLevels",
+    "SixthRoughNumeric",
+    "SixthSifted",
+    "SixthSemiprimeCore",
+    "SixthSemiNumeric",
+    "SixthSemiprimes",
+    "SixthUpper"
+  ]
+}

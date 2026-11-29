@@ -1,0 +1,5 @@
+'OMA.S_mo_212985.JointRankWindow.fifth_boundary_admitted' does not depend on any axioms
+'OMA.S_mo_212985.JointRankWindow.empty_joint_window_at_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.JointRankWindow.singleton_through_joint_fifth_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

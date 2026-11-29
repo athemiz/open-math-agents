@@ -1,0 +1,12 @@
+'OMA.S_mo_212985.LocalPrimeMasses.fifth_left_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LocalPrimeMasses.fifth_right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LocalPrimeMasses.sixth_left_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LocalPrimeMasses.sixth_right_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LocalPrimeMasses.fifth_window_of_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LocalPrimeMasses.sixth_window_of_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LocalPrimeMasses.fifth_no_triangular_prime_prefixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LocalPrimeMasses.sixth_no_triangular_prime_prefixes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
