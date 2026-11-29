@@ -1,0 +1,5 @@
+'JointGap.two_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointGap.gcd_dvd_defect_product' depends on axioms: [propext, Quot.sound]
+'JointGap.gcd_le_abs_defect_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointGap.centered_lcm_dvd' depends on axioms: [propext, Quot.sound]
+'JointGap.centered_gap_times_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]

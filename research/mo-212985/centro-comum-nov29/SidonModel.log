@@ -1,0 +1,4 @@
+'SidonModel.model_determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SidonModel.model_determinant_at_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SidonModel.mixed_term_ne_algebraMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SidonModel.mixed_term_transcendental' depends on axioms: [propext, Classical.choice, Quot.sound]
