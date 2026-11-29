@@ -254,3 +254,7 @@ At a triple coincidence, a power-of-two sum of the primes between the two endpoi
 ## Continuous coverage through the next forty billion upper endpoints
 
 Two separate sieves checked all 1,214,441,666 prime sums in the next block. No additional sum was triangular. Both endpoint prime counts and both prime sums were independently verified, giving bounded uniqueness of 28 through 627,360,196,888,738,959,883,864,195 inclusive. [Proof and reproduction](upper_prime_40b/UpperPrimeFortyBillion.md) · [Combined continuous coverage](ContinuousCoverage.md).
+
+## An arithmetic restriction at each individual endpoint
+
+Reducing the two factorial series modulo a prime gives a quadratic bound on the first nonzero coefficient, certified in Lean for the reduced series. Together with the prime number theorem it improves the uniform growth bound for reduced endpoint denominators and gives a separation estimate for approximate hits. A related argument bounds the size of coefficients in any polynomial relation among the endpoint and its two indices, even for primitive data. [Denominator and near-hit estimates](ModularMultiplicityAtTheCutoff.md) · [Coefficient heights](PolynomialRelationsAtOneCutoff.md) · [Lean coefficient bound](SeriesFatoriaisModuloPrimo.lean).
