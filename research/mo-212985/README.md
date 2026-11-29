@@ -286,3 +286,7 @@ For three exact overlaps of the prime and nonprime sums the ratio of new prime t
 ## Sharp prefix ranges and a further 32,601,017 genuine prime prefixes
 
 The only positive common value through 627,366,773,146,652,585,339,346,584 is 28. Every prime prefix in the new interval was checked directly. Independently, ordered subset bounds on 256 upper and 2,882 lower blocks excluded all 28,957 potential combinations of triangular value and upper rank. [Proof, controls and reproduction](ExactPrefixEnvelopes.md).
+
+## Local changes that preserve prime counts and sums outside a window
+
+Every sufficiently large triangular target can be reached by altering prime labels in two short windows with exact conservation outside. One window suffices whenever either true pair already exists. The changes can use semiprimes whose least factor approaches their square root or squarefree numbers with any fixed number of prime factors. [Proof and factor checks](BalancedSemiprimesAtTheCutoffs.md) · [Elementary argument](LocalPrimeLabelChanges.md) · [Linear sieve alternative](RoughCompositeSwapsInShortWindows.md) · [Shorter windows for three factors](ThreePrimeFactorChanges.md).

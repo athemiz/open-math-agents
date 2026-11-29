@@ -1,0 +1,118 @@
+[
+  {
+    "family": "three-factors",
+    "triangular_index": 328777,
+    "value": 54047322253,
+    "prime_cutoff": 1207429,
+    "nonprime_cutoff": 343101,
+    "original_matching_sequence": "primes",
+    "other_sum_before_edits": 54047412573,
+    "edited_window_center": 343101,
+    "edits": [
+      {
+        "removed": 205529,
+        "added": 295849,
+        "prime_factors": [
+          19,
+          23,
+          677
+        ]
+      },
+      {
+        "removed": 449971,
+        "added": 359651,
+        "prime_factors": [
+          19,
+          23,
+          823
+        ]
+      }
+    ]
+  },
+  {
+    "family": "three-factors",
+    "triangular_index": 29210,
+    "value": 426626655,
+    "prime_cutoff": 96731,
+    "nonprime_cutoff": 30808,
+    "original_matching_sequence": "nonprimes",
+    "other_sum_before_edits": 426653067,
+    "edited_window_center": 96731,
+    "edits": [
+      {
+        "removed": 95021,
+        "added": 68609,
+        "prime_factors": [
+          19,
+          23,
+          157
+        ]
+      },
+      {
+        "removed": 97259,
+        "added": 123671,
+        "prime_factors": [
+          19,
+          23,
+          283
+        ]
+      }
+    ]
+  },
+  {
+    "family": "near-square",
+    "triangular_index": 328777,
+    "value": 54047322253,
+    "prime_cutoff": 1207429,
+    "nonprime_cutoff": 343101,
+    "original_matching_sequence": "primes",
+    "other_sum_before_edits": 54047412573,
+    "edited_window_center": 343101,
+    "edits": [
+      {
+        "removed": 239147,
+        "added": 329467,
+        "prime_factors": [
+          571,
+          577
+        ]
+      },
+      {
+        "removed": 446713,
+        "added": 356393,
+        "prime_factors": [
+          593,
+          601
+        ]
+      }
+    ]
+  },
+  {
+    "family": "near-square",
+    "triangular_index": 29210,
+    "value": 426626655,
+    "prime_cutoff": 96731,
+    "nonprime_cutoff": 30808,
+    "original_matching_sequence": "nonprimes",
+    "other_sum_before_edits": 426653067,
+    "edited_window_center": 96731,
+    "edits": [
+      {
+        "removed": 84011,
+        "added": 57599,
+        "prime_factors": [
+          239,
+          241
+        ]
+      },
+      {
+        "removed": 105341,
+        "added": 131753,
+        "prime_factors": [
+          359,
+          367
+        ]
+      }
+    ]
+  }
+]

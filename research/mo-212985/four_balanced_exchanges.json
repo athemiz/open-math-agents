@@ -1,0 +1,52 @@
+{
+  "B": 14793444,
+  "p": 59735051,
+  "original_overlap": 102581905748236,
+  "triangular_index": 14323540,
+  "modified_common_value": 102581906227570,
+  "true_prime_sums": {
+    "14793444": 6841094339054,
+    "59735051": 102581905748236
+  },
+  "value_change": 479334,
+  "exchanges": [
+    {
+      "old_prime": 14793061,
+      "new_composite": 14313727,
+      "factors": [
+        2371,
+        6037
+      ],
+      "radius": 479717
+    },
+    {
+      "old_prime": 14794019,
+      "new_composite": 15273353,
+      "factors": [
+        1171,
+        13043
+      ],
+      "radius": 479909
+    },
+    {
+      "old_prime": 59255503,
+      "new_composite": 59734837,
+      "factors": [
+        5021,
+        11897
+      ],
+      "radius": 479548
+    },
+    {
+      "old_prime": 60214703,
+      "new_composite": 59735369,
+      "factors": [
+        2707,
+        22067
+      ],
+      "radius": 479652
+    }
+  ],
+  "original_triple": false,
+  "modified_triple": true
+}
