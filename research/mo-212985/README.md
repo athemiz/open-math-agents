@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 210,306,232,365,867,099**. Exhaustive computational searches extend the inclusive bound to **1,001,680,542,357,579,626,122,652,208**. The unrestricted conjecture remains open. [Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Latest computational certificate](conjectura-nov29/contraexemplo/README.md).
+Lean proves that **28 is the only common value through 210,306,232,365,867,099**. Exhaustive computational searches extend the inclusive bound to **1,001,680,542,357,579,626,122,652,208**. A mathematical argument bounds the total number of common values through V by V to the power 77/258 times a fixed power of log V. The unrestricted conjecture remains open. [Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Latest computational certificate](conjectura-nov29/contraexemplo/README.md) · [Proof of the counting bound](conjectura-nov29/contagem/ExactCountParameters.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -486,3 +486,7 @@ If the upper prime sum is semiprime at a second triple, the two prime sums at it
 ## An exact modular sieve for the next 250 million cutoff positions
 
 Three searches agreed on the 242,050,070 nonprime cutoffs in the extension. A Euclidean algorithm identifies which nonprime ranks can reach a triangular number in each block. Two weighted prime-sum algorithms confirm the new upper bracket. [Derivation, exact endpoints and timings](conjectura-nov29/contraexemplo/README.md).
+
+## Bounds at every scale for exact coincidences and growing error intervals
+
+For terminal primes in [X,2X), the count of exact coincidences is at most a constant times X to the power 77/129 times a fixed power of log X. Even when both residuals may reach X to the power 3/5, the count is bounded by X to the power 3/5 times a fixed power of log X. The analytic arguments use Alpöge's verified Riemann hypothesis and have been checked mathematically. This repository does not yet contain a Lean formalization of these analytic deductions. [Exact count](conjectura-nov29/contagem/ExactCountParameters.md) · [Simultaneous near coincidences](conjectura-nov29/desvio-comum/NearTriples.md) · [Comparison of the two actual prime-sum errors](conjectura-nov29/desvio-comum/CortesNaMesmaEscala.md) · [Independent verification of the prime-number input](https://math.mit.edu/~drew/grh/).
