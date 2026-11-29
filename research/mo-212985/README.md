@@ -446,3 +446,7 @@ The first prime sum reaching a triangular nonprime prefix determines two rationa
 ## Two further Pell candidates and the two separate prefix sequences
 
 The 24th positive square triangular value and the 13th triangular value of the form 28 times a square both lie strictly between consecutive nonprime prefix sums. A second solution of the latter form must therefore reach at least 6929648328084336097937255424247420114800. Among all 67 positive triangular values through 10^30 with squarefree part at most 7, only 28 is a prime prefix, while 1 and 28 are nonprime prefixes. Lean proves the Pell enumeration, and the numerical prefix sums have separate audits. [Both classifications and reproduction](pell-values-nov29/PellPrefixValues.md) · [Index 13](perfect-61-nov29/pell13.md).
+
+## Superpolynomial denominator thresholds at Pell and Mersenne indices
+
+For each fixed eta between zero and one quarter, only N^{o(1)} indices in [N,2N) of an exponentially growing family of triangular indices can have the reduced upper-center denominator at most exp((log N)^(1+eta)). This applies to first prime crossings throughout each positive Pell family and to triangular indices of even perfect numbers. The same estimate counts distinct pairs of centered directions at triangular nonprime prefixes. The growing-degree determinant argument includes a proof of its uniform lower bound and an exact check through sixteen columns. [Proof and hypotheses](centro-comum-nov29/GrowingDegree.md).
