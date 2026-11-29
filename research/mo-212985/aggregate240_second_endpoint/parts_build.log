@@ -1,0 +1,25 @@
+'OMA.S_mo_212985.BitSieve.Certified.Aggregate240SecondPart003.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.BitSieve.Certified.Aggregate240SecondPart002.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Aggregate240SecondPart003 finished in 124,068 seconds (exit 0)
+Aggregate240SecondPart002 finished in 124,402 seconds (exit 0)
+'OMA.S_mo_212985.BitSieve.Certified.Aggregate240SecondPart001.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Aggregate240SecondPart001 finished in 125,422 seconds (exit 0)
+'OMA.S_mo_212985.BitSieve.Certified.Aggregate240SecondPart005.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.BitSieve.Certified.Aggregate240SecondPart004.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Aggregate240SecondPart005 finished in 132,068 seconds (exit 0)
+Aggregate240SecondPart004 finished in 132,409 seconds (exit 0)
+'OMA.S_mo_212985.BitSieve.Certified.Aggregate240SecondPart006.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Aggregate240SecondPart006 finished in 131,866 seconds (exit 0)
+Aggregate parts finished in 257,399 wall seconds with 3 workers

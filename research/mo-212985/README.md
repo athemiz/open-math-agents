@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 1,604,393,353,172,780**. The three sums giving 28 end at 7 among positive integers, 9 among positive nonprimes and 11 among primes. The continuous computational search reaches **630,386,234,177,496,617,696,922,238**. Both bounds are inclusive. Without any bound, 28 is the only triangular prime sum divisible by its penultimate prime summand. Unrestricted triple uniqueness remains open. [Latest Lean interval](UpperJumpAndSecondLowerInterval.md) · [Continuous search](ContinuousCoverage36100.md) · [Penultimate prime theorem](PreviousPrimeOfATriangularPrimeSum.md).
+Lean proves that **28 is the only common value through 3,603,538,956,517,304**. The three sums giving 28 end at 7 among positive integers, 9 among positive nonprimes and 11 among primes. The continuous computational search reaches **630,386,234,177,496,617,696,922,238**. Both bounds are inclusive. Unrestricted uniqueness remains open. [Latest Lean interval](ThirdLowerInterval.md) · [Continuous coverage](ContinuousCoverage36100.md) · [Predecessor divisibility theorem](PreviousPrimeOfATriangularPrimeSum.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -318,3 +318,7 @@ A kernel computation of actual prime sums at consecutive integer cutoffs exclude
 ## The predecessor prime characterizes 28 without a height bound
 
 If the prime prefix through p is triangular, the largest prime strictly below p divides that prefix precisely when p=11, giving q=t=7 and value 28. Lean checks the full classification. A separate factorization excludes any terminal prime divisor of the interval sum when 8(B−t)²+1 is square at a prospective further hit. [All-height predecessor theorem](PreviousPrimeOfATriangularPrimeSum.md) · [Interval sum and its preceding prime jump](legendre235_terminal_cofactor.md).
+
+## Prime jump at 245,648,639 and the third certified lower interval
+
+The new prime bracket excludes the triangular nonprime prefix at cutoff 58,350,828. Fourteen further lower certificates eliminate 27,433,311 nonprime cutoffs and identify the next triangular value at cutoff 87,388,600. [Proof, data and reproduction](ThirdLowerInterval.md).

@@ -29,6 +29,7 @@ func triangleIndex(value uint64) (uint64, bool) {
 
 func main() {
 	afterFirst := flag.Bool("after-first-hit", false, "check the segment following the triangular value at cutoff 41577291")
+	afterSecond := flag.Bool("after-second-hit", false, "check the segment following the triangular value at cutoff 58350828")
 	flag.Parse()
 	start, end := 16515072, 41577290
 	wantStart, wantEnd := uint64(8466553196402), uint64(50757958012908)
@@ -39,6 +40,15 @@ func main() {
 		wantStart, wantEnd = 50757958012908, 98016240145425
 		wantCount = 946349
 		next = hit{58350828, 56646153, 1604393353172781}
+	}
+	if *afterSecond {
+		if *afterFirst {
+			panic("choose one segment")
+		}
+		start, end = 58350828, 87388599
+		wantStart, wantEnd = 98016240145425, 214844792156995
+		wantCount = 1604460
+		next = hit{87388600, 84894510, 3603538956517305}
 	}
 	composite := make([]bool, end+2)
 	composite[1] = true

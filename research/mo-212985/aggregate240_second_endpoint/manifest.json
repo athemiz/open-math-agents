@@ -1,0 +1,131 @@
+{
+  "bootstrap_module": "Aggregate234FirstEndpoint",
+  "required_modules": [
+    "SomaDaMascaraPrima",
+    "TabelaParaSomasAgregadas"
+  ],
+  "start": 173297087,
+  "end": 245648639,
+  "block_width": 262144,
+  "literal_masks": false,
+  "start_sum": 813577727542343,
+  "end_sum": 1604393495162324,
+  "previous_sum": 1604393249513685,
+  "primesum_sha256": "e9d0ec476a3c04662c953010832f435e9c9d4204c4e0997fac1f7a6d1ace28a0",
+  "anchors": [
+    {
+      "index": 173297087,
+      "deleglise_rivat": 813577727542343,
+      "lmo": 813577727542343
+    },
+    {
+      "index": 185355711,
+      "deleglise_rivat": 927381518265065,
+      "lmo": 927381518265065
+    },
+    {
+      "index": 197414335,
+      "deleglise_rivat": 1048349358905818,
+      "lmo": 1048349358905818
+    },
+    {
+      "index": 209472959,
+      "deleglise_rivat": 1176561651750520,
+      "lmo": 1176561651750520
+    },
+    {
+      "index": 221531583,
+      "deleglise_rivat": 1311934452518258,
+      "lmo": 1311934452518258
+    },
+    {
+      "index": 233590207,
+      "deleglise_rivat": 1454548339886177,
+      "lmo": 1454548339886177
+    },
+    {
+      "index": 245648638,
+      "deleglise_rivat": 1604393249513685,
+      "lmo": 1604393249513685
+    },
+    {
+      "index": 245648639,
+      "deleglise_rivat": 1604393495162324,
+      "lmo": 1604393495162324
+    }
+  ],
+  "independent_parts": [
+    {
+      "module": "Aggregate240SecondPart001",
+      "source": "Aggregate240SecondPart001.lean",
+      "sha256": "6c22ec4e990c4276817e5591704185fe5f6e2ed946dbd0523dadf8138cc10d80",
+      "size_bytes": 37077,
+      "start": 173297087,
+      "end": 185355711,
+      "initial": 813577727542343,
+      "result": 927381518265065,
+      "blocks": 46
+    },
+    {
+      "module": "Aggregate240SecondPart002",
+      "source": "Aggregate240SecondPart002.lean",
+      "sha256": "f5db58fdfd2dc40f103e57f94b2fa6cd43406f8529a0fe2736cb7985b1231294",
+      "size_bytes": 37134,
+      "start": 185355711,
+      "end": 197414335,
+      "initial": 927381518265065,
+      "result": 1048349358905818,
+      "blocks": 46
+    },
+    {
+      "module": "Aggregate240SecondPart003",
+      "source": "Aggregate240SecondPart003.lean",
+      "sha256": "f8ecc99a5d67ce29b4aa6a9c13045516fefdb92f7fdf6853c40e88cb821bdf4d",
+      "size_bytes": 37217,
+      "start": 197414335,
+      "end": 209472959,
+      "initial": 1048349358905818,
+      "result": 1176561651750520,
+      "blocks": 46
+    },
+    {
+      "module": "Aggregate240SecondPart004",
+      "source": "Aggregate240SecondPart004.lean",
+      "sha256": "f40ef56449fb6092872dabf8f76a2eec39c35423d14508f96cbe3fb24b981216",
+      "size_bytes": 37217,
+      "start": 209472959,
+      "end": 221531583,
+      "initial": 1176561651750520,
+      "result": 1311934452518258,
+      "blocks": 46
+    },
+    {
+      "module": "Aggregate240SecondPart005",
+      "source": "Aggregate240SecondPart005.lean",
+      "sha256": "39a7f5d4343656030f1386048ed776fed3004f0ba9447ab3135b54e6bc3f20ef",
+      "size_bytes": 37217,
+      "start": 221531583,
+      "end": 233590207,
+      "initial": 1311934452518258,
+      "result": 1454548339886177,
+      "blocks": 46
+    },
+    {
+      "module": "Aggregate240SecondPart006",
+      "source": "Aggregate240SecondPart006.lean",
+      "sha256": "a7e7cd46a21cafa1930df337843b51f7da48596c947e52159a1224157c0b593b",
+      "size_bytes": 37217,
+      "start": 233590207,
+      "end": 245648639,
+      "initial": 1454548339886177,
+      "result": 1604393495162324,
+      "blocks": 46
+    }
+  ],
+  "linked_endpoint": {
+    "module": "Aggregate240SecondEndpoint",
+    "source": "Aggregate240SecondEndpoint.lean",
+    "sha256": "83f389d93ceb9cb1389f117ca1711ad738747dc81ceb08cab64082e6779f1242",
+    "size_bytes": 815
+  }
+}

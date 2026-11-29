@@ -65,13 +65,16 @@ def guide_digit(a, w, u):
     return low*32+count,count
 
 
-def generate(destination, end, expected, after_first_hit=False):
+def generate(destination, end, expected, after_first_hit=False, after_second_hit=False):
     start, initial_sum = START, START_SUM
     namespace, prefix = NS, "FaixaInferiorParte"
     limit = END
     if after_first_hit:
         start, initial_sum, limit = 41_577_291, 50_757_958_012_908, 58_350_827
         namespace, prefix = NS+".AfterFirst", "FaixaAposEncontroParte"
+    if after_second_hit:
+        start, initial_sum, limit = 58_350_828, 98_016_240_145_425, 87_388_599
+        namespace, prefix = NS+".AfterSecond", "FaixaAposSegundoParte"
     end = limit if end is None else end
     assert start<end<=limit
     destination.mkdir(parents=True,exist_ok=True)
@@ -84,7 +87,11 @@ def generate(destination, end, expected, after_first_hit=False):
         initial = total
         prime_count = tested = 0
         name = f"{prefix}{part}"
-        lines = [PROLOGUE.replace(NS,namespace)]
+        prologue = PROLOGUE.replace(NS,namespace)
+        if after_second_hit:
+            prologue = prologue.replace("TabelaParaCemTrilhoes","TabelaParaSomasAgregadas")
+            prologue = prologue.replace(".Certified.HundredTrillion",".Certified.AggregateRows")
+        lines = [prologue]
         highs = []
         for a in range(begin,finish,WIDTH):
             macro = f"mask_{a}"
@@ -142,8 +149,10 @@ if __name__=="__main__":
     cli = ArgumentParser(description=__doc__)
     cli.add_argument("destination",type=Path)
     cli.add_argument("--end",type=int)
-    cli.add_argument("--after-first-hit",action="store_true",help="Start at the genuine triangular nonprime prefix at 41,577,291")
+    region = cli.add_mutually_exclusive_group()
+    region.add_argument("--after-first-hit",action="store_true",help="Start at the genuine triangular nonprime prefix at 41,577,291")
+    region.add_argument("--after-second-hit",action="store_true",help="Start at the genuine triangular nonprime prefix at 58,350,828")
     cli.add_argument("--verify-manifest",type=Path,help="Compare all source hashes and interval data to this file")
     args = cli.parse_args()
     expected = loads(args.verify_manifest.read_bytes()) if args.verify_manifest else None
-    generate(args.destination,args.end,expected,args.after_first_hit)
+    generate(args.destination,args.end,expected,args.after_first_hit,args.after_second_hit)

@@ -1,0 +1,8 @@
+'OMA.S_mo_212985.LowerFactors.Range.AfterSecond.checked_to_third' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterSecond.third_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterSecond.certified_to_third_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CertificadoAteTerceiroEncontro elapsed 00:00:35.3311662 exit 0

@@ -1,0 +1,93 @@
+{
+  "end": 87388599,
+  "end_prime_count": 5074430,
+  "end_prime_sum": 214844792156995,
+  "inclusive_formal_bound": 3603538956517304,
+  "new_nonprimes": 27433311,
+  "new_primes": 1604460,
+  "start": 58350828,
+  "start_prime_count": 3469970,
+  "start_prime_sum": 98016240145425,
+  "triangular_nonprime_prefixes_through_next": [
+    {
+      "cut": 1,
+      "index": 1,
+      "value": 1
+    },
+    {
+      "cut": 9,
+      "index": 7,
+      "value": 28
+    },
+    {
+      "cut": 34,
+      "index": 29,
+      "value": 435
+    },
+    {
+      "cut": 160,
+      "index": 143,
+      "value": 10296
+    },
+    {
+      "cut": 989,
+      "index": 911,
+      "value": 415416
+    },
+    {
+      "cut": 1575,
+      "index": 1457,
+      "value": 1062153
+    },
+    {
+      "cut": 2923,
+      "index": 2721,
+      "value": 3703281
+    },
+    {
+      "cut": 30808,
+      "index": 29210,
+      "value": 426626655
+    },
+    {
+      "cut": 41653,
+      "index": 39547,
+      "value": 782002378
+    },
+    {
+      "cut": 472830,
+      "index": 453621,
+      "value": 102886232631
+    },
+    {
+      "cut": 1877617,
+      "index": 1808976,
+      "value": 1636197988776
+    },
+    {
+      "cut": 2432340,
+      "index": 2345107,
+      "value": 2749764593278
+    },
+    {
+      "cut": 11504355,
+      "index": 11133026,
+      "value": 61972139524851
+    },
+    {
+      "cut": 41577291,
+      "index": 40338012,
+      "value": 813577626225078
+    },
+    {
+      "cut": 58350828,
+      "index": 56646153,
+      "value": 1604393353172781
+    },
+    {
+      "cut": 87388600,
+      "index": 84894510,
+      "value": 3603538956517305
+    }
+  ]
+}

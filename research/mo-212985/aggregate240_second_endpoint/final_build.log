@@ -1,0 +1,38 @@
+'OMA.S_mo_212985.BitSieve.Certified.aggregate_second_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Aggregate240SecondEndpoint finished in 39,823 seconds (exit 0)
+'OMA.S_mo_212985.BitSieve.Certified.aggregate_second_terminal_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.BitSieve.Certified.aggregate_second_previous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.BitSieve.Certified.aggregate_second_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.BitSieve.Certified.AggregateRows.rows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.BitSieve.aggregate_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.BitSieve.Certified.aggregate_first_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aggregate240SecondBracket finished in 41,575 seconds (exit 0)
+'OMA.S_mo_212985.LowerFactors.Range.AfterSecond.second_skipped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterSecond.second_lower_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterSecond.no_new_lower_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterSecond.certified_through_prime_jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterSecond.certified_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterFirst.certified_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterFirst.following' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterFirst.strict_prime_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Aggregate240CertifiedInterval finished in 41,443 seconds (exit 0)
