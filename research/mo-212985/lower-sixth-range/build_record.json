@@ -1,0 +1,990 @@
+{
+  "complete": true,
+  "manifest_sha256": "5a3e7913d81396f63dbd3722fe5b896b7b94919cc984d9f07bccc4c93704788a",
+  "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "workers": 3,
+  "elapsed_seconds": 338.957,
+  "sum_module_seconds": 29104.848,
+  "axioms": {
+    "clear_before_sixth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fifth_lower_at_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": [
+    {
+      "module": "SixthLowerRangeRows",
+      "source_sha256": "fc6e369bf0ea90d768abcf18067c73a3dc99194b09421d1a171af781ec4ed720",
+      "olean_sha256": "122e38c732c4ef73c1162368c09566aa6d749fd5055778d04770353d25da505d",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 76.646,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerRangeAnchor",
+      "source_sha256": "df8251e5aefdd7e00abc4b6a41f7d61beb445ce55b49c2e862917aa69b7c2aa5",
+      "olean_sha256": "6f611291d7dcc2794dbb55079e5d20fc5ccfa193974e362e09115d5f66fa0c5f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 40.501,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart001",
+      "source_sha256": "0bf3d4188090e5b99ad86ee0cff0a59dfb951f45628daba12dcf2320feedd942",
+      "olean_sha256": "91bfde43904d915a5d09c4fe7cce243ddd91ab99e49426d1622935295840d56a",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 209.231,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart002",
+      "source_sha256": "fa91af20bbb4e9735de103a6cd0dfbc26b2d43114280f813f7a4801e6a55fd16",
+      "olean_sha256": "8a85240840f4d4d202ade54a7324c080e4a8a37ed79894113689363afa212ad0",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 209.566,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart003",
+      "source_sha256": "2beb30fbdec8ef974aa28e16a88aca8fe99354de3f93b4bd92c6a2e70a24dc97",
+      "olean_sha256": "b7e7e89f22ba1783a57cb0a4565af5e8f0f97a860ee2635a99ad958233f647ca",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 210.172,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart004",
+      "source_sha256": "fe7d17ca7a7c31cc61e62ceca6b0c7788bca3e5f00b81adb1a776ee60a359726",
+      "olean_sha256": "01a92bca741b87e384c9872d4da20fbe873838f8f10499d148e57418a4badbeb",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 219.422,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart005",
+      "source_sha256": "c8766abe89fdabc4342d61003b6cb5b51d5d07a5bde8c893d6618813deaa756a",
+      "olean_sha256": "62e200475e863143a8105b3b041e1abdf07f5db7ad204d0c0db408db51d46899",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 219.385,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart006",
+      "source_sha256": "d34919112df930d2ab0ff991adbd810523d36bd15266ab657e2129e4ea46f1ea",
+      "olean_sha256": "481ece8686aa929691df3084d053d373f3ef20a9b324037fa9432932a37c01a9",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 218.561,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart007",
+      "source_sha256": "1ef9f8a920881830c63edd8222370e61d728f45e75d75285e6c819dd930cf005",
+      "olean_sha256": "e461545db25addbb186f996ef76f69a26ec56ef2ed87032b48620d8f208f646b",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 226.792,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart008",
+      "source_sha256": "5ac92f0c55919240252aae947aaa95448c293d7024897f09723b9e1ea98f3aa4",
+      "olean_sha256": "c6cd2df80cd214436878ff50e164e41d716092e4ec2d22475c032c8ef41dae82",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 226.523,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart009",
+      "source_sha256": "fb78cd7bf299422f0ccb750fd8b0d078561b728ba209677403eb357d449d542e",
+      "olean_sha256": "4ca09401481175186f5eced09fc5211d46a52ccb20ff1d387c26721b8543db59",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 226.6,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart010",
+      "source_sha256": "f5a103d49ebaeb4adea2669379cc551803cd35895425bf67941f00949122eddd",
+      "olean_sha256": "f0f1018f7eb15f7342b2ae311f413cdf9bcfd3d873c6249fbcaf26d238c0429a",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 217.585,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart011",
+      "source_sha256": "e4eb045360a399e3f6a8bbbb2a3bfe4e38c827cf8e67d0540d3e7253c26c2a27",
+      "olean_sha256": "9450db77f8830b573c84c777047322affc41741aa944634630e5d7c168b6c1db",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 217.227,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart012",
+      "source_sha256": "6c72a5bf21e3d33c4f756d8dff96991560ba0443f3b41c33578ac985baaef958",
+      "olean_sha256": "17874f5e81b3f7f07ae0fa5536d961bebe0d05a0f181e20f6226c0f3886859bc",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 216.548,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart013",
+      "source_sha256": "ab61f64e8c9d1c8bcb7ef0fa862c497e1ed300560b81bc333d1b10db3fcf7604",
+      "olean_sha256": "aee1ddfe1cea83349140f88448f2565e1dead4ff114f1a598333d73a2b623f5d",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 226.929,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart014",
+      "source_sha256": "7a331c480251c2fabc63aee751d02ce5beff7f28374ba5286df1fc65cb007ad1",
+      "olean_sha256": "bf40bbbb36e1132db8bc8e7e53226896539cf78ac62980601d4fd5d27638345d",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 226.985,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart015",
+      "source_sha256": "a195afe2d8c402603face61914e22ee23c85cfb6650ee5ee1774dfe72ff813bb",
+      "olean_sha256": "f333d3e0f300edf5c88c923e941a94d2db88b9245cfe1783cc328e022f8257a0",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 227.138,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart016",
+      "source_sha256": "d10dbb98cb38af6e70742fbac10a56dc76b30fc9072339ce512eeb2b72ba770a",
+      "olean_sha256": "ef889bd50b49f7766f4caf80efab2c2b14fd61b588e0c22e032dd144ab982793",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 244.549,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart017",
+      "source_sha256": "61890bb35a5fa57c12d4ad76ee6fb22eb22cc8fda75535e091b31cd0cace50d1",
+      "olean_sha256": "69a7e8eb2c6bef6c148f524a8cf0be313c9b1cf3de9960da5293bc1227c4306c",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 244.556,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart018",
+      "source_sha256": "0e254f20c330be4321b2a1aa6fde78987129aa24b39760355171704c559b3861",
+      "olean_sha256": "7e7f58fbead392ac04b0ac1af42ea866aa51495788b94caae7fab6ecb7719279",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 244.912,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart019",
+      "source_sha256": "b87ab3ed7ed6587a271ac737dfa5fcec5d71be0de1d71779cf870f51aa28035f",
+      "olean_sha256": "c2788c812e1b521f454d0bd10c9579e0a411401ec5a6c88e64fab9420e9e19b7",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 402.693,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart020",
+      "source_sha256": "329801e9a67a49892414706e5def1aabf60513b33dcb544580f8c9a99acbacb4",
+      "olean_sha256": "d26e56aabc74c67d46688077c61d77bf3cf31281cfcc83cd74afb65260114dba",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 400.289,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart021",
+      "source_sha256": "809b97eafa708e3f498d2fca215b9bcdbee7cdff72b6f50dba227ecebc8bad4a",
+      "olean_sha256": "b0f53f514ddc54fd3a368b01514f5fc2bea547f6aff5842d503d87015a9dff1b",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 400.385,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart022",
+      "source_sha256": "a19bcb6e2749d3c3d6d6c79e94e455180b8ea74dcdee0752613030c4a4b9d1c9",
+      "olean_sha256": "a4bb5eac435bf8bc0f3b1f4281aa8961f2e20bfa18d32e5522663a8d58a25290",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 237.136,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart023",
+      "source_sha256": "91e46ce500e8c5ad36fc49784e146832d88a14cf1a05a8dd463344a1c06251c9",
+      "olean_sha256": "3a92b10d042b77dbb0641fb563f26a5b87345e6d79dcc2ecd9e30415c4b05f1e",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 237.286,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart024",
+      "source_sha256": "f091c0bd977cf7ac82a1cd3c99ac5f7f6fe6064a665c130ceb8ef09d27a6c996",
+      "olean_sha256": "6d4562db77cb5a76f6987ce55bbc49470e8824f2f9deb770a382511ce88021bc",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 237.035,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart025",
+      "source_sha256": "7399fc2ea90891df702739b9403078bb95601f15e5bb22274b3db86f1c235bba",
+      "olean_sha256": "5cc25b34607f30c7fb5103337337799477ad5010d978a16d11b40e98eec0c860",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 228.014,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart026",
+      "source_sha256": "fba8797f432bcb5fa9a268ddf5001234f9add2aa890af181da2436d67b316e6e",
+      "olean_sha256": "74d09f41c3a963d3721bd3daca13c6b0cfe96c1db5cb585b522ddeca015a4b4f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 227.158,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart027",
+      "source_sha256": "68b4433062a6e06eccdb083b9b8561506d7b839ddf3ee88a9d4a6ccb5bfbf742",
+      "olean_sha256": "14dc32c65af942b478a7c3b7eb71ebe04659f5c8057e7c6270e6a05a0446500f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 227.461,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart028",
+      "source_sha256": "dae998d53a7f0ad66809464770cb7da9bcebcdb2109049e7cfb444c1b6b663d4",
+      "olean_sha256": "9c4ad68232797c7051766d5f88664cc150fff298a88642c47ac0e3eefef2a9c6",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 227.587,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart029",
+      "source_sha256": "e804ca37e4a3eb3645340e404063366839c59640619334837ca85dee7099ed03",
+      "olean_sha256": "c678a9b7570912eb3a971b57ba02aabed302bbbd539ee56d2c5cbc26ae415289",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 227.336,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart030",
+      "source_sha256": "c89ef09c27b1185df39f3952c65586676396bc867cf4c7e48e1af85645b58aaa",
+      "olean_sha256": "e697d655c86f38e5eb1a59c4e3e7b06f179193c6ddd78fa88e0cd3d06a2c942a",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 227.559,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart031",
+      "source_sha256": "37388de473872948de2f55b26a3341f7d0129a1156064fba2251a8c241ded7c8",
+      "olean_sha256": "c407ae0bf6aaf3dac2bd9d67fd71c71ef378dfc4c16da7a767438178e8e52d96",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 219.813,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart032",
+      "source_sha256": "bbb1dfabfd01b720c489efcf0e250420498f4dda91549a8954dd8461f97ff626",
+      "olean_sha256": "99358bf20597448b1ddfe625f27f089936269069076e31393819280038ecbf2f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 218.066,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart033",
+      "source_sha256": "642f10a14a170a29c87fdbed55a97f27b4861cab4229bae0146218d0c6eedf9d",
+      "olean_sha256": "3b17ce2ec8063edc0c41e3c22abcbcacbc6677b40bc47c7b53b538fc6a97315d",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 217.529,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart034",
+      "source_sha256": "6708b373bc1bcd9a03bb999b13e4f4e90f0b64734fde8cf611d47d29c2d24259",
+      "olean_sha256": "b2391c5b74c3b8fc8d3654693e1b4036c323b1070d65792b26af26cf782c4fdd",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 230.283,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart035",
+      "source_sha256": "acd61089f04140be8c93f5279d1b9f2aeef15ed64ab65f5bacf85bf617b0964d",
+      "olean_sha256": "a86f794ce047b5261cdd431fe2097cadfc40e25ec5ea11dc9374d229944f4daa",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 229.618,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart036",
+      "source_sha256": "4c79956509ba86301c804bb1bcfde65e7bc3da1ce94c5f53f922c0a1feedf835",
+      "olean_sha256": "67fe09207979cdf6c27536d29ec3e58cfce89d89a512bda5e9118fd338c9150b",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 231.079,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart037",
+      "source_sha256": "a98761eae10621b97dcbdcc8cabfb960306138af5093e250b3219538c5dea7dc",
+      "olean_sha256": "60de352743cbb5345f6b78def0a80e11cde2ee64e7c5b7780c28cfe296f6c1d1",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 234.029,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart038",
+      "source_sha256": "0d75f927c48ddeb5c4202b854fd54b74ad5c847825d84661a4400c3dc4016bc2",
+      "olean_sha256": "0021b9c3f85db7a9dc63fb01c71989dc770125c232b7682cb9a1cdb84e3a82e0",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 233.186,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart039",
+      "source_sha256": "0cea5d434efd51ca68482ca68e323869a782d04a7618ea22522cb16191fc95ec",
+      "olean_sha256": "7d903e1ed7629b5a476f93c63124d7a45801dba6f0ccd3eb4492bc1278f4ed11",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 233.418,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart040",
+      "source_sha256": "e84c91b15a49bb045508838182f236f944f269e3db384f67eb333767d1216267",
+      "olean_sha256": "7ce4786ce501df1beac3b6d5e6ceaedf76c4801e8142ac48b9200c6a449c97d0",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 224.654,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart041",
+      "source_sha256": "bf270a0e2396a78072c1b88181b83a8ec1f418e5fd92ebd1ad6c55c6b723768d",
+      "olean_sha256": "3dccc2a2b46f50f5f96150d28e1380e98976411ab85ef8f14ca589739ce7821d",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 223.758,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart042",
+      "source_sha256": "9e0f624382808315c111df2c64af792055ec85e7d201767a35f95d241794692f",
+      "olean_sha256": "1a29db02d258c23964535258740ac3b87b577c0d8f0fec4cc25675e181ae5778",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 224.511,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart043",
+      "source_sha256": "b994d54e1180cac8d597b54e1ffc3b98ac55c71fd22a23f446e71a988420e40b",
+      "olean_sha256": "e359e80c353751f39c651cd2ba4dd671e8d5b6254f0028454882be87c6285990",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 228.942,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart044",
+      "source_sha256": "93fa65a5c238781527c2c17072c9db2ee4890d36e94a971c52ff356ada39a216",
+      "olean_sha256": "80da0b7f52d3ee69c3470683ff037338e1344dc85b6bd43e3dce732891748f98",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 228.834,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart045",
+      "source_sha256": "327aa9a817466dab6829def865757992a5efeb8d61dce899f5d9c8bd8f2a3588",
+      "olean_sha256": "4fb6e712093d6e001a6e7e8afc7ddd822620beae0a506cda196b0a9f01c1177e",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 229.2,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart046",
+      "source_sha256": "2a155153265d5277d97ff8bc435003f2d15a3f8ba667ecc3a109fdf134408888",
+      "olean_sha256": "3db474924430319f6e9f16cec7b7f95895d9aa69e0d2121850542abb14742b39",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 230.784,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart047",
+      "source_sha256": "dddaa006adfbe3f8133449234cd18450b96d8a6f3217112d776e00d0f1a82b61",
+      "olean_sha256": "5043afb02da65dfbc661fae2eec99554cbc658504c478cd338f0af84f2ce8224",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 231.232,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart048",
+      "source_sha256": "32f8a0446e63a5261861e4d33f191c19a73b632dd2930ca335cda8c1b40ae9cc",
+      "olean_sha256": "1ef92de508a555901d596963bacb934f01e14ddc73116b6a6cf58b75a1ceb956",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 231.617,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart049",
+      "source_sha256": "7deb8355508bbcf855c028cd6aff9b1232b43aa2b558db2a4ee0b2ad5d51882e",
+      "olean_sha256": "44259976bcd4535548bcd1269cfe97c83d92b67a689fa77f39a9a607512b1ff2",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 240.564,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart050",
+      "source_sha256": "e7e712cc1bc62e0c859428255c99bd6f23bcc536ca00fbff233fea4659c6c3bb",
+      "olean_sha256": "a5a7879cd707f3498937732433d245550df1f5465de8f827607438e6ad62ddea",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 240.206,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart051",
+      "source_sha256": "875db3f120c5927632368585adbccfec4826d18ed48f7b3cfd96b7c4a3ce8c08",
+      "olean_sha256": "ae1bd22cf083a9f1c5da9b23660dfbd773f5364156d7ec703ca2a07b0267d414",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 241.175,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart052",
+      "source_sha256": "08761bada9844e26322b505ee73d882273ec7754b5a43a37b13035c386423117",
+      "olean_sha256": "0ea972ae2a4805c5de47347f21256c927a886d32e3a456cd07fe7fad95264152",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 259.053,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart053",
+      "source_sha256": "14615d5eed7d40a0bc773c65af61ec68dd7928d39d10dbda838cfcaa71f88877",
+      "olean_sha256": "99bfa30a4917db858ce982e5a3856988c2383504f3b2757dfe9f517d7a8ac37d",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 259.528,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart054",
+      "source_sha256": "dceb69768fd831627104bc38fb9b0c37e7106444e8944eb000be76245c77c388",
+      "olean_sha256": "77b22ef91fa35b6a120e59b0eee1631a236fb173795089e3b60ade6398e7a0a3",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 261.056,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart055",
+      "source_sha256": "f9709692cd46ebad7b9674a20ae5f4d1ee83a36b1f44544b3251e130c26cf82d",
+      "olean_sha256": "3ffd65390c6b900e5b55a8f930d4e74f7a8ddffce4b3a98349652cf294940da1",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 230.79,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart056",
+      "source_sha256": "1797ae402c0383037b9bb4a745ab805fba7c7dcfb376181a126b87d65f384f4f",
+      "olean_sha256": "761b57969bf4c97d20bb43711862c87f81869b29d6f25a9570517bbb891ce1bb",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 231.071,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart057",
+      "source_sha256": "61b65c56fa6a2fb6592fc2a8ae512e1d1505e23871054ac40af8c2e871cc20a5",
+      "olean_sha256": "3566552b81d59adfb1db31d6d226ff12cfc3cc54a52a5ca052121a4ffc04170f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 230.242,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart058",
+      "source_sha256": "bdd6492e86148ab7aa9b7a25cf5d0d787a578d5140339ff955f10a318c3921ef",
+      "olean_sha256": "bcf3419fcdf8b8e03ee720b800d5c0218ee7856b3a9cb09e7587adce0d1483c9",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 220.87,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart059",
+      "source_sha256": "e31fa5e1a7d507f351f033646aff6aa71feffc0f168afc0aa31e5a390792a85d",
+      "olean_sha256": "8748554b60eda08b3a65f7275b83d7473feb3c8837534239df3e2ee66f0b440e",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 220.801,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart060",
+      "source_sha256": "cf7c0f6781acb5e72d984400d9382982b68c8e50b260e23e77aa8ed160233102",
+      "olean_sha256": "a9dc25ca86cf1ae5a11a9813112379f7562ba05dbb1a920aad11cfb16a4c0dc5",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 220.751,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart061",
+      "source_sha256": "35fd5e8d93c6516d62a75174d5e6fc1db545055205da943d4600e3e3f84192ce",
+      "olean_sha256": "b5223c3598ad573cc94f280186f5e742512cd9a0fee0576de173273de5ba8c65",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 238.465,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart062",
+      "source_sha256": "29a96030bf9ee38c8c76541849dc47ec9ae44596c30aab8ef4c495d9f370f1a8",
+      "olean_sha256": "92f56bd3c7a07442477c692de8b86a81fb86f80046ea2d9ecbc06afee1bf7931",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 238.992,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart063",
+      "source_sha256": "6b9703c4cb41c2d62f469ca462ded39bcbceac70678ffd2f9d265c56543768d0",
+      "olean_sha256": "b6d77c9c0749c9a53efa0da0303f14363ee58ad81a94a4b8b3c752af92be91e3",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 238.832,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart064",
+      "source_sha256": "32638a6a43a9b803c00ccc4125caaf0537607bb97ea4a8200218fb981ab290a9",
+      "olean_sha256": "9c88c0ae3cbdbf4b4e4ff834d1a48f071a5a1523ac0a0ec570a54c1f39a09bac",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 224.941,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart065",
+      "source_sha256": "7e112e43c994a367b47de441979c6d62b923faa8d738358d701ca886367b48c4",
+      "olean_sha256": "ec829347797cdd17019166174c3022dbbf721bb8907d4999d0516e9d57230729",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 224.512,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart066",
+      "source_sha256": "ab6dd9fd8c034b7d1b3967e729b907bbaa25bac2c5e183b8c3f0230fdeb1e0fa",
+      "olean_sha256": "46fb9ac6afda46a3320118506de634da15575aec81ca628b20bc13e55ac84577",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 224.78,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart067",
+      "source_sha256": "5007bc182da675ee91d6168825b36852b6205fd0c77cdba63a5e4ab41424910e",
+      "olean_sha256": "053393a140f7bc06fbdcb594afbd7cb6a56fef06936daf1e4e264f382dbec75a",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 210.787,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart068",
+      "source_sha256": "81b27627d49c23de4c840d873a2257b2424959f58d228dd43055f6e98662dc49",
+      "olean_sha256": "0d73fdd2ffc9cbffe3b6d8d689c1cb8cdbb230c8c3a61100929f2915a47a97cc",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 210.719,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart069",
+      "source_sha256": "6b5808dcecfb79c6c36d593155f0ce7d922ccf96bece3f977bb5ecce5d3945ee",
+      "olean_sha256": "58c54206772211d4154a02e267e87810d83b08b86453edca4ec2ea46d57c1898",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 232.536,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart070",
+      "source_sha256": "8053c2ecc33716286c654404809782a0713fd5796deb9314b3166a96d4f4c340",
+      "olean_sha256": "453e8f675d78da51ca72281596e23d8d4e6661c016eedbc7e8af086716682c0a",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 662.657,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart071",
+      "source_sha256": "23cfd091422caa2b8ac763329bca1db96bd80e99251ea5513ba763aba01fa037",
+      "olean_sha256": "a2c55f5d0fb8ae8ccc47e0e6171d50e8c7ca13e7e80b55d2bb66a070dd5ae83c",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 662.741,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart072",
+      "source_sha256": "84f59aacfc0c49719161c460e68576ad53eb75ece629eebebe319c84a7ca4f20",
+      "olean_sha256": "60c0b7db57b2a86a04fe604065091eade79c9b56c8403d167c625525d20e0e16",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 662.308,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart073",
+      "source_sha256": "3cba8240fd6d7e01b6d61ccfa6b8fcd27cd33266681aaa67225ee69113264247",
+      "olean_sha256": "9d170b2e4215cdfafefeeed27c2165716beb677679973dc8072581b74a445766",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 230.143,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart074",
+      "source_sha256": "9174424486f9299de671392c2938d6a889256d3a257077cd7376dd01860f6449",
+      "olean_sha256": "264060329eedbe3ee2ed5c6c879eeaa9ac93ec4c543f8c65f6cc59aac379f2c2",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 230.132,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart075",
+      "source_sha256": "40ad3b99754511d6d66d096076c60cbc4ab6a125fff943a501701193c23a1a6c",
+      "olean_sha256": "6c1cf1a531b9b57a013e23343185b9a378bffad3f8d3fff0f80487e82d06a4d4",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 207.044,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart076",
+      "source_sha256": "f7805deadcde4981521f1aece83b96798372b76ec665022299731a915472070d",
+      "olean_sha256": "dd8c85dbc88094adf50478026a8eefd70dc386fb9bd9f4ba3f72ac51d71809cd",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 208.6,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart077",
+      "source_sha256": "e77a29745d93e0f336fb7066f632807eb610658951262f43d19a186e558803dd",
+      "olean_sha256": "f98e570021da5ae97d66ad434066a6b6e4c06041bd7c376844fd19b104657fca",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 213.856,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart078",
+      "source_sha256": "45749498a161a39baa9c2e2c91c0034b61c487da6c14a4374f53aa85836dfcc3",
+      "olean_sha256": "febfed4b6bec19270aa0f5c080c341607c1a9fde9ef057dbc6e5a9f23a2e4e07",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 215.808,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart079",
+      "source_sha256": "0b6753586f44f1d7626b015fbf6029a65fdefaf05409f90c35e75c165bd4bff9",
+      "olean_sha256": "3f887f6eb9c7a612dbcb0dc69b4004588069af2b4dd607c175e3a58d73cf1a45",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 219.742,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart080",
+      "source_sha256": "33e3ce2e0eaebf531c4e554fcd1bbbfc21004deefc164aac02f2e20e2697a728",
+      "olean_sha256": "b20ebf168faeb927ab67be2ab1f349708f7d5dc36d9f4162aa46c8f2ff56684f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 221.541,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart081",
+      "source_sha256": "1b0c85b1f25c84d57b3119b28de6dfc217f53df79be9048b47cd9e9bb2ec5d5a",
+      "olean_sha256": "1fed39551fe4bb23c7821475cb73098367bab32e33def38ee5e67966f7260272",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 237.058,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart082",
+      "source_sha256": "af760c40b6b627118d7dfd893694d492b5d3393c3ebbef153a930062e446a61f",
+      "olean_sha256": "3d961bcfaa1b3b1e6f51d233f17614d3be6df1b5bf1a425e0b2d6ac40f60aaea",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 237.551,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart083",
+      "source_sha256": "969ffbae9b4cd5bb9841523f2012f88b709c6d672b8d6ec8b47d8bb1d92be106",
+      "olean_sha256": "7265b8f3b5cb3e882991c3a9800ad8bdd2f1094af2596557ad6da3ca8e9836b6",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 251.377,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart084",
+      "source_sha256": "ab7298b23a5579d1e7df89d825cc9f6bf2ad604442454308d196d431b053ebdc",
+      "olean_sha256": "2d98aaa7e78d1d734b2819e8b12d582c673da21ba04d4cbf8c49f7e32c66608f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 253.14,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart085",
+      "source_sha256": "9fd52cf16cf8aa65c932a3bff940f80fa7bff1f66260f7a67f18b08e68db0fed",
+      "olean_sha256": "a7f5ce7c6bf568b4902fbb4fb35b79b780c0bbe1184ca71aeec21ea73cb8ab39",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 237.951,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart086",
+      "source_sha256": "e98616831be7ccb4ba6a69fb6e577e50e9c335efbbd253f61f552014285ccabc",
+      "olean_sha256": "7f57933b9e1d281edae8060d69f0bf94982e9f7790a4ee18de621a846b9a690b",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 238.166,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart087",
+      "source_sha256": "42c2a0bbbbd3d899d3872bc373d14de3cb80ad3c52205dfe483a07850903076b",
+      "olean_sha256": "4225bf6227b185ed6fbf8b3ff33ee18a3bbc2e9556b35a737ee1bf7708c71c36",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 228.522,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart088",
+      "source_sha256": "976483e68f94cd062e33d862411c8dca3c2c561071f8b1e6da3a0dc0801310f4",
+      "olean_sha256": "57c61b90e2dbb266630bff7bed4f046094110909ddcaa8ff7022e7ed79adbcc7",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 228.516,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart089",
+      "source_sha256": "ec57c6c558113ca4765f3b59e7c1f315400fc00d7146a55bac6fb4f0ccb909fd",
+      "olean_sha256": "bd44bcba3fceab8f54eb21a1d95bac515cba3f79234cb0baf7bee90aedd4a04b",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 226.975,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart090",
+      "source_sha256": "ddd8f94f0777eb0f738e5affd735fe07f88bfecba4eff413daef58ed2c4d39e8",
+      "olean_sha256": "e63b78439823da7369411d4b975240047864a64dd0e5213f3967a9360c1faa87",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 228.242,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart091",
+      "source_sha256": "0af0fbc129ffdf991859555dd7e35c68a7d6f299bfb881f7552239f429887945",
+      "olean_sha256": "74a153d2be2b8d88bf57aa30799e41d68aefcdbd69190fd08e75a5a569cd14e2",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 220.926,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart092",
+      "source_sha256": "a1f7e6fc6dcf52e0f35831162fbdb0c320290d8cfa6cbbeaff059590f1dbc98f",
+      "olean_sha256": "015b2d54f11b36b28fc5c652baf8862f6174028678c68078a651c8b4b083fafc",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 221.671,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart093",
+      "source_sha256": "2a1df1fe3651310ba10cd264044c3963afe4da29c4a2f0fc84b42e017721f71d",
+      "olean_sha256": "bf4b462984695edbdc56eca89f96ab6cb05e26a2bf00166c5736ce83c8f81673",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 231.087,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart094",
+      "source_sha256": "3b3c50c2ce45071bf60bc393d7c467321c91072700b09c874b695d51b5d0e802",
+      "olean_sha256": "4ea11f0444c11776e3c80a64cde629a89f7f2f7c06edc9b709157aa3e0c465cf",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 231.792,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart095",
+      "source_sha256": "d35e4acb6304f41b5fd99a97b77cc335223d03586807360f57b0e35bafe72fc8",
+      "olean_sha256": "2138d7ff1d7c928dd3a6e88f5ac992698c0596170304745e334348b5c0ce84e5",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 230.44,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart096",
+      "source_sha256": "3bdfe595db312324025fc8353e871a1b72ff53133697a5a952c34816934b6d16",
+      "olean_sha256": "32f79e6377939c89f81929923f9c7b5585e18307e643309a976fc574593d3786",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 227.664,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart097",
+      "source_sha256": "fd94ba235bb4a0b2af11e8e1cbc073427abaa7f60f96af6977bbda195a3bf018",
+      "olean_sha256": "2797e13b711dcd54e5d1cacb2b26ee0938f7b0767db3b9bb802188ca99e27d2f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 217.786,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart098",
+      "source_sha256": "8db1749be38d0efa710f06f3c50101cfbb72108491badbb841eaf4d215baae4f",
+      "olean_sha256": "694fca3684d1d9b2cd1ae50721df4444fcf3c05aeadb038e2c13b3f02aea43cc",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 218.545,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart099",
+      "source_sha256": "bae160db6490e3ad9657bc740a6c2df4c0efc1c8294649eaf665e0cdcefbede5",
+      "olean_sha256": "511156abe76505ce66d0cc59dc3a8091b3dcabd565acb1ca3c4d9ea8669f299f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 224.595,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart100",
+      "source_sha256": "2851eac5f35482cd9d70686416eaa8060abe71df5183228d901b0a65c33e7eae",
+      "olean_sha256": "2a3c3ce3164f946bebb5f31bcb5e66b396e851ae1eb6e91a70445c028547e160",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 224.722,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart101",
+      "source_sha256": "7092b8b398f561e253db5bec8d79472af7f95f9ac69e43dc6fd7c55e7ab0ab6e",
+      "olean_sha256": "923497d775a80e575586cd0397595058b7e31aad1f351b9dcfe92503bb58eec1",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 223.906,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart102",
+      "source_sha256": "718ff31a8412460d4e904c32b4dda8db5e66e1e40f7a6793dd03bf44febce33b",
+      "olean_sha256": "0007d5871babcf68b7b2954404d93196c0c69ee44390c962abef74352e92d53e",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 223.526,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart103",
+      "source_sha256": "673cffc1ba8cde52358a9a1b10cfec1d6460ce3d391b9a5b0195409588923828",
+      "olean_sha256": "f4ae74541707d7d12a6e22eba07892c9af030f94116e575c0b5db7b4bdb2ee45",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 234.541,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart104",
+      "source_sha256": "2a32d616c151ec6e73650b1950934579707a6ff4765b55e210279e30ecb8aa4e",
+      "olean_sha256": "31c679e222c00f1bc4c5f64148885d5e0cc6253d14d311b0ee672801f7becdc6",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 235.166,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart105",
+      "source_sha256": "1a73bda8f29cb65a1504037709a6da3906bd7041a482a9fe34ed595cafd197a8",
+      "olean_sha256": "bca7f0b905ae6522754b1c58f3dbcbb9c850986218f38b6df20b3a0934fd9db2",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 463.965,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart106",
+      "source_sha256": "972a4095161f38947f5ead50502c9de9faf1d85022047d75d08cc01e5a315dc3",
+      "olean_sha256": "bcf263dc161f705c2d8a8d5234b6ca02d34f4338b937b29f4053133d746a6e1a",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 553.567,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart107",
+      "source_sha256": "33d193d695865f82aa977d07b6887e23eec2d2c8c977d5afc5c77545b18c7d46",
+      "olean_sha256": "c5c59bf474f6314d5d3e885ec7838433d041d86c36d184f64b35e623f22dcf95",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 246.202,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart108",
+      "source_sha256": "23015a98659f24a749d904e5cc720da29fc999fa18a94e33490d4ed63fb8bca4",
+      "olean_sha256": "c0e806f559b50e9e9144462b74457d6baa5418d73d1ffff33c02a0a9ab1cb777",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 236.402,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart109",
+      "source_sha256": "7440e6cf68869e2c3b2122b20396a7105b3dfe23753301d89ddf13324c080ae2",
+      "olean_sha256": "b57fabe08cd2c975012a30cf1b19a91d9e11713fe5447cf888ba6fa82509ed78",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 221.459,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart110",
+      "source_sha256": "a41c3570d39112e063d4fbe21836bb92a4a7ee11b4d640628a8ae8f53a84a0d9",
+      "olean_sha256": "a164e13252df1d87f9baa22dd4e5618d77cf51e0b4ff051ca61fd4ce7fe6e19c",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 214.775,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart111",
+      "source_sha256": "643f309ceb8443f7bfdff2f7f8c518ca02dcda684dabfd0241673397e211d929",
+      "olean_sha256": "c25190d76ec227e647bea5e4166cb5dd42cbe27a5e315b3aad1b61f81e3c30bf",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 213.974,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart112",
+      "source_sha256": "15010d5fc992c6045051f013a53d4e8bf5b3515cc69a54448e4d2eb54284531a",
+      "olean_sha256": "4ad679c3b4bbe948f71251ed784f497e0d389c0ed7a11e72f564fe3a0c2338d1",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 224.526,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart113",
+      "source_sha256": "8108c2b8a131fa8f85d3c85c4e73ba1493d1a7b0acdbff4ce0dee82121e515f8",
+      "olean_sha256": "d74316a9d08d74224a055fc043234469f47ae563e8a640616528cb0f5ee347b9",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 224.509,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart114",
+      "source_sha256": "cd2efec90062c799de6a25a8a2d1f9342f230b0e3ee91cf50546603fccd1da14",
+      "olean_sha256": "629b9636a189c97f9965fb83b9269d6f9134f2beb137174bcf4064e6f19191bd",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 218.977,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart115",
+      "source_sha256": "791f392dcb7e3233eb828cec4042a70a24721ada27ddaea5e354a1c5385d8c0a",
+      "olean_sha256": "57268b92d583ac1d26ee46245cdd72ddc349de7063768a6e02437ab27754f637",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 216.027,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart116",
+      "source_sha256": "583e1204b736e24cecae3c747146433e23d2ed5975fd2c3d67b845b8b7d80207",
+      "olean_sha256": "5229ccfb67c2eac2a92722517ab96ae22682e991af2b7a0ba485c165a7cf8411",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 210.987,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerPart117",
+      "source_sha256": "dacec290ae2a1c174f303131bd40aea68e77d1955f9a97be300f155f216e7a87",
+      "olean_sha256": "9408c5f066e6a61def67ec83f1d019143cbe7cf32730b35c9b508cc13ec5bd38",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 73.77,
+      "attempt": 1
+    },
+    {
+      "module": "SixthLowerRangeCertificate",
+      "source_sha256": "253c9fcaadb880ce1cefa6ca4b0fc8b69a3ed54111ad1cb989a6171481384f64",
+      "olean_sha256": "fd91581ea29a41a800d144e7f7ba1790452c4c2c7853107b613979718d9804c5",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 43.962,
+      "attempt": 1
+    },
+    {
+      "module": "AuditSixthLowerRange",
+      "source_sha256": "d444821b904e8d79ee4f1514ad0429d5d3715e4346584cd28ce6b7e14406b3bf",
+      "olean_sha256": "ef0e2b1b4b918af756ac6538690c55a595866f73df48e06026062bf074cae256",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 42.318,
+      "attempt": 1
+    }
+  ]
+}

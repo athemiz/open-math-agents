@@ -1,0 +1,49 @@
+{
+  "start": 663438922,
+  "finish": 663471690,
+  "starting_prime_sum": 11115079490265619,
+  "final_prime_sum": 11116146989767888,
+  "primes": 1609,
+  "direct_nonprime_cutoffs": 31159,
+  "blocks": 64,
+  "block_width": 512,
+  "residue_tests": 836,
+  "factor_candidates": 774,
+  "resolution": {
+    "256": {
+      "total": 512,
+      "clear": 510,
+      "clear_with_exact_envelope": 512
+    },
+    "512": {
+      "total": 256,
+      "clear": 252,
+      "clear_with_exact_envelope": 256
+    },
+    "1024": {
+      "total": 128,
+      "clear": 108,
+      "clear_with_exact_envelope": 127
+    },
+    "2048": {
+      "total": 64,
+      "clear": 10,
+      "clear_with_exact_envelope": 61
+    },
+    "4096": {
+      "total": 32,
+      "clear": 0,
+      "clear_with_exact_envelope": 14
+    },
+    "8192": {
+      "total": 16,
+      "clear": 0,
+      "clear_with_exact_envelope": 0
+    }
+  },
+  "sources_sha256": {
+    "BlockAnchor": "476ff642d4fbcb1d1d0ff68a8da66f07dbe2f3148f3b04d6ec6308d2727239ca",
+    "BlockWindow": "f7d6046fee809d4ebdab924f25443c7b5d27ce99f0bda39bec79770ef5e82ce5",
+    "BlockFactorBench": "9a10529c3c113781673c7c43a4978016d0e73624cdb3791d0607628d068eb46a"
+  }
+}

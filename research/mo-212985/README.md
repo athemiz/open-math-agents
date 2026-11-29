@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 83,568,312,562,891,379**. Two finite search methods and independent endpoint checks give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Formal theorem](SixthCrossingAndWindows.md) · [Computational coverage](ContinuousCoverage36200.md).
+Lean proves that **28 is the only common value through 208,981,195,057,696,006**. Two search methods and independent endpoint checks give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Continuous Lean theorem](SingletonThroughSixth.md) · [Computational coverage](ContinuousCoverage36200.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -430,3 +430,7 @@ Strictly adjacent grid levels around the true prime endpoint have label differen
 ## One candidate per prime jump at all heights
 
 For every prime, its entire half-open jump contains at most one value common to the official triangular and nonprime sum sets. Lean checks all cutoffs. A separate sieve gives the 17 small positive candidates and their distinct jumps. [Theorem, examples and proof](OneLowerValuePerPrimeJump.md).
+
+## Continuous formal interval through 208,981,195,057,696,006
+
+The lower certificate covers every nonprime cutoff strictly after 419,791,181 through 663,430,729. This joins the previous continuous interval to the sixth prime window. A second cutoff certificate extends the range beyond that window. [Combined theorems and reproduction](SingletonThroughSixth.md).

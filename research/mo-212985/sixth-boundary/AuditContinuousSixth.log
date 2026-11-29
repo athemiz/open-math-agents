@@ -1,0 +1,3 @@
+'OMA.S_mo_212985.LowerFactors.Range.SixthBoundary.singleton_through_sixth_prime_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

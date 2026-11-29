@@ -1,0 +1,9 @@
+'OMA.S_mo_212985.LowerFactors.Range.BeforeSixth.fifth_lower_at_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.BeforeSixth.checked_before_sixth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.BeforeSixth.clear_before_sixth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

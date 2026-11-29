@@ -1,0 +1,59 @@
+{
+  "workers": 1,
+  "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "modules": {
+    "BlockReject": {
+      "seconds": 52.398,
+      "source_sha256": "dba586ade25d2dc5f6402d2039157d082f421dcd9eb6fdab6108d2239f024dc2",
+      "object_sha256": "b3e527558c4df797c09098c5574eddfd6ef51bb744af2386c18115f5d1ef61b6",
+      "checked_axioms": {
+        "OMA.S_mo_212985.LowerBlockKernel.reject_block": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.LowerBlockKernel.extend_aggregate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "BlockAnchor": {
+      "seconds": 55.002,
+      "source_sha256": "476ff642d4fbcb1d1d0ff68a8da66f07dbe2f3148f3b04d6ec6308d2727239ca",
+      "object_sha256": "7a144f7f56badb10ad43ed5f8e089602b84a549fad480b747cfd33ba95246ff6",
+      "checked_axioms": {
+        "OMA.S_mo_212985.LowerBlockKernel.pilot_start": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "BlockWindow": {
+      "seconds": 53.465,
+      "source_sha256": "f7d6046fee809d4ebdab924f25443c7b5d27ce99f0bda39bec79770ef5e82ce5",
+      "object_sha256": "5816452e3c59dc2ab097bac8f0d5be076c65f5044c4397d08adf50a6f66a80ed",
+      "checked_axioms": {
+        "OMA.S_mo_212985.LowerBlockKernel.aggregate_scan": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "BlockFactorBench": {
+      "seconds": 48.728,
+      "source_sha256": "9a10529c3c113781673c7c43a4978016d0e73624cdb3791d0607628d068eb46a",
+      "object_sha256": "1d1f1617ee66d262a53a101dab74aaacade05b2e82975cd394776a7f0687cebc",
+      "checked_axioms": {
+        "OMA.S_mo_212985.LowerBlockKernel.factor_scan": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}
