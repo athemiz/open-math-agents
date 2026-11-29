@@ -546,3 +546,7 @@ Two exact comparison methods evaluated 99,549,396,794 consecutive new prime pref
 ## Counting prime cutoffs in a dyadic band under the Riemann hypothesis
 
 The research argument gives N(X) = O(X^(51/86) (log X)^C) under the Riemann hypothesis, for upper prime cutoffs in [X,2X). The estimate in terms of the common value up to V has exponent 51/172. The proof uses Huang's rational-point estimate and low zeros in the curve approximation. Exact fraction arithmetic checks the seventeen competing exponents. This upper bound allows further isolated coincidences. [Conditional argument and assumptions](conjectura-nov29/estimativa-da-cauda/ExactCount51Over86.md).
+
+## An intrinsic square divisor of the actual sums and a formal catalog test
+
+At any triangular nonprime prefix, the gcd of the lower prime sum with the squared center of either endpoint equals the square of the gcd of the gap factors. A nonsquare gcd rules out a triple, including at two of the thirteen observed two-way coincidences. Any odd divisor of the target discriminant larger than the upper prime decides exact equality at that crossing. Lean verifies both statements and proves that 28 is the only triangular member of the thirteen-value list. A separate analysis gives all index classes when the lower sum is an odd prime power. [Gcd, crossing and reproducible counts](conjectura-nov29/potencia-no-modulo/IntrinsicDivisor.md) · [Odd prime powers](conjectura-nov29/potencia-no-modulo/RaizesNaPotencia.md) · [Kernel-checked catalog theorem](conjectura-nov29/intersecoes-distantes/CatalogSquares.lean).
