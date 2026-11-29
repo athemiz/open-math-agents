@@ -1,0 +1,175 @@
+{
+  "defect_limit": 4096,
+  "max_depth": 9,
+  "directions": [
+    {
+      "direction": [
+        26,
+        280,
+        1605
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 0
+      },
+      "minimum_gap_scaled": 774373519471,
+      "remaining": []
+    },
+    {
+      "direction": [
+        26,
+        282,
+        1627
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 1
+      },
+      "minimum_gap_scaled": 552474051482,
+      "remaining": []
+    },
+    {
+      "direction": [
+        18,
+        197,
+        1146
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 0
+      },
+      "minimum_gap_scaled": 1475394066742,
+      "remaining": []
+    },
+    {
+      "direction": [
+        25,
+        274,
+        1596
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 0
+      },
+      "minimum_gap_scaled": 2787616365954,
+      "remaining": []
+    },
+    {
+      "direction": [
+        21,
+        239,
+        1441
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 0
+      },
+      "minimum_gap_scaled": 3036007558414,
+      "remaining": []
+    },
+    {
+      "direction": [
+        23,
+        262,
+        1581
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 1
+      },
+      "minimum_gap_scaled": 107869405601,
+      "remaining": []
+    },
+    {
+      "direction": [
+        25,
+        285,
+        1721
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 0
+      },
+      "minimum_gap_scaled": 809893157146,
+      "remaining": []
+    },
+    {
+      "direction": [
+        21,
+        247,
+        1535
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 0
+      },
+      "minimum_gap_scaled": 1699665079743,
+      "remaining": []
+    },
+    {
+      "direction": [
+        17,
+        209,
+        1353
+      ],
+      "cuts": {
+        "B": 0,
+        "p": 1
+      },
+      "minimum_gap_scaled": 1435791561483,
+      "remaining": []
+    },
+    {
+      "direction": [
+        24,
+        311,
+        2114
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 0
+      },
+      "minimum_gap_scaled": 207566101919,
+      "remaining": []
+    },
+    {
+      "direction": [
+        18,
+        251,
+        1827
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 1
+      },
+      "minimum_gap_scaled": 49647459898,
+      "remaining": []
+    },
+    {
+      "direction": [
+        18,
+        258,
+        1927
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 1
+      },
+      "minimum_gap_scaled": 65366246737,
+      "remaining": []
+    },
+    {
+      "direction": [
+        14,
+        206,
+        1577
+      ],
+      "cuts": {
+        "B": 1,
+        "p": 1
+      },
+      "minimum_gap_scaled": 31718308055,
+      "remaining": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "band": {
+    "minimum_log": 10000,
+    "maximum_log_log": 2052
+  },
+  "rows": [
+    {
+      "n": 1,
+      "labels": 4104,
+      "integer_candidates": 13,
+      "fine_checks": [
+        {
+          "h": 19,
+          "k": 297,
+          "w": 44115,
+          "cells": 1
+        },
+        {
+          "h": 23,
+          "k": 807,
+          "w": 325637,
+          "cells": 1
+        }
+      ]
+    }
+  ]
+}

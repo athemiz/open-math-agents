@@ -1,0 +1,50 @@
+{
+  "ticks_per_unit": 10000000,
+  "directions": [
+    {
+      "direction": [
+        7,
+        85,
+        544
+      ],
+      "interval_ticks": [
+        406420995,
+        406422015
+      ],
+      "cells_at_B": 1,
+      "cells_at_p": 1,
+      "leaves": [
+        {
+          "dyadic_path": "0",
+          "cut": "B",
+          "margin_floor_scaled_by_1e17": 445687482
+        },
+        {
+          "dyadic_path": "1",
+          "cut": "p",
+          "margin_floor_scaled_by_1e17": 310094942
+        }
+      ]
+    },
+    {
+      "direction": [
+        10,
+        179,
+        1650
+      ],
+      "interval_ticks": [
+        842661762,
+        842661912
+      ],
+      "cells_at_B": 1,
+      "cells_at_p": 0,
+      "leaves": [
+        {
+          "dyadic_path": "",
+          "cut": "B",
+          "margin_floor_scaled_by_1e17": 3909857
+        }
+      ]
+    }
+  ]
+}

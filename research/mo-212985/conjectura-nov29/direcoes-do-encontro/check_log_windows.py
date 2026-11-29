@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent/"intervalos-entre-triplas"))
 from check_unit_increment import log_bounds
 
-SCALE = 10**26
+SCALE = 10**64
 
 
 def lower(x):
@@ -56,33 +56,41 @@ def prime_mass(u,upper_end):
     return u+(u*u+u**3)/2+(F(21,25) if upper_end else F(33,50))*u**4+F(3,2)*u**5+F(15,4)*u**6
 
 
-def cell(l,r,cap):
-    # The first upper multiplier has square >3r+30 and logarithm <6.
-    assert 31 <= l < r <= 10000
+def initial_enclosure(a,b,degree):
+    bound=prime_count if degree==1 else prime_mass
+    return bound(1/b,False),bound(1/a,True)
+
+
+def cell(l,r,cap,enclose=initial_enclosure,first_n=1):
+    # With qu < r, the initial upper mass exceeds (3r+30)/(2r).
+    assert 31 <= l < r
     tiny=F(1,10**max(13,min(80,floor(l/3))))
-    vl,vu=prime_mass(1/r,False),prime_mass(1/l,True)
+    vl,vu=enclose(l,r,2)
     cl,cu=1-vu,1+tiny-vl
     ql,qu=F(1),F(isqrt(3*ceil(r)+30)+1)
-    assert qu < 200 and qu*qu>3*r+30
+    assert qu < r and qu*qu>3*r+30
     for _ in range(5):
         pl=l+log_q(ql)[0]
         pu=r+log_q(qu)[1]
-        ql=max(ql,sqrt_lo(cl/prime_mass(1/pl,True)))
-        qu=min(qu,sqrt_lo(cu/prime_mass(1/pu,False))+F(1,SCALE))
+        mass_lo,mass_hi=enclose(pl,pu,2)
+        ql=max(ql,sqrt_lo(cl/mass_hi))
+        qu=min(qu,sqrt_lo(cu/mass_lo)+F(1,SCALE))
     pl=l+log_q(ql)[0]
     pu=r+log_q(qu)[1]
-    il=lower(ql*prime_count(1/pu,False)-5*tiny)
-    iu=upper(qu*prime_count(1/pl,True))
+    count_lo,count_hi=enclose(pl,pu,1)
+    il=lower(ql*count_lo-5*tiny)
+    iu=upper(qu*count_hi)
     # g/B = V(B)/(1+1/B+t/B). From (t+1/2)^2/B^2 = 2C(B)/B^2 + 1/(4B^2).
     tl=sqrt_lo(cl)-tiny
     tu=sqrt_lo(cu+tiny*tiny/4)+F(1,SCALE)
     gl,gu=lower(vl/(1+tiny+tu)),upper(vu/(1+tl))
-    dl=lower(prime_count(1/r,False)-gu-2*tiny)
-    du=upper(prime_count(1/l,True)-gl)
+    count_lo,count_hi=enclose(l,r,1)
+    dl=lower(count_lo-gu-2*tiny)
+    du=upper(count_hi-gl)
     wl,wu=lower(tl-7*tiny),upper(tu)
     assert min(il,dl,wl)>0
     out=[]
-    for n in range(1,cap+1):
+    for n in range(first_n,cap+1):
         for k in range(ceil(n*il/du),floor(n*iu/dl)+1):
             wmin=max(ceil(n*wl/du),ceil(k*wl/iu))
             wmax=min(floor(n*wu/dl),floor(k*wu/il))

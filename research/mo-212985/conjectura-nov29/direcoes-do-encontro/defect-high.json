@@ -1,0 +1,110 @@
+{
+  "defect_limit": 4096,
+  "data": [
+    {
+      "n": 11,
+      "candidates": 11202,
+      "fine_checks": 1057
+    },
+    {
+      "n": 12,
+      "candidates": 8853,
+      "fine_checks": 839
+    },
+    {
+      "n": 13,
+      "candidates": 15014,
+      "fine_checks": 1452
+    },
+    {
+      "n": 14,
+      "candidates": 12252,
+      "fine_checks": 1186
+    },
+    {
+      "n": 15,
+      "candidates": 15074,
+      "fine_checks": 1521
+    },
+    {
+      "n": 16,
+      "candidates": 13556,
+      "fine_checks": 1408
+    },
+    {
+      "n": 17,
+      "candidates": 17441,
+      "fine_checks": 1874
+    },
+    {
+      "n": 18,
+      "candidates": 10628,
+      "fine_checks": 1198
+    },
+    {
+      "n": 19,
+      "candidates": 13218,
+      "fine_checks": 1559
+    },
+    {
+      "n": 20,
+      "candidates": 6846,
+      "fine_checks": 885
+    },
+    {
+      "n": 21,
+      "candidates": 5097,
+      "fine_checks": 649
+    },
+    {
+      "n": 22,
+      "candidates": 2018,
+      "fine_checks": 116
+    },
+    {
+      "n": 23,
+      "candidates": 0,
+      "fine_checks": 0
+    },
+    {
+      "n": 24,
+      "candidates": 0,
+      "fine_checks": 0
+    },
+    {
+      "n": 25,
+      "candidates": 0,
+      "fine_checks": 0
+    },
+    {
+      "n": 26,
+      "candidates": 0,
+      "fine_checks": 0
+    },
+    {
+      "n": 27,
+      "candidates": 0,
+      "fine_checks": 0
+    },
+    {
+      "n": 28,
+      "candidates": 0,
+      "fine_checks": 0
+    },
+    {
+      "n": 29,
+      "candidates": 0,
+      "fine_checks": 0
+    },
+    {
+      "n": 30,
+      "candidates": 0,
+      "fine_checks": 0
+    },
+    {
+      "n": 31,
+      "candidates": 0,
+      "fine_checks": 0
+    }
+  ]
+}

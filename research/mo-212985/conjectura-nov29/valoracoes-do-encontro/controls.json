@@ -1,0 +1,93 @@
+{
+  "genuine_catalog": {
+    "upper_rows": 10,
+    "isolated_odd_prime_of_Y": [
+      {
+        "p": 5,
+        "t": 4,
+        "Y": 10,
+        "q": 5,
+        "a": 2,
+        "V": 5,
+        "v2_V": 0,
+        "q_divides_V": true
+      },
+      {
+        "p": 11,
+        "t": 7,
+        "Y": 28,
+        "q": 7,
+        "a": 3,
+        "V": 38,
+        "v2_V": 1,
+        "q_divides_V": false
+      }
+    ],
+    "lower_rows": 20,
+    "lower_valuation_controls": [
+      {
+        "B": 9,
+        "t": 7,
+        "a": 3,
+        "d": 2,
+        "v2_U": 0
+      }
+    ]
+  },
+  "shared_q_models": {
+    "arithmetic_controls": 5,
+    "one_example_per_sign": {
+      "-1": {
+        "a": 16,
+        "k": 4,
+        "q": 65537,
+        "p": 262147,
+        "t": 65536,
+        "even": 327684,
+        "odd": 196611,
+        "V_model": 32213139462,
+        "v2_V_model": 1
+      },
+      "1": {
+        "a": 19,
+        "k": 6,
+        "q": 524287,
+        "p": 3145721,
+        "t": 524287,
+        "even": 2621434,
+        "odd": 3670009,
+        "V_model": 4810343186453,
+        "v2_V_model": 0
+      }
+    }
+  },
+  "high_dyadic_models": {
+    "arithmetic_controls": 790,
+    "one_example_per_sign": {
+      "-1": {
+        "a": 24,
+        "m": 5,
+        "r": 22,
+        "k": 62,
+        "p": 260046847,
+        "t": 83886080,
+        "even": 343932928,
+        "odd": 176160767,
+        "V_model": 30293744196517888,
+        "v2_V_model": 22
+      },
+      "1": {
+        "a": 24,
+        "m": 5,
+        "r": 22,
+        "k": 62,
+        "p": 260046847,
+        "t": 83886079,
+        "even": 176160768,
+        "odd": 343932927,
+        "V_model": 30293744280403968,
+        "v2_V_model": 22
+      }
+    }
+  }
+}
