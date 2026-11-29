@@ -1,0 +1,442 @@
+[
+  {
+    "cutoff": 9,
+    "index": 7,
+    "terminal_prime": 11,
+    "target": 28,
+    "upper_sum": 28,
+    "lower_prime_sum": 17,
+    "first": {
+      "discriminant": 225,
+      "floor_root": 15,
+      "square": true,
+      "first_nonresidue_prime": null,
+      "residue": null
+    },
+    "second": {
+      "discriminant": 361,
+      "floor_root": 19,
+      "square": true,
+      "first_nonresidue_prime": null,
+      "residue": null
+    }
+  },
+  {
+    "cutoff": 34,
+    "index": 29,
+    "terminal_prime": 59,
+    "target": 435,
+    "upper_sum": 440,
+    "lower_prime_sum": 160,
+    "first": {
+      "discriminant": 3521,
+      "floor_root": 59,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 4801,
+      "floor_root": 69,
+      "square": false,
+      "first_nonresidue_prime": 7,
+      "residue": 6
+    }
+  },
+  {
+    "cutoff": 160,
+    "index": 143,
+    "terminal_prime": 347,
+    "target": 10296,
+    "upper_sum": 10538,
+    "lower_prime_sum": 2584,
+    "first": {
+      "discriminant": 84305,
+      "floor_root": 290,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 104977,
+      "floor_root": 324,
+      "square": false,
+      "first_nonresidue_prime": 5,
+      "residue": 2
+    }
+  },
+  {
+    "cutoff": 989,
+    "index": 911,
+    "terminal_prime": 2467,
+    "target": 415416,
+    "upper_sum": 415862,
+    "lower_prime_sum": 74139,
+    "first": {
+      "discriminant": 3326897,
+      "floor_root": 1823,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 3920009,
+      "floor_root": 1979,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    }
+  },
+  {
+    "cutoff": 1575,
+    "index": 1457,
+    "terminal_prime": 4091,
+    "target": 1062153,
+    "upper_sum": 1065998,
+    "lower_prime_sum": 178947,
+    "first": {
+      "discriminant": 8527985,
+      "floor_root": 2920,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 9959561,
+      "floor_root": 3155,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    }
+  },
+  {
+    "cutoff": 2923,
+    "index": 2721,
+    "terminal_prime": 7937,
+    "target": 3703281,
+    "upper_sum": 3706710,
+    "lower_prime_sum": 570145,
+    "first": {
+      "discriminant": 29653681,
+      "floor_root": 5445,
+      "square": false,
+      "first_nonresidue_prime": 11,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 34214841,
+      "floor_root": 5849,
+      "square": false,
+      "first_nonresidue_prime": 7,
+      "residue": 3
+    }
+  },
+  {
+    "cutoff": 30808,
+    "index": 29210,
+    "terminal_prime": 96731,
+    "target": 426626655,
+    "upper_sum": 426653067,
+    "lower_prime_sum": 47955181,
+    "first": {
+      "discriminant": 3413224537,
+      "floor_root": 58422,
+      "square": false,
+      "first_nonresidue_prime": 5,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 3796865985,
+      "floor_root": 61618,
+      "square": false,
+      "first_nonresidue_prime": 7,
+      "residue": 3
+    }
+  },
+  {
+    "cutoff": 41653,
+    "index": 39547,
+    "terminal_prime": 132911,
+    "target": 782002378,
+    "upper_sum": 782057191,
+    "lower_prime_sum": 85504653,
+    "first": {
+      "discriminant": 6256457529,
+      "floor_root": 79097,
+      "square": false,
+      "first_nonresidue_prime": 47,
+      "residue": 30
+    },
+    "second": {
+      "discriminant": 6940494753,
+      "floor_root": 83309,
+      "square": false,
+      "first_nonresidue_prime": 5,
+      "residue": 3
+    }
+  },
+  {
+    "cutoff": 472830,
+    "index": 453621,
+    "terminal_prime": 1686749,
+    "target": 102886232631,
+    "upper_sum": 102887830463,
+    "lower_prime_sum": 8898108234,
+    "first": {
+      "discriminant": 823102643705,
+      "floor_root": 907250,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 894287509577,
+      "floor_root": 945667,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    }
+  },
+  {
+    "cutoff": 1877617,
+    "index": 1808976,
+    "terminal_prime": 7065041,
+    "target": 1636197988776,
+    "upper_sum": 1636203959325,
+    "lower_prime_sum": 126525749377,
+    "first": {
+      "discriminant": 13089631674601,
+      "floor_root": 3617959,
+      "square": false,
+      "first_nonresidue_prime": 7,
+      "residue": 6
+    },
+    "second": {
+      "discriminant": 14101837669617,
+      "floor_root": 3755241,
+      "square": false,
+      "first_nonresidue_prime": 5,
+      "residue": 2
+    }
+  },
+  {
+    "cutoff": 2432340,
+    "index": 2345107,
+    "terminal_prime": 9239887,
+    "target": 2749764593278,
+    "upper_sum": 2749765914602,
+    "lower_prime_sum": 208375560692,
+    "first": {
+      "discriminant": 21998127316817,
+      "floor_root": 4690216,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 23665131802353,
+      "floor_root": 4864682,
+      "square": false,
+      "first_nonresidue_prime": 5,
+      "residue": 3
+    }
+  },
+  {
+    "cutoff": 11504355,
+    "index": 11133026,
+    "terminal_prime": 46077943,
+    "target": 61972139524851,
+    "upper_sum": 61972139708288,
+    "lower_prime_sum": 4202958210339,
+    "first": {
+      "discriminant": 495777117666305,
+      "floor_root": 22266053,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 529400783349017,
+      "floor_root": 23008711,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    }
+  },
+  {
+    "cutoff": 41577291,
+    "index": 40338012,
+    "terminal_prime": 173297087,
+    "target": 813577626225078,
+    "upper_sum": 813577727542343,
+    "lower_prime_sum": 50757958012908,
+    "first": {
+      "discriminant": 6508621820338745,
+      "floor_root": 80676030,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 6914685484442009,
+      "floor_root": 83154587,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    }
+  },
+  {
+    "cutoff": 58350828,
+    "index": 56646153,
+    "terminal_prime": 245648639,
+    "target": 1604393353172781,
+    "upper_sum": 1604393495162324,
+    "lower_prime_sum": 98016240145425,
+    "first": {
+      "discriminant": 12835147961298593,
+      "floor_root": 113292312,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 13619277882461993,
+      "floor_root": 116701661,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    }
+  },
+  {
+    "cutoff": 87388600,
+    "index": 84894510,
+    "terminal_prime": 372208231,
+    "target": 3603538956517305,
+    "upper_sum": 3603539176047851,
+    "lower_prime_sum": 214844792156995,
+    "first": {
+      "discriminant": 28828313408382809,
+      "floor_root": 169789026,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 30547071745638769,
+      "floor_root": 174777206,
+      "square": false,
+      "first_nonresidue_prime": 7,
+      "residue": 6
+    }
+  },
+  {
+    "cutoff": 304770375,
+    "index": 296651209,
+    "terminal_prime": 1343338849,
+    "target": 44000970048906445,
+    "upper_sum": 44000971328559706,
+    "lower_prime_sum": 2441520842299055,
+    "first": {
+      "discriminant": 352007770628477649,
+      "floor_root": 593302427,
+      "square": false,
+      "first_nonresidue_prime": 17,
+      "residue": 6
+    },
+    "second": {
+      "discriminant": 371539937366870089,
+      "floor_root": 609540759,
+      "square": false,
+      "first_nonresidue_prime": 7,
+      "residue": 6
+    }
+  },
+  {
+    "cutoff": 419791181,
+    "index": 408795555,
+    "terminal_prime": 1865955979,
+    "target": 83556903098276790,
+    "upper_sum": 83556903381372525,
+    "lower_prime_sum": 4555414934306181,
+    "first": {
+      "discriminant": 668455227050980201,
+      "floor_root": 817591112,
+      "square": false,
+      "first_nonresidue_prime": 11,
+      "residue": 8
+    },
+    "second": {
+      "discriminant": 704898546525429649,
+      "floor_root": 839582364,
+      "square": false,
+      "first_nonresidue_prime": 11,
+      "residue": 8
+    }
+  },
+  {
+    "cutoff": 663430730,
+    "index": 646460121,
+    "terminal_prime": 2983842709,
+    "target": 208955344344897381,
+    "upper_sum": 208955345334060646,
+    "lower_prime_sum": 11114822740984434,
+    "first": {
+      "discriminant": 1671642762672485169,
+      "floor_root": 1292920246,
+      "square": false,
+      "first_nonresidue_prime": 11,
+      "residue": 6
+    },
+    "second": {
+      "discriminant": 1760561344600360641,
+      "floor_root": 1326861463,
+      "square": false,
+      "first_nonresidue_prime": 7,
+      "residue": 3
+    }
+  },
+  {
+    "cutoff": 17009850813,
+    "index": 16636712240,
+    "terminal_prime": 82559408543,
+    "target": 138390097086601264920,
+    "upper_sum": 138390097117499871844,
+    "lower_prime_sum": 6277415262162040971,
+    "first": {
+      "discriminant": 1107120776939998974753,
+      "floor_root": 33273424484,
+      "square": false,
+      "first_nonresidue_prime": 5,
+      "residue": 3
+    },
+    "second": {
+      "discriminant": 1157340099037295302521,
+      "floor_root": 34019701630,
+      "square": false,
+      "first_nonresidue_prime": 11,
+      "residue": 7
+    }
+  },
+  {
+    "cutoff": 19124668901030,
+    "index": 18804014192964,
+    "terminal_prime": 106016100865679,
+    "target": 176795474884605178120649130,
+    "upper_sum": 176795474884643945101511606,
+    "lower_prime_sum": 6081005402416398181331835,
+    "first": {
+      "discriminant": 1414363799077151560812092849,
+      "floor_root": 37608028385933,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    },
+    "second": {
+      "discriminant": 1463011842296482746262747529,
+      "floor_root": 38249337802065,
+      "square": false,
+      "first_nonresidue_prime": 3,
+      "residue": 2
+    }
+  }
+]

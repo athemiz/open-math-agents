@@ -418,3 +418,7 @@ Lean excludes the triangular nonprime prefix at 663,430,730 by an exact prime ju
 ## Recognizing a target from two earlier prime sums
 
 For every terminal prime from 400,000,000 onward, Lean proves that two integer products computed with preceding prime sums are both squares exactly at the prime-prefix endpoint. The two square classes distinguish all integers within each jump. The possible remaining three-way coincidences are exactly the lower targets that pass both tests. [Proof, actual controls and small prime witnesses](TwoEarlierPrimeSums.md).
+
+## Effective separation of lower coincidences within actual prime jumps
+
+For every lower coincidence at a cutoff of at least 400,000,000, Lean bounds the distance to every larger lower coincidence. At most one can occur in the same prime jump. At the upper endpoint, two specified genuine sums are both triangular exactly when the lower candidate is hit. [Theorems, controls and proof](SpacingAtLowerCoincidences.md) · [Possible collisions of other square classes](lower-class-collision/LowerShiftSquareclasses.md).

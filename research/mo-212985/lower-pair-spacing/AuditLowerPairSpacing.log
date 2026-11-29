@@ -1,0 +1,18 @@
+'LogPrimeMass.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LogPrimeMass.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerPairSpacing.downward_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerPairSpacing.upward_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerPairSpacing.two_triangles_at_top_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerPairSpacing.value_gap_between_lower_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerPairSpacing.at_most_one_lower_pair_in_jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerPairSpacing.original_iff_excludes_upper_triangles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerPairSpacing.sixth_upper_not_triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerPairSpacing.sixth_shifted_upper_not_triangular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
