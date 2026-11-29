@@ -1,0 +1,8 @@
+'OMA.S_mo_212985.LocalPatterns.false_positive_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LocalPatterns.false_positive_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LocalPatterns.equality_of_excess_residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LocalPatterns.radius_four_recovers_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LocalPatterns.radius_four_recovers_prime_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PatternsAtTwentyEight 37,672 seconds exit 0

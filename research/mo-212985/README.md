@@ -394,3 +394,7 @@ For each fixed K > 0, the number of exact intersections in an upper-prime octave
 ## Global exclusions for rational scalings of the prefix cutoffs
 
 No two distinct triangular prime prefixes can be obtained from each other by multiplying both centered coordinates by an integer. The same holds for triangular nonprime prefixes. The Lean kernel also checks both directions belonging to 28 at every height. Among nonprime prefixes, all 21 previously recorded directions are excluded forever after the search, and any repetition of a new direction would require an odd reduced denominator of at least 1867. [Proof and Lean certificates](NoIntegerScalingOfTriangularPrimePrefixes.md) · [Rational scales at lower cuts](RationalScalingOfTriangularNonprimePrefixes.md) · [Rational scales at prime endpoints](SmallDenominatorScalingOfTriangularPrimePrefixes.md).
+
+## Exact prime patterns at all three cutoffs
+
+A genuine later prime prefix has the same primality pattern as 28 out to radius three at all three cutoffs, including both excess residues modulo three. At radius four the triangular cutoff alone identifies the known value. For almost every sufficiently large prime center, even three much longer complete patterns and two matching residue tests can coexist with many distinct exact excesses. Other patterns could still contain isolated coincidences. [Proof and kernel-checked example](PrimePatternsAtCanonicalCutoffs.md).
