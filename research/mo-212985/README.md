@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 210,306,232,365,867,099**. Two exhaustive searches give the computational bound **1,001,669,529,049,152,996,526,375,106**. Both bounds are inclusive. The unrestricted conjecture remains open. [Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Computational coverage](excesso-zero-nov29/cobertura/ThroughTenTo27.md).
+Lean proves that **28 is the only common value through 210,306,232,365,867,099**. Exhaustive computational searches extend the inclusive bound to **1,001,680,542,357,579,626,122,652,208**. The unrestricted conjecture remains open. [Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Latest computational certificate](conjectura-nov29/contraexemplo/README.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -482,3 +482,7 @@ For every nonprime cutoff between 36.2 trillion (exclusive) and 36.4 trillion (i
 ## Restrictions linking the genuine sums at the lower and upper prime cutoffs
 
 If the upper prime sum is semiprime at a second triple, the two prime sums at its cutoffs must be coprime. If the lower prime sum divides the upper one, the lower sum needs at least four distinct odd prime factors. A Lean descent for quarter multiples and two numerical verifiers also exclude all 7,894 models from the specified restricted height interval. Other results give residue obstructions at the terminal prime and a signed character formula for the exact count, whose final cancellation remains open. [Shared factors](excesso-zero-nov29/divisores-entre-somas/SharedPrimeFactors.md) · [Quarter multiples](excesso-zero-nov29/ramos-vieta/QuarterMultiples.md) · [Terminal prime](excesso-zero-nov29/primo-final/RazoesModuloPrimo.md) · [Signed criterion](excesso-zero-nov29/duas-somas/CaracteresDeCondutorComposto.md).
+
+## An exact modular sieve for the next 250 million cutoff positions
+
+Three searches agreed on the 242,050,070 nonprime cutoffs in the extension. A Euclidean algorithm identifies which nonprime ranks can reach a triangular number in each block. Two weighted prime-sum algorithms confirm the new upper bracket. [Derivation, exact endpoints and timings](conjectura-nov29/contraexemplo/README.md).

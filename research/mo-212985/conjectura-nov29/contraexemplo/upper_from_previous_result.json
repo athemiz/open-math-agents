@@ -1,0 +1,25 @@
+{
+  "cut": 45500250000000,
+  "nonprime_value": "1001680542357529827395597654",
+  "first_upper": 255822213231881,
+  "preceding_sum": "1001680542357323803909420328",
+  "first_sum_above": "1001680542357579626122652209",
+  "direct_prime_sums_deleglise_rivat": [
+    "1001680542357323803909420328",
+    "1001680542357579626122652209"
+  ],
+  "direct_prime_sums_lmo": [
+    "1001680542357323803909420328",
+    "1001680542357579626122652209"
+  ],
+  "direct_prime_counts": {
+    "--gourdon": 1496059173701,
+    "--deleglise-rivat": 1496059173701
+  },
+  "first_triangular_above": "1001680542357568062711736015",
+  "first_nonprime_above": "1001680542357575327645597656",
+  "inclusive_value_bound": "1001680542357579626122652208",
+  "anchor_prime": 255820784974523,
+  "probe_cutoff": 255822213208718,
+  "primes_between_anchor_and_probe": 43050036
+}
