@@ -1,0 +1,2 @@
+'OMA.S_mo_212985.LowerFactors.Range.Fifth.clear_before_fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.Fifth.fifth_lower_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

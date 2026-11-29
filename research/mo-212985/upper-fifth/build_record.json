@@ -1,0 +1,204 @@
+{
+  "lean_version": "4.33.1",
+  "workers": 1,
+  "total_module_seconds": 852.7,
+  "modules": {
+    "FifthRoughCore": {
+      "seconds": 39.6,
+      "source_sha256": "72c44d40f5387b1fd245e21e59bdeef70b4877702540a9cd60049152dd583f76",
+      "checked_axioms": {
+        "OMA.S_mo_212985.FifthRough.read_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.FifthRough.sifted_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FifthPrimality": {
+      "seconds": 19.7,
+      "source_sha256": "5507405edaccdd6d176da4d919d31f0bac26ec9bdf43c905afe4e68f86e82903",
+      "checked_axioms": {
+        "OMA.S_mo_212985.FifthPrimality.terminal_prime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FifthPrimeGap": {
+      "seconds": 44.1,
+      "source_sha256": "69f798d02c6b5102814d08a32d4625a75ed00820815853aabe4551ecd8352669",
+      "checked_axioms": {
+        "OMA.S_mo_212985.LowerFactors.Range.AfterFifth.terminal_prime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.LowerFactors.Range.AfterFifth.bracket_of_endpoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.LowerFactors.Range.AfterFifth.skipped_of_endpoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FifthRoughLevels": {
+      "seconds": 158.2,
+      "source_sha256": "02b1e6e2e6f290fa17850044cfceb54020a24f2c6284180ca26de3b2840b476f",
+      "checked_axioms": {}
+    },
+    "FifthRoughCorrect": {
+      "seconds": 56.7,
+      "source_sha256": "a0652de011f00b4a57b9b37797f2b257eb9843f7fcdf2ca0476dec0ac563f382",
+      "checked_axioms": {
+        "OMA.S_mo_212985.FifthRough.sound198": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FifthRoughNumeric": {
+      "seconds": 215.4,
+      "source_sha256": "e5886701a766916d614b9f5650c2ec3d264ae566c4a98ada425dfa911630e8c9",
+      "checked_axioms": {
+        "OMA.S_mo_212985.FifthRough.part00": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.FifthRough.part01": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.FifthRough.part02": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.FifthRough.part03": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.FifthRough.part04": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.FifthRough.part05": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.FifthRough.part06": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.FifthRough.part07": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.FifthRough.part08": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FifthSifted": {
+      "seconds": 43.2,
+      "source_sha256": "ca1e9fefa9374faaad675c36c6cbdcce2a7ab06ef629dd4d91145a40e3aa05c8",
+      "checked_axioms": {
+        "OMA.S_mo_212985.FifthRough.sifted": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FifthRows": {
+      "seconds": 26.0,
+      "source_sha256": "2e1b75827f6ec5fe13d6551c70f8c75d7d540bc9a6cc5d1c8c3276ebddc126ca",
+      "checked_axioms": {
+        "OMA.S_mo_212985.BitSieve.Certified.FifthRows.rows_ok": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FifthPrimeTable": {
+      "seconds": 50.4,
+      "source_sha256": "302b297b0ecb36d8627f1a5411df680ee39dd45a3f59b58ead1ece724a8ed01c",
+      "checked_axioms": {
+        "OMA.S_mo_212985.FifthPrimeTable.read_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FifthSemiprimeCore": {
+      "seconds": 43.2,
+      "source_sha256": "62a1c5c20b55aefd2513a2803c98f9b4f963b54d22821f871ce1069199f9351f",
+      "checked_axioms": {
+        "OMA.S_mo_212985.FifthSemiprime.computed_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FifthSemiNumeric": {
+      "seconds": 70.0,
+      "source_sha256": "700a28c5d4840b953874ab3956ae86a823801e796d14758d0eb5ff7706c0b310",
+      "checked_axioms": {}
+    },
+    "FifthSemiprimes": {
+      "seconds": 43.3,
+      "source_sha256": "c195e5b9fef33d79942d4fd7c9b07ef947344b4eea03ed9ccd0553a7593c8aa7",
+      "checked_axioms": {
+        "OMA.S_mo_212985.FifthSemiprime.corrected": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FifthUpper": {
+      "seconds": 42.9,
+      "source_sha256": "4cf44b563e1a43b62c7ad12d236759bcf89267a83c674e575f2b9a6e4d07205f",
+      "checked_axioms": {
+        "OMA.S_mo_212985.LowerFactors.Range.AfterFifth.fifth_prime_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.LowerFactors.Range.AfterFifth.fifth_bracket": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.S_mo_212985.LowerFactors.Range.AfterFifth.fifth_skipped": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "generator_sha256": "2352abb8d1debe181b3fc3510add07cca2c5a27f3ba93d942c5d891759703044"
+}

@@ -1,0 +1,47 @@
+{
+  "elapsed_seconds": 5.058899,
+  "end": 419791180,
+  "hits_including_next": [
+    {
+      "cut": 419791181,
+      "prime_count": 22334096,
+      "prime_sum": 4555414934306181,
+      "nonprime_sum": 83556903098276790,
+      "lower_triangular_index": 408795555,
+      "lower_triangular_value": 83556903098276790,
+      "upper_triangular_value": 83556903507072346
+    }
+  ],
+  "method": "odd-only Eratosthenes from 1 and an exact increasing triangular pointer",
+  "parts_checked": 55,
+  "points": [
+    {
+      "cut": 305000000,
+      "prime_count": 16508424,
+      "prime_sum": 2445116662950713,
+      "nonprime_sum": 44067383489549287,
+      "lower_triangular_index": 296875001,
+      "lower_triangular_value": 44067383257812501,
+      "upper_triangular_value": 44067383554687503
+    },
+    {
+      "cut": 419791180,
+      "prime_count": 22334096,
+      "prime_sum": 4555414934306181,
+      "nonprime_sum": 83556902678485609,
+      "lower_triangular_index": 408795553,
+      "lower_triangular_value": 83556902280685681,
+      "upper_triangular_value": 83556902689481235
+    },
+    {
+      "cut": 419791181,
+      "prime_count": 22334096,
+      "prime_sum": 4555414934306181,
+      "nonprime_sum": 83556903098276790,
+      "lower_triangular_index": 408795555,
+      "lower_triangular_value": 83556903098276790,
+      "upper_triangular_value": 83556903507072346
+    }
+  ],
+  "start": 305000000
+}

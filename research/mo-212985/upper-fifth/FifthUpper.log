@@ -1,0 +1,5 @@
+'OMA.S_mo_212985.LowerFactors.Range.AfterFifth.fifth_prime_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterFifth.fifth_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterFifth.fifth_skipped' depends on axioms: [propext, Classical.choice, Quot.sound]

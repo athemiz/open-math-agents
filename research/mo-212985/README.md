@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 44,067,383,554,687,502**. Two finite search methods and independent endpoint checks give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Formal theorem](SingletonThrough305Million.md) · [Computational coverage](ContinuousCoverage36200.md).
+Lean proves that **28 is the only common value through 83,556,903,507,072,345**. Two finite search methods and independent endpoint checks give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Formal theorem](SingletonThroughFifth.md) · [Computational coverage](ContinuousCoverage36200.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -402,3 +402,7 @@ A genuine later prime prefix has the same primality pattern as 28 out to radius 
 ## One root for both terminal steps
 
 At the true prime prefix through 401 and its canonical nonprime cutoff 188, both terminal norm equations have integral solutions. No two solutions share their first coordinate, as the two forced square residues modulo nine differ. Lean checks the witness, the general modular condition and the necessary common root for any triangular target. A separate verifier checks the norm obstructions for the 13 recorded exact prime and nonprime overlaps. [Proof and certificates](SharedTerminalNorms.md).
+
+## Formal interval through 83,556,903,507,072,345
+
+Lean excludes every triangular nonprime prefix from the preceding cutoff through 419,791,180. At the next cutoff the triangular value lies strictly between two certified prime-prefix sums. Together with the gap to the next triangular number, this extends the theorem on the original integer sets. [Proof and reproduction](SingletonThroughFifth.md).

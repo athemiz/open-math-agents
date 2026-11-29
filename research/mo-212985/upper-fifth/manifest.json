@@ -1,0 +1,38 @@
+{
+  "cutoff": 1865955979,
+  "radius": 1231,
+  "sqrt": 43196,
+  "semiprime_oracle_cap": 1514575,
+  "rough_terminal_max": 38957,
+  "rough_terminals": 10183,
+  "rough_terminal_beyond_fast_pages": [
+    37001,
+    37357,
+    37954,
+    38617,
+    38957
+  ],
+  "rough_states": 210084,
+  "rough_levels": 198,
+  "sifted": 137673589067133674,
+  "semiprime_correction": 54116685685761149,
+  "prime_sum": 83556903381372525,
+  "preceding_prime_sum": 83556901515416546,
+  "triangular_candidate": 83556903098276790,
+  "double_prime_sum_check": true,
+  "modules": [
+    "FifthRoughCore",
+    "FifthPrimality",
+    "FifthPrimeGap",
+    "FifthRoughLevels",
+    "FifthRoughCorrect",
+    "FifthRoughNumeric",
+    "FifthSifted",
+    "FifthRows",
+    "FifthPrimeTable",
+    "FifthSemiprimeCore",
+    "FifthSemiNumeric",
+    "FifthSemiprimes",
+    "FifthUpper"
+  ]
+}

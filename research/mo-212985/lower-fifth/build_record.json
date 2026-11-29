@@ -1,0 +1,494 @@
+{
+  "complete": true,
+  "manifest_sha256": "59884b4fc26b1e21b7f6e288d0ffd27482da098fe223d88b5d867ae12f89ae95",
+  "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "workers": 4,
+  "elapsed_seconds": 2819.562,
+  "sum_module_seconds": 11534.375,
+  "axioms": {
+    "clear_before_fifth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "fifth_lower_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "modules": [
+    {
+      "module": "TabelaDoQuintoLimiteInferior",
+      "source_sha256": "09f2e81fb1091c8b93d394f4e4039e3f5fb55e893d2bba694fa5851b7a2d7673",
+      "olean_sha256": "355485a7bdcd5cd19f14d44f4c3b7ee041d429961c5cfcdabeb7299f27109092",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 64.749,
+      "attempt": 1
+    },
+    {
+      "module": "AncorasDoQuintoLimiteInferior",
+      "source_sha256": "38e63f996905396689dc8b5ed52309c552211de3119043dbd47f8989df0f9b81",
+      "olean_sha256": "efc12d768e9fce9cbfa73168121784bf9452155dc8cae0712672dd1b3ba80d6a",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 40.71,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte001",
+      "source_sha256": "ef4d120d8ee3e9f1564cffd895aaad0df43a94b72d77c9a07ce03eb33d83dbbc",
+      "olean_sha256": "83c3f491256fbb269e235d6d2239de65be2f0b09230920cb1e571ebdd9fcf6ad",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 217.409,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte002",
+      "source_sha256": "398dbe1b096233c93851b4c7ee7e44692a43634dc5de5fc9cba788673f8875fa",
+      "olean_sha256": "cfae8d92e4a60468e283c4f81ce26c74be9987a12b47410ecb20e9af271b574b",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 218.135,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte003",
+      "source_sha256": "72159b786a1f1f134dbba94ec09d5eee4ea0ea52c573ff7cc9a454826e776c90",
+      "olean_sha256": "742f0c729457ec18a80859142dd4b090334a5df1f514fbe5b132cacb7d1d86c5",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 217.613,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte004",
+      "source_sha256": "e59f9c3e2e31b80789c8e5e896c4e8e1ec2bc70531eddf483ee02d3a072a1552",
+      "olean_sha256": "57668e985e53be84c118c03a9c3b2a4e77c46c2f2c6aeba0882fb4caea4d019e",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 217.494,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte005",
+      "source_sha256": "14a5a554063a5265ec3aaec131c13bc7b0db83e2a8649f860f6ec63f45a27ae9",
+      "olean_sha256": "7cfe5d0a62e73cf27facc7e10af0227bd5bcd6724027ad2b667c29d17fed72ef",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 208.694,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte006",
+      "source_sha256": "b839f2a672ff1d4afa175fa40fc09e673c0e41e033ca817338a60257c639b018",
+      "olean_sha256": "093972f9451a0d9619f32f8928f84bf289da1074eee0261a9d3e024d04ee7b50",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 208.707,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte007",
+      "source_sha256": "17805571666f36d3ec88bb5a7012576fa0968ad272b7aa9509df2eec4d9028d8",
+      "olean_sha256": "9fb97baff9042215e544d6df3f18d4c3cc2b3375e18c786fc1bd947f26576b2d",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 208.416,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte008",
+      "source_sha256": "bafa3b393b7a6406e63de6db154b3303a9d282e00f2407d4cabaecec9fb0eb6f",
+      "olean_sha256": "499a78c5d19443d62306de7f4eae276bcb69349d61d4bba30c883a187b3975b0",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 208.727,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte009",
+      "source_sha256": "d8e50d0210f82fd51e17dd79969ab094b52b96378255edc93a5e1d2c66f8085e",
+      "olean_sha256": "b7f9da41c33e570aa4cbf184d3bc2148d66eabe7bf392862ce7bdf08abe5bcc1",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 215.39,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte010",
+      "source_sha256": "ff74bc2b34f39122b94bc60c9bc6ced72bd5831f3f6e3094d518efb6c3ee71ff",
+      "olean_sha256": "a4fa4bbca2949f5f0e9540e712f1bc2b6f82139c5be5703881cfd8671a6101d9",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 214.875,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte011",
+      "source_sha256": "229ff3bbb073269c60f11fd467e9f952d0c1c6808bf204af5d051da65cd7ebfe",
+      "olean_sha256": "5c328c232145860ba7f251c3b24a7f6a54e0c21c62620039f1c697855af0fc24",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 214.854,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte012",
+      "source_sha256": "7880084462660f4b093d56826a202c70481031f993bfb07d2d41b1bd4589e5b0",
+      "olean_sha256": "ca8de2753a4a1cba95cfe433b9bf2235f1721892c6e5d1407e6edcffd5472d04",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 214.118,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte013",
+      "source_sha256": "a3b6fcde8e68e47827fcf50e74906fc9e0511f35a9fe32108fbbe73a8e8d2c05",
+      "olean_sha256": "e189ea475818c496f46656e1a878faef24b87e51fd0c2900e20778ad4aabe256",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 208.892,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte014",
+      "source_sha256": "a19fc9b990453ea9b846dfb95f6988edf83131a847f1a1f19146ab1187b5ad37",
+      "olean_sha256": "bf87d2a8dad53e139072f87d18276ff3cd68602a269592da127da34bb26d31e0",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 210.269,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte015",
+      "source_sha256": "eb885cea8255a2a34bb47f75e5981896050fd35bad54af89555f02210b91f0f5",
+      "olean_sha256": "90078ff0a70d1f5a8e6120372d47110949b6c8a341562484a4da5fc36d47a549",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 208.694,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte016",
+      "source_sha256": "a37dba21f0a32171aa07eef1f790221914b3d9fd4f3dfabf6697ad9da15e6171",
+      "olean_sha256": "831770f450e46fc25f95d9b150c31b62ab696b63c0fb35731bc6b3709c5723f8",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 208.471,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte017",
+      "source_sha256": "e57078927b28d9b2e166a2504ab957f81b8ea01e380ae47fe7036ca088a9ccc4",
+      "olean_sha256": "624b8ab523ea69af17ff5fea5be98ca52894c3688e1fd10d9373aa93362b21e6",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 222.006,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte018",
+      "source_sha256": "7420788c7a30cd07d20fd0c3994caa7d423c775e91516d21453fa6205188f065",
+      "olean_sha256": "ccc77da4754db4a26199677fbf4615742de129bc3a480ca6cecdf294045860c4",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 221.252,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte019",
+      "source_sha256": "a7ccbb186501caeadab9f48c56ef982d765a04f8630b9e7417761be0518e8bde",
+      "olean_sha256": "0abec72b6c9e223ac5e1fb0f7e35c0c0ada3b085f0d4c44d087cb608544fc125",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 222.376,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte020",
+      "source_sha256": "f94f60d36b87dd1ea1e6aaabf9d6b1d1acaaa7bc79ff72b9a51155b7ce2de85f",
+      "olean_sha256": "5859fcd33fccfcc4ecdf75249709d5ac71cddc0d32fc0a47bd7b6af7cd7ec5d6",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 220.603,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte021",
+      "source_sha256": "21945b25615e789137417c524ab16ab7ee248475e1df0af824a67e66c7056175",
+      "olean_sha256": "b8fcb8e4aa9112d126712d68241f3855ec8f68efe11c5bd45de53aff5169ca18",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 209.135,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte022",
+      "source_sha256": "609c3e0e71d94d8f9764999870242207c957ef521fad76af3404ee378f963e4f",
+      "olean_sha256": "428316f851a7c671017f2965c3dbc261f8a8efe91ca719c65adc208a536ae21b",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 211.07,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte023",
+      "source_sha256": "2519839132ac6ab8817bddea61429adc942989775b459d7540ffe88c438f468e",
+      "olean_sha256": "122ed1ebcad176449b56f01beb126ec09d6e306c9a82874dff146cd79ffeeaef",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 210.048,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte024",
+      "source_sha256": "ed7b5afc23e66104d9def24089dde1e41837bad5848561e989632f16a7e0e919",
+      "olean_sha256": "8cfdc3a6554d69b8f75ede3cab92e3ab4e0e1be36d351ab7bed87fb9c42837bb",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 209.641,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte025",
+      "source_sha256": "e0e806d6aedf843f3f9749d531b5f2f583ff10dbbf46b8f3846d26c0ea13756d",
+      "olean_sha256": "fc90d4a112ec6b75b61778da09b5c5e084d62fedf0ba5af9b6959d47c63c4bf8",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 204.245,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte026",
+      "source_sha256": "28a24e34bcf9b5953a7dd1dc27abc774a8ce231186560d0f914c9e437935f366",
+      "olean_sha256": "77b8f493c1068fced88c6381c7a699a354bda7034d44b3844a88cd55f7b24393",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 204.401,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte027",
+      "source_sha256": "581a71aeb7c0aad708443881f894a6699d3fc93551ad14bb9578ce57a10cda93",
+      "olean_sha256": "f8ecf1cb9d550e3679ce2284127b71b7866108cf68e78f2ad038ff4f7ce9da00",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 203.848,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte028",
+      "source_sha256": "ac203763cfe6385aeb7e5399fad38e06b04257fb05f2d90e248e18c4c6184b11",
+      "olean_sha256": "77b31e69e7fe037558a4ea38e4ae32487552eab29d658b6dbf9f5d853083b0c6",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 203.587,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte029",
+      "source_sha256": "2e994c53ff76b719704cab317846fe2cf1b40de05dd7635f0003589122b06db7",
+      "olean_sha256": "e5798224c3d9002e7c64d5cae20e1208ea1e87dab849d109ed0a0c7b69841574",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 205.495,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte030",
+      "source_sha256": "5a319b1b0d0398512f658e9bcf25153cfb534515e95bbf25212d8e64ed8360be",
+      "olean_sha256": "b8b020ee9b74aeb4ca3c86500879b0bc5d12b1ab2f7ec858e29f02af7637e077",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 206.309,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte031",
+      "source_sha256": "3850eb1cfd6670794680175f50006e7ab848957b3c5e743a419ce189459b2a58",
+      "olean_sha256": "6c65d1c7340595d730efa184fa05f763b652b64fbc923bc703512450ac599676",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 206.252,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte032",
+      "source_sha256": "417b63630dd2caf0d39109088e4ef6ed3c035de8da070dc01418fabcf7e01e6c",
+      "olean_sha256": "78d27a15b23f99aff7b5024d4cab8ebb5a90023c4d30c1aa1e41ec7b4a51d19c",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 205.681,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte033",
+      "source_sha256": "baac469c7368a359101b61260a71d4a3baee108f67a2ee6930506d1b23f85760",
+      "olean_sha256": "86d38a6d8fd9ca53e7c03090697a50d77d76f50d0a2caac37bbbabd9810d4683",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 205.6,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte034",
+      "source_sha256": "1c86b1a7076deb7ff4850f3f8cfe0623aa0538dbd458a64c26ee7522acfb1f93",
+      "olean_sha256": "601df6ad61ce9b31a15250ab6dba006a69fefae67aa1f3617fe352f2638571b3",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 205.553,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte035",
+      "source_sha256": "fbac37204610d9779547a271402d4218361e4ea16324e58a4b9ef90ea6028d19",
+      "olean_sha256": "53e0add5a1270a1485f4ea8f20ed77c2e9f027d7f6b53cc50604e1336d677260",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 205.91,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte036",
+      "source_sha256": "f8ed7257ec21d85f860acc23752f2c418cb69ee7faf056d9c24944971c4af630",
+      "olean_sha256": "b5a5699cc807cc288b99a517ae41d1df0fa307337fac29489f126b47ddbe4782",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 204.99,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte037",
+      "source_sha256": "51008b99cb162de79547ffa850f70b1ccdb6f2fff2f08ffa6668b364bebebb3c",
+      "olean_sha256": "9b3bae6bc5656dd6e998497f61cdeaa059eb837eafd9d114f6a9b662a1d8f149",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 203.314,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte038",
+      "source_sha256": "1b8c35da02e835dea925745b8ff2c31f6d46cdfcb15c44396dfdc149d14d6460",
+      "olean_sha256": "9c63b3429ec4a78d23760ec8771a0e4a4a8ebeadde6d87f17001835914040c90",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 202.862,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte039",
+      "source_sha256": "1fd196c9afe6c029c0d388c5991f70456af550ab3b3f70f8ffd1bda94fa2ff93",
+      "olean_sha256": "e803e77ba4c157f99b8170bbb577ca426d4bdb45dcd610a2762bda5c4ee1c94d",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 202.426,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte040",
+      "source_sha256": "9eea72d26e940012dffff8f6a731e764ba63e60fc26e1173632bcee71202a993",
+      "olean_sha256": "228fb0d0c401c990f042aae308b150dc50cc27d6565447ad3e2d4a8cc97d1e4f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 202.458,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte041",
+      "source_sha256": "3c3f7fbb207fa642e39aedb9a524c42242096806c9a71a4caa613f1ae07f3626",
+      "olean_sha256": "c3442e4466bbb76c88eb236ea254e4e0a5dd50b7e012b2295294a36cffadd539",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 204.595,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte042",
+      "source_sha256": "1907d3fa4f6adb7da0416915c204e45351620c26d23239c09300283c50f0253d",
+      "olean_sha256": "e49f8916eeb7d8e6a9c15d502538991a9147ad88ea4f1428bb9e2d8739f929c4",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 204.63,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte043",
+      "source_sha256": "68561cabe9b60dcf186d7326930a823ae8834e1125f2f31292c4402622c6ed08",
+      "olean_sha256": "f6a6bebb80124ed9a4d058ee044defdd9f6017d315fc60bea13e0a407f203a71",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 204.273,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte044",
+      "source_sha256": "bdbbf0a9a2aa3f7222a8a0ab1e4549b4a127ab91bb29713037c2e0d7ce834112",
+      "olean_sha256": "2a62ec4c1b8bc03d9a8ad55fee3aaec41bce4bfe71c5745f0a9604c50138331f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 203.527,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte045",
+      "source_sha256": "9cc84c02ba76142fcaa7dfd03dcc7015f58be475ff8d1ded10de52cc3a5066c4",
+      "olean_sha256": "018aa08719fb616330bda9aa2571a8041f168e76debd777d1924751df5776d99",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 200.236,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte046",
+      "source_sha256": "903327d11853d5836e1e0560980d1704bf8c12bfd9b1acd4d77217517d7dadc0",
+      "olean_sha256": "a48b3fc40a81164f8c74565947e940b849a5525985e20e7823df1cef6eb03ac2",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 199.225,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte047",
+      "source_sha256": "10d6e27d4bb9e7e10a0eb694f1b1ca8ad4501ccf81bfb8966ddfc867d5b14f9b",
+      "olean_sha256": "f0f119189744d14c0f351b9d3a45f82be09c84a11157aa0cb424612e7edfab56",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 200.045,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte048",
+      "source_sha256": "131c8c1e6b55d9d92b569fbf321f536a0a0b3e9710cb5498f59f5738526d8c4e",
+      "olean_sha256": "eda05f4cb24390e3c494489658c784512c5f45148ffcbebff44b2159dd39eed7",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 200.459,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte049",
+      "source_sha256": "f21a4ad8f0f268703448d0d89e8421787ac36a03b24bb47c89338092de0b31ed",
+      "olean_sha256": "21601ffe9189b253ba1e78899894f3cfa422ce60bd10c2d628d3f1e3b60c2064",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 178.347,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte050",
+      "source_sha256": "dd5119b93d2f95c92dfff06c9495cb310527c1fa909bb2dfdcd9b3cdb1cc516d",
+      "olean_sha256": "42e5a91730c7e6f8a0e9d0a7bb07033a26b858d3e95cd7f7a328ab3066d156ca",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 178.255,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte051",
+      "source_sha256": "0429e734eeaa002f899ccf019b5ed8e8ad404cdda1fa2ab6b64402cd35d2507c",
+      "olean_sha256": "27bf51a7e0087bdd2ec156e238b3bd2804a398475bd13a46e7fbb76cf856ce11",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 205.935,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte052",
+      "source_sha256": "e1d79706fc5d380cc5e07685ec87c741439d98a843922b629dc1a8d9e2ffa54e",
+      "olean_sha256": "bf369710daf41b51df80ff488e897723ffaf3a109d9aa185156e5c7b6e01ece6",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 202.743,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte053",
+      "source_sha256": "cc5b5128debe846d247d0ff758faece015387fc3d5c7b5725aaa20a79a9d60d0",
+      "olean_sha256": "c37b1f0f72de4c2e7553e0d4224a7f063d2b7f7a0475067ab0213f48febadace",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 203.671,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte054",
+      "source_sha256": "381b789808ac80b3499010f5f46e01526b3ffe297df5b7aae54480c136ffc619",
+      "olean_sha256": "28d526f83d0336ba324ee472c7219504b80c7a855ebfb1bae3feea10510e566f",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 208.489,
+      "attempt": 1
+    },
+    {
+      "module": "QuintoLimiteInferiorParte055",
+      "source_sha256": "639ab3fbb3db6bb22d994d24f6d189315581ac8eb507250ecb1adcb6718fbd91",
+      "olean_sha256": "8b4e89fb3dbed8fda67b850e5e0ec5a5496d28b8e2057ec9560b94e2f99b71d9",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 161.997,
+      "attempt": 1
+    },
+    {
+      "module": "LimiteInferiorQuintoEncontro",
+      "source_sha256": "831e5e38ee26b20c92850425a39eca1c67aaa71d39d4b95b19d592a44521148d",
+      "olean_sha256": "be74417e5f0f595ab6b2451b9044405fe923501b994aa61a8795f3e5e624564d",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 36.532,
+      "attempt": 1
+    },
+    {
+      "module": "AuditarLimiteInferiorQuinto",
+      "source_sha256": "df3631a7435225b16f57657c7b389b013303af8450d9a728c4a5105afabeb1f7",
+      "olean_sha256": "b2a0bb558f1d007ab047ed9dc24d0dc8043055be52d1e569dce6f7dc3c3a84fb",
+      "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "elapsed_seconds": 36.137,
+      "attempt": 1
+    }
+  ]
+}
