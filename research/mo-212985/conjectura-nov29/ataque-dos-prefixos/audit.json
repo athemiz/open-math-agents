@@ -1,0 +1,216 @@
+{
+  "factorizationPairs": 924,
+  "liftCongruences": 1119,
+  "genuineLowerHits": [
+    {
+      "cutoff": 1,
+      "index": 1,
+      "lowerPrimeMass": "0",
+      "upperPrimeMass": "2",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 9,
+      "index": 7,
+      "lowerPrimeMass": "17",
+      "upperPrimeMass": "28",
+      "exactUpperHit": true,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 34,
+      "index": 29,
+      "lowerPrimeMass": "160",
+      "upperPrimeMass": "440",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 160,
+      "index": 143,
+      "lowerPrimeMass": "2584",
+      "upperPrimeMass": "10538",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 989,
+      "index": 911,
+      "lowerPrimeMass": "74139",
+      "upperPrimeMass": "415862",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 1575,
+      "index": 1457,
+      "lowerPrimeMass": "178947",
+      "upperPrimeMass": "1065998",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 2923,
+      "index": 2721,
+      "lowerPrimeMass": "570145",
+      "upperPrimeMass": "3706710",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 30808,
+      "index": 29210,
+      "lowerPrimeMass": "47955181",
+      "upperPrimeMass": "426653067",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 41653,
+      "index": 39547,
+      "lowerPrimeMass": "85504653",
+      "upperPrimeMass": "782057191",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 472830,
+      "index": 453621,
+      "lowerPrimeMass": "8898108234",
+      "upperPrimeMass": "102887830463",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 1877617,
+      "index": 1808976,
+      "lowerPrimeMass": "126525749377",
+      "upperPrimeMass": "1636203959325",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 2432340,
+      "index": 2345107,
+      "lowerPrimeMass": "208375560692",
+      "upperPrimeMass": "2749765914602",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 11504355,
+      "index": 11133026,
+      "lowerPrimeMass": "4202958210339",
+      "upperPrimeMass": "61972139708288",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 41577291,
+      "index": 40338012,
+      "lowerPrimeMass": "50757958012908",
+      "upperPrimeMass": "813577727542343",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 58350828,
+      "index": 56646153,
+      "lowerPrimeMass": "98016240145425",
+      "upperPrimeMass": "1604393495162324",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 87388600,
+      "index": 84894510,
+      "lowerPrimeMass": "214844792156995",
+      "upperPrimeMass": "3603539176047851",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 304770375,
+      "index": 296651209,
+      "lowerPrimeMass": "2441520842299055",
+      "upperPrimeMass": "44000971328559706",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 419791181,
+      "index": 408795555,
+      "lowerPrimeMass": "4555414934306181",
+      "upperPrimeMass": "83556903381372525",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 663430730,
+      "index": 646460121,
+      "lowerPrimeMass": "11114822740984434",
+      "upperPrimeMass": "208955345334060646",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 17009850813,
+      "index": 16636712240,
+      "lowerPrimeMass": "6277415262162040971",
+      "upperPrimeMass": "138390097117499871844",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    },
+    {
+      "cutoff": 19124668901030,
+      "index": 18804014192964,
+      "lowerPrimeMass": "6081005402416398181331835",
+      "upperPrimeMass": "176795474884643945101511606",
+      "exactUpperHit": false,
+      "lowerExponent": 1,
+      "targetExponent": 1,
+      "commonExponent": 1
+    }
+  ]
+}

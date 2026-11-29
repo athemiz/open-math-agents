@@ -1,0 +1,98 @@
+{
+  "scan": {
+    "reduced_fractions": 1019466,
+    "continued_fraction_terms": 112223205,
+    "above": 572,
+    "below": 157,
+    "open": 6,
+    "rational_roots": 5
+  },
+  "refined": [
+    {
+      "B": 250986166082591617,
+      "t": 247793427168826998,
+      "a": 2352,
+      "d": 61,
+      "A": 57,
+      "source": "Büthe",
+      "result": "above",
+      "normalized_margin_floor_1e18": 197708414157
+    },
+    {
+      "B": 989454706484702667,
+      "t": 977292629062582658,
+      "a": 3394,
+      "d": 85,
+      "A": -63,
+      "source": "Büthe",
+      "result": "above",
+      "normalized_margin_floor_1e18": 151765354837
+    },
+    {
+      "B": 463719045835669532056840,
+      "t": 459404394577530094023460,
+      "a": 4769,
+      "d": 90,
+      "A": 90,
+      "source": "Büthe and Broadbent et al.",
+      "result": "below",
+      "normalized_margin_floor_1e18": 13057789477
+    },
+    {
+      "B": 1145643261440327333,
+      "t": 1131612020591200842,
+      "a": 4729,
+      "d": 118,
+      "A": -78,
+      "source": "Büthe",
+      "result": "below",
+      "normalized_margin_floor_1e18": 8335143316
+    },
+    {
+      "B": 46869716195820915243017799133571,
+      "t": 46545001532764491504252064387811,
+      "a": 8642,
+      "d": 121,
+      "A": 6,
+      "source": "Büthe and Broadbent et al.",
+      "result": "below",
+      "normalized_margin_floor_1e18": 11092368300
+    },
+    {
+      "B": 68636270997739263333227014459901889,
+      "t": 68204379840170150031278108630776681,
+      "a": 10075,
+      "d": 128,
+      "A": -12,
+      "source": "Büthe and Broadbent et al.",
+      "result": "above",
+      "normalized_margin_floor_1e18": 1383310200
+    }
+  ],
+  "small": [
+    {
+      "B": 9,
+      "t": 7,
+      "Y": 28,
+      "U": 17,
+      "slopes": 592,
+      "upper_hit": true
+    },
+    {
+      "B": 34,
+      "t": 29,
+      "Y": 435,
+      "U": 160,
+      "slopes": 62,
+      "upper_hit": false
+    },
+    {
+      "B": 160,
+      "t": 143,
+      "Y": 10296,
+      "U": 2584,
+      "slopes": 4,
+      "upper_hit": false
+    }
+  ]
+}
