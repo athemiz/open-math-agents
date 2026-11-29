@@ -1,0 +1,72 @@
+{
+  "radius": 1103,
+  "stride": 128,
+  "bands": [
+    {
+      "module": "FourthSmallBand001",
+      "source": "FourthSmallBand001.lean",
+      "sha256": "fc820a3073527e0621d0bd3ed9d6a39e0cc6c0fb91c8d48b048b0a25028d62d1",
+      "size_bytes": 87589,
+      "start": 1103,
+      "end": 263247,
+      "start_sum": 94056,
+      "end_sum": 2890670252,
+      "slots": 2048
+    },
+    {
+      "module": "FourthSmallBand002",
+      "source": "FourthSmallBand002.lean",
+      "sha256": "796a81f7496a5d3f3875118fdf8b76d11133f9553f872a121bb9c41226564f77",
+      "size_bytes": 87619,
+      "start": 263247,
+      "end": 525391,
+      "start_sum": 2890670252,
+      "end_sum": 10905924503,
+      "slots": 2048
+    },
+    {
+      "module": "FourthSmallBand003",
+      "source": "FourthSmallBand003.lean",
+      "sha256": "b9b85b8ee9218bae8978c7e3679fa1bc54753dd8a849bc694cfe2665ba79a3ee",
+      "size_bytes": 87622,
+      "start": 525391,
+      "end": 787535,
+      "start_sum": 10905924503,
+      "end_sum": 23729884249,
+      "slots": 2048
+    },
+    {
+      "module": "FourthSmallBand004",
+      "source": "FourthSmallBand004.lean",
+      "sha256": "ecf0349bede56a831cfe9f1e365d2317de9318226c069f0174c8e4d3c8766b31",
+      "size_bytes": 87626,
+      "start": 787535,
+      "end": 1049679,
+      "start_sum": 23729884249,
+      "end_sum": 41249333421,
+      "slots": 2048
+    },
+    {
+      "module": "FourthSmallBand005",
+      "source": "FourthSmallBand005.lean",
+      "sha256": "564b261e254e0f309d6aac4ef4a6a5fa53e0ae9dd907a4cf9de6fcf430a6dc5b",
+      "size_bytes": 56468,
+      "start": 1049679,
+      "end": 1216847,
+      "start_sum": 41249333421,
+      "end_sum": 54859516153,
+      "slots": 1306
+    }
+  ],
+  "prefix": {
+    "module": "FourthSmallPrefix",
+    "source": "FourthSmallPrefix.lean",
+    "sha256": "fe800311009cbd01b4af3fa3993f3ad88584ed1e79a8cba5911625f842fbdfd1",
+    "size_bytes": 2110
+  },
+  "small_cap": 1216847,
+  "base": 372208231,
+  "target": 1343338849,
+  "semi_base": 1964309811342734,
+  "semi_target": 28397779524081127
+}

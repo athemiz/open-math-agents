@@ -370,3 +370,7 @@ Definitive individual primality checks supply a lower bound on the rank moment a
 ## Where the two pivot gaps occur separately and how small their combined remainder gets
 
 Every sufficiently large interval [X,8X] contains a consecutive run of order X^(19/40)(log X)^(19/80) triangular indices on which the two necessary gap tests never both succeed. Each test individually succeeds many times there. On whole octaves the combined tests have an asymptotic count, with a change of regime for the positive growing-modulus remainder at relative scale 1/log X. A finite control compares the true cutoffs at all 903,014 indices of a verified window. [Theorem, asymptotic counts and arithmetic check](NoSimultaneousPivotGaps.md).
+
+## The semiprime correction and checked prefix tables at the fourth candidate
+
+At cutoff 1,343,338,849, Lean proves the exact semiprime correction 28,397,779,524,081,127. The larger certified prime-prefix lookup covers 0 through 1,216,847 and the dense lookup covers 0 through 36,863. The endpoint theorem takes the remaining full sifted sum as an explicit hypothesis. [Proof, values and reproduction](SemiprimesAtTheFourthCut.md).
