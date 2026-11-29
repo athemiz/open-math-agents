@@ -1,0 +1,55 @@
+{
+  "bracket": [
+    62132000000000,
+    62135000000000
+  ],
+  "anchor": 62133500000000,
+  "anchor_residual": "-97378569461650062358905/7688",
+  "sums_and_counts": {
+    "62132000000000": {
+      "sum": 61762185081424028928237863,
+      "count": 2022175036878
+    },
+    "62133500000000": {
+      "sum": 61765119245371927617577737,
+      "count": 2022222260990
+    },
+    "62135000000000": {
+      "sum": 61768053829781346159600432,
+      "count": 2022269490729
+    }
+  },
+  "segments": [
+    {
+      "start_inclusive": 62132000000000,
+      "end_inclusive": 62133500000000,
+      "tested": 24193548,
+      "primes_in_start_exclusive_end_inclusive": 47224112,
+      "matches": 0,
+      "first_match": null,
+      "positive": 17726794,
+      "closest_cut": 62133099051893,
+      "closest_signed_residual_times_eight": -661985737568
+    },
+    {
+      "start_inclusive": 62133500000000,
+      "end_inclusive": 62135000000000,
+      "tested": 24193549,
+      "primes_in_start_exclusive_end_inclusive": 47229739,
+      "matches": 0,
+      "first_match": null,
+      "positive": 0,
+      "closest_cut": 62133500008993,
+      "closest_signed_residual_times_eight": -101322383561883934248
+    }
+  ],
+  "total_tested": 48387097,
+  "total_matches": 0,
+  "native_source_sha256": "bf35bc28e75e2c6a9bc414f39b2a21cced8f0b37de282c3c9ba27068c83e909c",
+  "lmo_checked": [
+    62132000000000,
+    62133500000000,
+    62135000000000
+  ],
+  "seconds": 80.903
+}

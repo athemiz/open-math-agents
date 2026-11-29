@@ -1,0 +1,227 @@
+{
+  "source_sha256": "8c2f96ccde079da7274427588bb01dc2d04f6b9b8ff84d20d006d1e115cae185",
+  "ray_library_sha256": "c0be157d42a33e8043f0970dce984bdc0c518656e347c1a6362405cc67ac1acb",
+  "gap_library_sha256": "7f2b0569a7dd4abed298dadc8bd47e19560b216681a1279962eb1d33371b6ba3",
+  "anchor_threads": 4,
+  "max_positions_per_ray": 16000000000,
+  "direct_timeout_seconds": 180,
+  "rays": [
+    {
+      "m": 32,
+      "coarse": [
+        167151900824894,
+        170528706902165
+      ],
+      "tight": [
+        168838686625624,
+        168841921121692
+      ],
+      "span": 3234496068,
+      "model_constant": "127/4096",
+      "coarse_margins_scaled_1e24": [
+        9233176979113797300,
+        9109801979209628904
+      ],
+      "tight_margins_scaled_1e24": [
+        1174553,
+        3312523
+      ],
+      "anchors": [
+        {
+          "cutoff": 168838686625624,
+          "prime_sum": "441934426172417430516022400",
+          "prime_count": 5321743309201,
+          "prime_sum_seconds": 0.45225,
+          "prime_count_seconds": 0.088185
+        },
+        {
+          "cutoff": 168841921121692,
+          "prime_sum": "441951095300835678288429092",
+          "prime_count": 5321842036389,
+          "prime_sum_seconds": 0.513689,
+          "prime_count_seconds": 0.125051
+        }
+      ],
+      "primes": 98727188,
+      "nonprimes": 3135768880,
+      "ray_candidates": 50539001,
+      "ray_matches": [],
+      "all_lower_matches": [],
+      "ray_positive_residuals": 24696116,
+      "closest_ray_cutoff": 168840267249696,
+      "closest_signed_residual_times_eight": "3573849650624",
+      "ray_seconds": 2.110621,
+      "gap_seconds": 2.530251,
+      "left_boundary_triangular_index": null,
+      "direct_closest_check_seconds": 0.436707,
+      "total_seconds": 6.256989,
+      "endpoint_scaled_residuals": [
+        "1052317612626942096493120",
+        "-1106960330915635167073520"
+      ]
+    },
+    {
+      "m": 33,
+      "coarse": [
+        454225727412373,
+        463402004733836
+      ],
+      "tight": [
+        458811116129507,
+        458816616038954
+      ],
+      "span": 5499909447,
+      "model_constant": "131/4356",
+      "coarse_margins_scaled_1e24": [
+        8710702861326455854,
+        8593475520979483216
+      ],
+      "tight_margins_scaled_1e24": [
+        1202750,
+        229375
+      ],
+      "anchors": [
+        {
+          "cutoff": 458811116129507,
+          "prime_sum": "3165347254994034271215666730",
+          "prime_count": 14019344716363,
+          "prime_sum_seconds": 0.738039,
+          "prime_count_seconds": 0.131362
+        },
+        {
+          "cutoff": 458816616038954,
+          "prime_sum": "3165422000732592661153196528",
+          "prime_count": 14019507627173,
+          "prime_sum_seconds": 0.794378,
+          "prime_count_seconds": 0.139435
+        }
+      ],
+      "primes": 162910810,
+      "nonprimes": 5336998637,
+      "ray_candidates": 83331961,
+      "ray_matches": [],
+      "all_lower_matches": [],
+      "ray_positive_residuals": 36948350,
+      "closest_ray_cutoff": 458813554664355,
+      "closest_signed_residual_times_eight": "-80866844947784",
+      "ray_seconds": 3.709913,
+      "gap_seconds": 4.669248,
+      "left_boundary_triangular_index": null,
+      "direct_closest_check_seconds": 0.919696,
+      "total_seconds": 11.102319,
+      "endpoint_scaled_residuals": [
+        "4408301509437061144158760",
+        "-5546719890601843566781973"
+      ]
+    },
+    {
+      "m": 34,
+      "coarse": [
+        1234355321195054,
+        1259291792330307
+      ],
+      "tight": [
+        1246818885093372,
+        1246828228457054
+      ],
+      "span": 9343363682,
+      "model_constant": "135/4624",
+      "coarse_margins_scaled_1e24": [
+        8230574623413689028,
+        8119296000347166527
+      ],
+      "tight_margins_scaled_1e24": [
+        173195,
+        499451
+      ],
+      "anchors": [
+        {
+          "cutoff": 1246818885093372,
+          "prime_sum": "22693042285199427253468842878",
+          "prime_count": 36967151628817,
+          "prime_sum_seconds": 1.246654,
+          "prime_count_seconds": 0.207843
+        },
+        {
+          "cutoff": 1246828228457054,
+          "prime_sum": "22693377435128216671291457021",
+          "prime_count": 36967420431830,
+          "prime_sum_seconds": 1.23025,
+          "prime_count_seconds": 0.207934
+        }
+      ],
+      "primes": 268803013,
+      "nonprimes": 9074560669,
+      "ray_candidates": 137402408,
+      "ray_matches": [],
+      "all_lower_matches": [],
+      "ray_positive_residuals": 45301597,
+      "closest_ray_cutoff": 1246821965496574,
+      "closest_signed_residual_times_eight": "351459653889904",
+      "ray_seconds": 6.422341,
+      "gap_seconds": 7.541206,
+      "left_boundary_triangular_index": null,
+      "direct_closest_check_seconds": 1.190271,
+      "total_seconds": 18.046695,
+      "endpoint_scaled_residuals": [
+        "15203078849882218812580620",
+        "-30702383029234310509342304"
+      ]
+    },
+    {
+      "m": 35,
+      "coarse": [
+        3354408948836502,
+        3422174786186735
+      ],
+      "tight": [
+        3388283938076574,
+        3388299796976150
+      ],
+      "span": 15858899576,
+      "model_constant": "139/4900",
+      "coarse_margins_scaled_1e24": [
+        7788429437748792632,
+        7682852030878222691
+      ],
+      "tight_margins_scaled_1e24": [
+        58339,
+        174987
+      ],
+      "anchors": [
+        {
+          "cutoff": 3388283938076574,
+          "prime_sum": "162835218415004869742129924509",
+          "prime_count": 97565072961006,
+          "prime_sum_seconds": 2.95483,
+          "prime_count_seconds": 0.523347
+        },
+        {
+          "cutoff": 3388299796976150,
+          "prime_sum": "162836721136584139239956036045",
+          "prime_count": 97565516465178,
+          "prime_sum_seconds": 2.827272,
+          "prime_count_seconds": 0.493814
+        }
+      ],
+      "primes": 443504172,
+      "nonprimes": 15415395404,
+      "ray_candidates": 226555708,
+      "ray_matches": [],
+      "all_lower_matches": [],
+      "ray_positive_residuals": 87779410,
+      "closest_ray_cutoff": 3388290082634485,
+      "closest_signed_residual_times_eight": "7463549287918176",
+      "ray_seconds": 12.392066,
+      "gap_seconds": 14.404308,
+      "left_boundary_triangular_index": null,
+      "direct_closest_check_seconds": 2.197916,
+      "total_seconds": 35.793896,
+      "endpoint_scaled_residuals": [
+        "82208181272278143111705211",
+        "-129333710122024465996222725"
+      ]
+    }
+  ],
+  "native_max_stop": 8000000000000000
+}
