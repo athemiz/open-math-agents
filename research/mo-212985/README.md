@@ -458,3 +458,7 @@ For a fixed bound on both denominators, the number of distinct direction pairs r
 ## A continuous Lean certificate above 210 quadrillion
 
 Two kernel-checked blocks rule out triangular nonprime prefixes over another 2,097,152 consecutive endpoints. The next triangular value then extends the official singleton theorem through 210,306,232,365,867,099 inclusive. A fresh Lean import audits the final axioms. [Reproduction and transfer from the earlier bound](excesso-zero-nov29/lean/Reproduction.md).
+
+## Single-prime witnesses and the minimum number of omissions
+
+At every sufficiently large nontriangular overlap of the prime and nonprime prefixes, a positive proportion of the primes in each terminal interval of length p^θ yield a local obstruction, for θ > 1/2 + 1/(2√e). At a triangular overlap there are no such witnesses. Fixed finite windows supply 27,413 witnessed primes. Among the 21 recorded triangular nonprime sums the exact minimum number of prime omissions is four for 415416, verified in Lean. A separate perturbation result explains which data can survive a change in the prime-prefix excess. [Terminal primes](excesso-zero-nov29/discriminante/TerminalWitnessDensity.md) · [Exact classification](excesso-zero-nov29/omissoes/Omissoes.md) · [Perturbations](excesso-zero-nov29/indice/AjusteDoSalto.md).

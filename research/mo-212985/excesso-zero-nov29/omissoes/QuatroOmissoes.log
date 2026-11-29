@@ -1,0 +1,5 @@
+'QuatroOmissoes.genuine_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuatroOmissoes.successor_index_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuatroOmissoes.first_two_successors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuatroOmissoes.four_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuatroOmissoes.at_least_four_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]
