@@ -1,0 +1,79 @@
+{
+  "elapsed_seconds": 38.6503238,
+  "end": 305000000,
+  "hits": [
+    {
+      "cut": 304770375,
+      "triangular_index": 296651209,
+      "value": 44000970048906445
+    }
+  ],
+  "manifest_parts_checked": 99,
+  "method": "odd-only Eratosthenes from 1 and a sequential exact triangular pointer",
+  "points": [
+    {
+      "cut": 99999999,
+      "prime_count": 5761455,
+      "prime_sum": 279209790387276,
+      "nonprime_sum": 4720790159612724,
+      "lower_triangular_index": 97167794,
+      "lower_triangular_value": 4720790143997115,
+      "upper_triangular_value": 4720790241164910
+    },
+    {
+      "cut": 100000000,
+      "prime_count": 5761455,
+      "prime_sum": 279209790387276,
+      "nonprime_sum": 4720790259612724,
+      "lower_triangular_index": 97167795,
+      "lower_triangular_value": 4720790241164910,
+      "upper_triangular_value": 4720790338332706
+    },
+    {
+      "cut": 304770374,
+      "prime_count": 16496630,
+      "prime_sum": 2441520842299055,
+      "nonprime_sum": 44000969744136070,
+      "lower_triangular_index": 296651207,
+      "lower_triangular_value": 44000969455604028,
+      "upper_triangular_value": 44000969752255236
+    },
+    {
+      "cut": 304770375,
+      "prime_count": 16496630,
+      "prime_sum": 2441520842299055,
+      "nonprime_sum": 44000970048906445,
+      "lower_triangular_index": 296651209,
+      "lower_triangular_value": 44000970048906445,
+      "upper_triangular_value": 44000970345557655
+    },
+    {
+      "cut": 304770376,
+      "prime_count": 16496630,
+      "prime_sum": 2441520842299055,
+      "nonprime_sum": 44000970353676821,
+      "lower_triangular_index": 296651210,
+      "lower_triangular_value": 44000970345557655,
+      "upper_triangular_value": 44000970642208866
+    },
+    {
+      "cut": 304999999,
+      "prime_count": 16508424,
+      "prime_sum": 2445116662950713,
+      "nonprime_sum": 44067383184549287,
+      "lower_triangular_index": 296875000,
+      "lower_triangular_value": 44067382960937500,
+      "upper_triangular_value": 44067383257812501
+    },
+    {
+      "cut": 305000000,
+      "prime_count": 16508424,
+      "prime_sum": 2445116662950713,
+      "nonprime_sum": 44067383489549287,
+      "lower_triangular_index": 296875001,
+      "lower_triangular_value": 44067383257812501,
+      "upper_triangular_value": 44067383554687503
+    }
+  ],
+  "start": 100000000
+}

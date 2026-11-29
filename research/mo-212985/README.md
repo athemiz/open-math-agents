@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 4,720,790,338,332,705**. Two finite search methods and independent endpoint checks give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Formal theorem](HundredMillionLowerCutoff.md) · [Computational coverage](ContinuousCoverage36200.md).
+Lean proves that **28 is the only common value through 44,067,383,554,687,502**. Two finite search methods and independent endpoint checks give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Formal theorem](SingletonThrough305Million.md) · [Computational coverage](ContinuousCoverage36200.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -378,3 +378,7 @@ At cutoff 1,343,338,849, Lean proves the exact semiprime correction 28,397,779,5
 ## A kernel-checked prime-prefix jump over 44,000,970,048,906,445
 
 Lean certifies the sifted sum 72,398,750,852,640,833 and therefore the exact prime sums immediately below and above the fourth triangular nonprime prefix beyond 10^14. A separate import checks the exclusion in the original prime-prefix set. [Proof and reproducible computation](CubeRootSieveAtTheFourthEndpoint.md).
+
+## Formal interval through 44,067,383,554,687,502
+
+The lower certificate classifies all integer cutoffs from 100,000,000 through 305,000,000 and isolates one triangular nonprime prefix. The certified jump in the prime sums skips it. The resulting theorem on the official sets extends past the final nonprime prefix to the next triangular boundary. [Theorem and reproduction](SingletonThrough305Million.md).

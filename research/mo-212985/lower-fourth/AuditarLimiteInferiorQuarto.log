@@ -1,0 +1,7 @@
+'OMA.S_mo_212985.LowerFactors.Range.Fourth.classify_fourth_lower_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.Fourth.classify_fourth_lower_all_cuts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+AuditarLimiteInferiorQuarto attempt=1 elapsed=37,904s sha256=396696B00204237F1192FD0CF91899FE83C08B3D3EB13E596FA42825DF9E0D9C exit=0
