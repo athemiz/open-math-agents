@@ -366,3 +366,7 @@ A prescribed polynomial window of triangular indices contains a run across multi
 ## Two-sided omission bounds at the two largest decimal anchors
 
 Definitive individual primality checks supply a lower bound on the rank moment after 10^25. A separate odd-offset sieve using 60,454,705 sieving primes supplies an upper bound after 10^26. Combined with exact integer-root tests, the elementary routes certify separate windows of 1,814,819,276 and 3,052,319,093 nonprime ranks. [Bounds, witnesses and reproduction](TwoSidedDecimalMoments.md).
+
+## Where the two pivot gaps occur separately and how small their combined remainder gets
+
+Every sufficiently large interval [X,8X] contains a consecutive run of order X^(19/40)(log X)^(19/80) triangular indices on which the two necessary gap tests never both succeed. Each test individually succeeds many times there. On whole octaves the combined tests have an asymptotic count, with a change of regime for the positive growing-modulus remainder at relative scale 1/log X. A finite control compares the true cutoffs at all 903,014 indices of a verified window. [Theorem, asymptotic counts and arithmetic check](NoSimultaneousPivotGaps.md).
