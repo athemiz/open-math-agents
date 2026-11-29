@@ -1,0 +1,5 @@
+'OMA.S_mo_212985.TerminalObstruction.catalog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.TerminalObstruction.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.TerminalObstruction.uniqueness_of_remaining_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

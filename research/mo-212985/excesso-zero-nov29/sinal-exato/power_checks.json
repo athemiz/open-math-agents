@@ -1,0 +1,136 @@
+{
+  "minimum_exclusive_cut": 36200000000000,
+  "maximum_exponent": 10000,
+  "prime_base_bound": 2097152,
+  "coarse_candidates": 101,
+  "coarse_tuples_sha256": "df832bf8f30451732dc74d5881a06424fd33457e9e2b600ae342abc64c63e4c3",
+  "final_candidates": [],
+  "earlier_cutoffs": [
+    {
+      "cutoff": 1,
+      "index": 1,
+      "lower_difference": 0,
+      "gcd": 3
+    },
+    {
+      "cutoff": 9,
+      "index": 7,
+      "lower_difference": 2,
+      "gcd": 1
+    },
+    {
+      "cutoff": 34,
+      "index": 29,
+      "lower_difference": 5,
+      "gcd": 1
+    },
+    {
+      "cutoff": 160,
+      "index": 143,
+      "lower_difference": 17,
+      "gcd": 1
+    },
+    {
+      "cutoff": 989,
+      "index": 911,
+      "lower_difference": 78,
+      "gcd": 1
+    },
+    {
+      "cutoff": 1575,
+      "index": 1457,
+      "lower_difference": 118,
+      "gcd": 1
+    },
+    {
+      "cutoff": 2923,
+      "index": 2721,
+      "lower_difference": 202,
+      "gcd": 1
+    },
+    {
+      "cutoff": 30808,
+      "index": 29210,
+      "lower_difference": 1598,
+      "gcd": 47
+    },
+    {
+      "cutoff": 41653,
+      "index": 39547,
+      "lower_difference": 2106,
+      "gcd": 3
+    },
+    {
+      "cutoff": 472830,
+      "index": 453621,
+      "lower_difference": 19209,
+      "gcd": 1
+    },
+    {
+      "cutoff": 1877617,
+      "index": 1808976,
+      "lower_difference": 68641,
+      "gcd": 1
+    },
+    {
+      "cutoff": 2432340,
+      "index": 2345107,
+      "lower_difference": 87233,
+      "gcd": 1
+    },
+    {
+      "cutoff": 11504355,
+      "index": 11133026,
+      "lower_difference": 371329,
+      "gcd": 1
+    },
+    {
+      "cutoff": 41577291,
+      "index": 40338012,
+      "lower_difference": 1239279,
+      "gcd": 1
+    },
+    {
+      "cutoff": 58350828,
+      "index": 56646153,
+      "lower_difference": 1704675,
+      "gcd": 1
+    },
+    {
+      "cutoff": 87388600,
+      "index": 84894510,
+      "lower_difference": 2494090,
+      "gcd": 1
+    },
+    {
+      "cutoff": 304770375,
+      "index": 296651209,
+      "lower_difference": 8119166,
+      "gcd": 1
+    },
+    {
+      "cutoff": 419791181,
+      "index": 408795555,
+      "lower_difference": 10995626,
+      "gcd": 1
+    },
+    {
+      "cutoff": 663430730,
+      "index": 646460121,
+      "lower_difference": 16970609,
+      "gcd": 1
+    },
+    {
+      "cutoff": 17009850813,
+      "index": 16636712240,
+      "lower_difference": 373138573,
+      "gcd": 1
+    },
+    {
+      "cutoff": 19124668901030,
+      "index": 18804014192964,
+      "lower_difference": 320654708066,
+      "gcd": 1
+    }
+  ]
+}
