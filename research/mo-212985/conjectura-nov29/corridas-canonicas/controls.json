@@ -1,0 +1,105 @@
+{
+  "two_upper_jump_tests": 17472,
+  "bands": [
+    {
+      "X": 4096,
+      "tested_indices": 4097,
+      "last_up_steps": 120,
+      "longest_frozen_interval": 13,
+      "residue_grids": {
+        "2,30": 60,
+        "3,5": 15,
+        "3,8": 24,
+        "12,10": 120,
+        "16,12": 188,
+        "32,7": 224
+      },
+      "first_simultaneous_zero_mod_3_and_5": {
+        "t": 4136,
+        "B": 4424,
+        "p": 12409,
+        "P_B": 1231939,
+        "P_p": 8559360,
+        "T_t": 8555316,
+        "E_P": 4044,
+        "E_C": 845,
+        "race_at_p_mod_3": 0
+      }
+    },
+    {
+      "X": 16384,
+      "tested_indices": 16385,
+      "last_up_steps": 402,
+      "longest_frozen_interval": 17,
+      "residue_grids": {
+        "2,30": 60,
+        "3,5": 15,
+        "3,8": 24,
+        "12,10": 120,
+        "16,12": 192,
+        "32,7": 224
+      },
+      "first_simultaneous_zero_mod_3_and_5": {
+        "t": 16389,
+        "B": 17348,
+        "p": 52837,
+        "P_B": 16170381,
+        "P_p": 134329917,
+        "T_t": 134307855,
+        "E_P": 22062,
+        "E_C": 6990,
+        "race_at_p_mod_3": 0
+      }
+    },
+    {
+      "X": 65536,
+      "tested_indices": 65537,
+      "last_up_steps": 1436,
+      "longest_frozen_interval": 19,
+      "residue_grids": {
+        "2,30": 60,
+        "3,5": 15,
+        "3,8": 24,
+        "12,10": 120,
+        "16,12": 192,
+        "32,7": 224
+      },
+      "first_simultaneous_zero_mod_3_and_5": {
+        "t": 65570,
+        "B": 68880,
+        "p": 225373,
+        "P_B": 222504220,
+        "P_p": 2149909989,
+        "T_t": 2149745235,
+        "E_P": 164754,
+        "E_C": 12185,
+        "race_at_p_mod_3": 0
+      }
+    },
+    {
+      "X": 262144,
+      "tested_indices": 262145,
+      "last_up_steps": 5127,
+      "longest_frozen_interval": 23,
+      "residue_grids": {
+        "2,30": 60,
+        "3,5": 15,
+        "3,8": 24,
+        "12,10": 120,
+        "16,12": 192,
+        "32,7": 224
+      },
+      "first_simultaneous_zero_mod_3_and_5": {
+        "t": 262167,
+        "B": 273811,
+        "p": 954619,
+        "P_B": 3120465468,
+        "P_p": 34366463847,
+        "T_t": 34365899028,
+        "E_P": 564819,
+        "E_C": 4270,
+        "race_at_p_mod_3": 0
+      }
+    }
+  ]
+}
