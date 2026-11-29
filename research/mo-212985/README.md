@@ -522,3 +522,7 @@ Lean proves an explicit maximum common value for any prescribed integer upper bo
 ## Why the local rank and congruence tests still allow an isolated equality
 
 For any fixed modulus and finite initial prime segment, one can modify the set of primes in sparse distant intervals and obtain infinitely many isolated triple equalities in the modified sums. The construction preserves exact local membership and counts at the selected cutoffs, restores prefix sums after each pair of intervals, and preserves eventual rank monotonicity. An explicit finite example is checked by sieve. The new equalities use modified sums. [Construction and verification](conjectura-nov29/cortes-controle/TrocasBalanceadasNosCortes.md).
+
+## Four-to-one uniqueness in Lean and gaps around two larger ratios
+
+Lean certifies that 28 is the unique triangular value shared by the two prefix sums at any height when the number of nonprime terms is at most four times the number of prime terms. With no restriction on the ranks, two independent comparisons of the sums exclude closed intervals around 6 and 17/3 as ratios of any prime/nonprime overlap. For every possible second triangular overlap, the deviations |j−6i| and |3j−17i| must exceed 8,521,827 and 27,147,127 respectively. [Lean theorem and replay](conjectura-nov29/quatro-ranks/README.md) · [Exact ratio intervals, search and proof](conjectura-nov29/intervalos-de-razao/RankGaps.md).
