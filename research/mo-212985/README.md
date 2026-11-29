@@ -258,3 +258,7 @@ Two separate sieves checked all 1,214,441,666 prime sums in the next block. No a
 ## An arithmetic restriction at each individual endpoint
 
 Reducing the two factorial series modulo a prime gives a quadratic bound on the first nonzero coefficient, certified in Lean for the reduced series. Together with the prime number theorem it improves the uniform growth bound for reduced endpoint denominators and gives a separation estimate for approximate hits. A related argument bounds the size of coefficients in any polynomial relation among the endpoint and its two indices, even for primitive data. [Denominator and near-hit estimates](ModularMultiplicityAtTheCutoff.md) · [Coefficient heights](PolynomialRelationsAtOneCutoff.md) · [Lean coefficient bound](SeriesFatoriaisModuloPrimo.lean).
+
+## Multiplicity by the number of primes between the endpoints
+
+Any further hit requires over five trillion intervening primes. For every sufficiently large number of intervening primes there can be at most two hits with that count. A separate Lean proof shows that the sum of those primes determines at most one genuine triple. [Count-level theorem and numerical bound](MultiplicityByPrimeIntervalLength.md) · [Uniqueness for a fixed interval sum and angular multiplicity](MultiplicidadeAngularDaNorma.md) · [Pairwise counting estimates](TwoSequenceLogarithmicSaving.md) · [Limit of using two norms and the terminal jump](ExactPrimeJumpAndTwoSmallNorms.md) · [Minimum linear-relation heights in 31 actual prefixes](AlturaMinimaDasRelacoesLineares.md).

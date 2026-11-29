@@ -1,0 +1,1283 @@
+{
+  "sources": {
+    "nonprime": {
+      "file": "cobertura_36t.json",
+      "sha256": "7c27be0bb6c2d05363b31e16dec48200fc12a5133d569af12d70af8b3d193ce9"
+    },
+    "prime": {
+      "file": "two_index_windows.json",
+      "sha256": "56b95e40bcf554810d44c765d1e8107bca48e34752b431fe78d05d2b49859477"
+    }
+  },
+  "primecount_version": "primecount 9.1, <https://github.com/kimwalisch/primecount>",
+  "primecount_algorithms": [
+    "--deleglise-rivat",
+    "--gourdon"
+  ],
+  "rows": {
+    "nonprime": [
+      {
+        "n": 1,
+        "t": 1,
+        "j": 1,
+        "value": 1,
+        "prime_counts": [
+          0,
+          0
+        ],
+        "height": 1,
+        "minimizers_up_to_sign": [
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            -1,
+            1
+          ]
+        ],
+        "gram": [
+          2,
+          1,
+          2
+        ],
+        "height_test": 1,
+        "radius_squared": 3,
+        "y_limit": 1,
+        "sphere_nonzero_count": 6
+      },
+      {
+        "n": 9,
+        "t": 7,
+        "j": 5,
+        "value": 28,
+        "prime_counts": [
+          4,
+          4
+        ],
+        "height": 2,
+        "minimizers_up_to_sign": [
+          [
+            1,
+            -2,
+            1
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            1,
+            -2,
+            1
+          ],
+          [
+            3,
+            -1,
+            -4
+          ]
+        ],
+        "gram": [
+          6,
+          1,
+          26
+        ],
+        "height_test": 2,
+        "radius_squared": 12,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 34,
+        "t": 29,
+        "j": 23,
+        "value": 435,
+        "prime_counts": [
+          11,
+          11
+        ],
+        "height": 4,
+        "minimizers_up_to_sign": [
+          [
+            1,
+            2,
+            -4
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            1,
+            2,
+            -4
+          ],
+          [
+            8,
+            -7,
+            -3
+          ]
+        ],
+        "gram": [
+          21,
+          6,
+          122
+        ],
+        "height_test": 4,
+        "radius_squared": 48,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 160,
+        "t": 143,
+        "j": 123,
+        "value": 10296,
+        "prime_counts": [
+          37,
+          37
+        ],
+        "height": 8,
+        "minimizers_up_to_sign": [
+          [
+            1,
+            -8,
+            8
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -1,
+            8,
+            -8
+          ],
+          [
+            16,
+            -5,
+            -15
+          ]
+        ],
+        "gram": [
+          129,
+          64,
+          506
+        ],
+        "height_test": 8,
+        "radius_squared": 192,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 989,
+        "t": 911,
+        "j": 823,
+        "value": 415416,
+        "prime_counts": [
+          166,
+          166
+        ],
+        "height": 29,
+        "minimizers_up_to_sign": [
+          [
+            14,
+            11,
+            -29
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            14,
+            11,
+            -29
+          ],
+          [
+            -29,
+            36,
+            -5
+          ]
+        ],
+        "gram": [
+          1158,
+          135,
+          2162
+        ],
+        "height_test": 29,
+        "radius_squared": 2523,
+        "y_limit": 1,
+        "sphere_nonzero_count": 4
+      },
+      {
+        "n": 1575,
+        "t": 1457,
+        "j": 1327,
+        "value": 1062153,
+        "prime_counts": [
+          248,
+          248
+        ],
+        "height": 33,
+        "minimizers_up_to_sign": [
+          [
+            28,
+            -33,
+            3
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -28,
+            33,
+            -3
+          ],
+          [
+            19,
+            25,
+            -50
+          ]
+        ],
+        "gram": [
+          1882,
+          443,
+          3486
+        ],
+        "height_test": 33,
+        "radius_squared": 3267,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 2923,
+        "t": 2721,
+        "j": 2501,
+        "value": 3703281,
+        "prime_counts": [
+          422,
+          422
+        ],
+        "height": 40,
+        "minimizers_up_to_sign": [
+          [
+            9,
+            -40,
+            33
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            9,
+            -40,
+            33
+          ],
+          [
+            65,
+            -11,
+            -64
+          ]
+        ],
+        "gram": [
+          2770,
+          -1087,
+          8442
+        ],
+        "height_test": 40,
+        "radius_squared": 4800,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 30808,
+        "t": 29210,
+        "j": 27488,
+        "value": 426626655,
+        "prime_counts": [
+          3320,
+          3320
+        ],
+        "height": 104,
+        "minimizers_up_to_sign": [
+          [
+            89,
+            4,
+            -104
+          ]
+        ],
+        "coordinate_gcd": 2,
+        "reduced_basis": [
+          [
+            89,
+            4,
+            -104
+          ],
+          [
+            -54,
+            152,
+            -101
+          ]
+        ],
+        "gram": [
+          18753,
+          6306,
+          36221
+        ],
+        "height_test": 104,
+        "radius_squared": 32448,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 41653,
+        "t": 39547,
+        "j": 37295,
+        "value": 782002378,
+        "prime_counts": [
+          4358,
+          4358
+        ],
+        "height": 186,
+        "minimizers_up_to_sign": [
+          [
+            79,
+            -186,
+            109
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            79,
+            -186,
+            109
+          ],
+          [
+            -178,
+            -53,
+            255
+          ]
+        ],
+        "gram": [
+          52718,
+          23591,
+          99518
+        ],
+        "height_test": 186,
+        "radius_squared": 103788,
+        "y_limit": 1,
+        "sphere_nonzero_count": 4
+      },
+      {
+        "n": 472830,
+        "t": 453621,
+        "j": 433381,
+        "value": 102886232631,
+        "prime_counts": [
+          39449,
+          39449
+        ],
+        "height": 222,
+        "minimizers_up_to_sign": [
+          [
+            37,
+            -222,
+            192
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            37,
+            -222,
+            192
+          ],
+          [
+            2088,
+            -815,
+            -1425
+          ]
+        ],
+        "gram": [
+          87517,
+          -15414,
+          7054594
+        ],
+        "height_test": 222,
+        "radius_squared": 147852,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 1877617,
+        "t": 1808976,
+        "j": 1737137,
+        "value": 1636197988776,
+        "prime_counts": [
+          140480,
+          140480
+        ],
+        "height": 1227,
+        "minimizers_up_to_sign": [
+          [
+            1035,
+            104,
+            -1227
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            1035,
+            104,
+            -1227
+          ],
+          [
+            -1228,
+            1555,
+            -292
+          ]
+        ],
+        "gram": [
+          2587570,
+          -750976,
+          4011273
+        ],
+        "height_test": 1227,
+        "radius_squared": 4516587,
+        "y_limit": 1,
+        "sphere_nonzero_count": 4
+      },
+      {
+        "n": 2432340,
+        "t": 2345107,
+        "j": 2253859,
+        "value": 2749764593278,
+        "prime_counts": [
+          178481,
+          178481
+        ],
+        "height": 1354,
+        "minimizers_up_to_sign": [
+          [
+            1354,
+            -1117,
+            -299
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            1354,
+            -1117,
+            -299
+          ],
+          [
+            865,
+            951,
+            -1923
+          ]
+        ],
+        "gram": [
+          3170406,
+          683920,
+          5350555
+        ],
+        "height_test": 1354,
+        "radius_squared": 5499948,
+        "y_limit": 1,
+        "sphere_nonzero_count": 4
+      },
+      {
+        "n": 11504355,
+        "t": 11133026,
+        "j": 10746793,
+        "value": 61972139524851,
+        "prime_counts": [
+          757562,
+          757562
+        ],
+        "height": 986,
+        "minimizers_up_to_sign": [
+          [
+            986,
+            -181,
+            -868
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -986,
+            181,
+            868
+          ],
+          [
+            -4503,
+            11726,
+            -7327
+          ]
+        ],
+        "gram": [
+          1758381,
+          202528,
+          211461014
+        ],
+        "height_test": 986,
+        "radius_squared": 2916588,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 41577291,
+        "t": 40338012,
+        "j": 39053670,
+        "value": 813577626225078,
+        "prime_counts": [
+          2523621,
+          2523621
+        ],
+        "height": 3629,
+        "minimizers_up_to_sign": [
+          [
+            3348,
+            -3629,
+            184
+          ]
+        ],
+        "coordinate_gcd": 3,
+        "reduced_basis": [
+          [
+            -2386,
+            -1302,
+            3885
+          ],
+          [
+            3348,
+            -3629,
+            184
+          ]
+        ],
+        "gram": [
+          22481425,
+          -2548530,
+          24412601
+        ],
+        "height_test": 3629,
+        "radius_squared": 39508923,
+        "y_limit": 1,
+        "sphere_nonzero_count": 4
+      },
+      {
+        "n": 58350828,
+        "t": 56646153,
+        "j": 54880858,
+        "value": 1604393353172781,
+        "prime_counts": [
+          3469970,
+          3469970
+        ],
+        "height": 7886,
+        "minimizers_up_to_sign": [
+          [
+            5119,
+            -7886,
+            2697
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -5119,
+            7886,
+            -2697
+          ],
+          [
+            8055,
+            -1688,
+            -6822
+          ]
+        ],
+        "gram": [
+          95666966,
+          -36146179,
+          114272053
+        ],
+        "height_test": 7886,
+        "radius_squared": 186566988,
+        "y_limit": 1,
+        "sphere_nonzero_count": 6
+      },
+      {
+        "n": 87388600,
+        "t": 84894510,
+        "j": 82314170,
+        "value": 3603538956517305,
+        "prime_counts": [
+          5074430,
+          5074430
+        ],
+        "height": 2467,
+        "minimizers_up_to_sign": [
+          [
+            2467,
+            -2459,
+            -83
+          ]
+        ],
+        "coordinate_gcd": 10,
+        "reduced_basis": [
+          [
+            2467,
+            -2459,
+            -83
+          ],
+          [
+            -737,
+            -2602,
+            3466
+          ]
+        ],
+        "gram": [
+          12139659,
+          4292461,
+          19326729
+        ],
+        "height_test": 2467,
+        "radius_squared": 18258267,
+        "y_limit": 1,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 304770375,
+        "t": 296651209,
+        "j": 288273745,
+        "value": 44000970048906445,
+        "prime_counts": [
+          16496630,
+          16496630
+        ],
+        "height": 17965,
+        "minimizers_up_to_sign": [
+          [
+            7551,
+            9700,
+            -17965
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            7551,
+            9700,
+            -17965
+          ],
+          [
+            13531,
+            -20795,
+            7094
+          ]
+        ],
+        "gram": [
+          473848826,
+          -226982629,
+          665844822
+        ],
+        "height_test": 17965,
+        "radius_squared": 968223675,
+        "y_limit": 1,
+        "sphere_nonzero_count": 6
+      },
+      {
+        "n": 419791181,
+        "t": 408795555,
+        "j": 397457085,
+        "value": 83556903098276790,
+        "prime_counts": [
+          22334096,
+          22334096
+        ],
+        "height": 7350,
+        "minimizers_up_to_sign": [
+          [
+            7350,
+            -4873,
+            -2751
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -7350,
+            4873,
+            2751
+          ],
+          [
+            -6045,
+            -50068,
+            57881
+          ]
+        ],
+        "gram": [
+          85336630,
+          -40319983,
+          5893556810
+        ],
+        "height_test": 7350,
+        "radius_squared": 162067500,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 663430730,
+        "t": 646460121,
+        "j": 628975505,
+        "value": 208955344344897381,
+        "prime_counts": [
+          34455225,
+          34455225
+        ],
+        "height": 9985,
+        "minimizers_up_to_sign": [
+          [
+            4209,
+            -9985,
+            5823
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            4209,
+            -9985,
+            5823
+          ],
+          [
+            64577,
+            -3760,
+            -64250
+          ]
+        ],
+        "gram": [
+          151323235,
+          -64779557,
+          8312389029
+        ],
+        "height_test": 9985,
+        "radius_squared": 299100675,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 17009850813,
+        "t": 16636712240,
+        "j": 16254126621,
+        "value": 138390097086601264920,
+        "prime_counts": [
+          755724192,
+          755724192
+        ],
+        "height": 120901,
+        "minimizers_up_to_sign": [
+          [
+            105477,
+            10278,
+            -120901
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -105477,
+            -10278,
+            120901
+          ],
+          [
+            -92240,
+            145113,
+            -52000
+          ]
+        ],
+        "gram": [
+          25848086614,
+          1950875066,
+          32270000369
+        ],
+        "height_test": 120901,
+        "radius_squared": 43851155403,
+        "y_limit": 1,
+        "sphere_nonzero_count": 4
+      },
+      {
+        "n": 19124668901030,
+        "t": 18804014192964,
+        "j": 18477374300002,
+        "value": 176795474884605178120649130,
+        "prime_counts": [
+          647294601028,
+          647294601028
+        ],
+        "height": 3383303,
+        "minimizers_up_to_sign": [
+          [
+            1934353,
+            1357194,
+            -3383303
+          ]
+        ],
+        "coordinate_gcd": 2,
+        "reduced_basis": [
+          [
+            -1934353,
+            -1357194,
+            3383303
+          ],
+          [
+            -1845775,
+            3481067,
+            -1632169
+          ]
+        ],
+        "gram": [
+          17030436272054,
+          -6676225111630,
+          18188688453675
+        ],
+        "height_test": 3383303,
+        "radius_squared": 34340217569427,
+        "y_limit": 1,
+        "sphere_nonzero_count": 6
+      }
+    ],
+    "prime": [
+      {
+        "n": 5,
+        "t": 4,
+        "j": 3,
+        "value": 10,
+        "prime_counts": [
+          3,
+          3
+        ],
+        "height": 2,
+        "minimizers_up_to_sign": [
+          [
+            1,
+            -2,
+            1
+          ],
+          [
+            2,
+            -1,
+            -2
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            1,
+            -2,
+            1
+          ],
+          [
+            -2,
+            1,
+            2
+          ]
+        ],
+        "gram": [
+          6,
+          -2,
+          9
+        ],
+        "height_test": 2,
+        "radius_squared": 12,
+        "y_limit": 1,
+        "sphere_nonzero_count": 6
+      },
+      {
+        "n": 11,
+        "t": 7,
+        "j": 5,
+        "value": 28,
+        "prime_counts": [
+          5,
+          5
+        ],
+        "height": 3,
+        "minimizers_up_to_sign": [
+          [
+            1,
+            -3,
+            2
+          ],
+          [
+            2,
+            -1,
+            -3
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -2,
+            1,
+            3
+          ],
+          [
+            -1,
+            3,
+            -2
+          ]
+        ],
+        "gram": [
+          14,
+          -1,
+          14
+        ],
+        "height_test": 3,
+        "radius_squared": 27,
+        "y_limit": 1,
+        "sphere_nonzero_count": 6
+      },
+      {
+        "n": 1327,
+        "t": 516,
+        "j": 217,
+        "value": 133386,
+        "prime_counts": [
+          217,
+          217
+        ],
+        "height": 23,
+        "minimizers_up_to_sign": [
+          [
+            6,
+            -23,
+            18
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -6,
+            23,
+            -18
+          ],
+          [
+            17,
+            -29,
+            -35
+          ]
+        ],
+        "gram": [
+          889,
+          -139,
+          2355
+        ],
+        "height_test": 23,
+        "radius_squared": 1587,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 8539,
+        "t": 2904,
+        "j": 1065,
+        "value": 4218060,
+        "prime_counts": [
+          1065,
+          1065
+        ],
+        "height": 83,
+        "minimizers_up_to_sign": [
+          [
+            18,
+            -83,
+            82
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -15,
+            10,
+            93
+          ],
+          [
+            -33,
+            93,
+            11
+          ]
+        ],
+        "gram": [
+          8974,
+          2448,
+          9859
+        ],
+        "height_test": 93,
+        "radius_squared": 25947,
+        "y_limit": 1,
+        "sphere_nonzero_count": 8
+      },
+      {
+        "n": 1207429,
+        "t": 328777,
+        "j": 93448,
+        "value": 54047322253,
+        "prime_counts": [
+          93448,
+          93448
+        ],
+        "height": 881,
+        "minimizers_up_to_sign": [
+          [
+            245,
+            -881,
+            -66
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -245,
+            881,
+            66
+          ],
+          [
+            93,
+            47,
+            -1367
+          ]
+        ],
+        "gram": [
+          840542,
+          -71600,
+          1879547
+        ],
+        "height_test": 881,
+        "radius_squared": 2328483,
+        "y_limit": 1,
+        "sphere_nonzero_count": 4
+      },
+      {
+        "n": 767241479,
+        "t": 171790983,
+        "j": 39545957,
+        "value": 14756071005948636,
+        "prime_counts": [
+          39545957,
+          39545957
+        ],
+        "height": 23141,
+        "minimizers_up_to_sign": [
+          [
+            974,
+            977,
+            -23141
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -974,
+            -977,
+            23141
+          ],
+          [
+            -7337,
+            33242,
+            -2059
+          ]
+        ],
+        "gram": [
+          537409086,
+          -72978515,
+          1163101614
+        ],
+        "height_test": 23141,
+        "radius_squared": 1606517643,
+        "y_limit": 1,
+        "sphere_nonzero_count": 6
+      },
+      {
+        "n": 5122568573,
+        "t": 1095997277,
+        "j": 240439822,
+        "value": 600605016143706003,
+        "prime_counts": [
+          240439822,
+          240439822
+        ],
+        "height": 24233,
+        "minimizers_up_to_sign": [
+          [
+            6175,
+            -24233,
+            -21097
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -6175,
+            24233,
+            21097
+          ],
+          [
+            -15016,
+            97866,
+            -126187
+          ]
+        ],
+        "gram": [
+          1070452323,
+          -197856561,
+          25726393181
+        ],
+        "height_test": 24233,
+        "radius_squared": 1761714867,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 44467195021,
+        "t": 9075459423,
+        "j": 1894541497,
+        "value": 41181981873797476176,
+        "prime_counts": [
+          1894541497,
+          1894541497
+        ],
+        "height": 172532,
+        "minimizers_up_to_sign": [
+          [
+            19517,
+            -59611,
+            -172532
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -19517,
+            59611,
+            172532
+          ],
+          [
+            36634,
+            -208963,
+            141155
+          ]
+        ],
+        "gram": [
+          33701675634,
+          11182275289,
+          64932319350
+        ],
+        "height_test": 172532,
+        "radius_squared": 89301873072,
+        "y_limit": 1,
+        "sphere_nonzero_count": 6
+      },
+      {
+        "n": 3698556899839,
+        "t": 693657303293,
+        "j": 132563927578,
+        "value": 240580227206205322973571,
+        "prime_counts": [
+          132563927578,
+          132563927578
+        ],
+        "height": 1317388,
+        "minimizers_up_to_sign": [
+          [
+            171133,
+            -660711,
+            -1317388
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            -171133,
+            660711,
+            1317388
+          ],
+          [
+            -317992,
+            2002330,
+            -1605409
+          ]
+        ],
+        "gram": [
+          2201336671754,
+          -737566170126,
+          6687782398245
+        ],
+        "height_test": 1317388,
+        "radius_squared": 5206533427632,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      },
+      {
+        "n": 8895645933511,
+        "t": 1643184242208,
+        "j": 309101198255,
+        "value": 1350027226921161196478736,
+        "prime_counts": [
+          309101198255,
+          309101198255
+        ],
+        "height": 1756367,
+        "minimizers_up_to_sign": [
+          [
+            295881,
+            -1756367,
+            821679
+          ]
+        ],
+        "coordinate_gcd": 1,
+        "reduced_basis": [
+          [
+            295881,
+            -1756367,
+            821679
+          ],
+          [
+            360334,
+            -1094283,
+            -4552862
+          ]
+        ],
+        "gram": [
+          3847526983891,
+          -1712412561183,
+          22055848266689
+        ],
+        "height_test": 1756367,
+        "radius_squared": 9254475116067,
+        "y_limit": 0,
+        "sphere_nonzero_count": 2
+      }
+    ]
+  }
+}
