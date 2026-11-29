@@ -1,4 +1,5 @@
 'OMA.S_mo_212985.SmallSignedRemainders.primitive_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OMA.S_mo_212985.SmallSignedRemainders.primitive_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OMA.S_mo_212985.SmallSignedRemainders.vieta_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.SmallSignedRemainders.quarter_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OMA.S_mo_212985.SmallSignedRemainders.signed_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]

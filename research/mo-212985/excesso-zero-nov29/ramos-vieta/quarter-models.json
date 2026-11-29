@@ -1,0 +1,7 @@
+{
+  "max_n": 1000000,
+  "coarse_models": 7925,
+  "refined_models": 7894,
+  "refined_sha256": "31f8b1b922028a368d3472dd98f448f7c0485032f20bd11ddf9b1800096ced42",
+  "quartic": []
+}

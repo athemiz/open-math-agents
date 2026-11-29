@@ -64,29 +64,41 @@ termination_by x.toNat
 decreasing_by omega
 
 /-- Every sufficiently small signed remainder of a genuine lower hit is fixed by its gcd. -/
+theorem quarter_remainder {t B : ℕ} {j D : ℤ} (order : t < B)
+    (lower : total t = others B) (repr : 4 * total t = j * primes B + D)
+    (nonneg : 0 ≤ j) (left : -j < 2*D+1) (right : 2*D+1 < j+4) :
+    ∃ g : ℤ, 2*D+1 = g^2 ∧ GcdWitness g ((B : ℤ)-t) ((B : ℤ)+t+1) ∧
+      ∃ m : ℕ, (B : ℤ)-t = g * lucas (j+2) (m+1) ∧
+        (B : ℤ)+t+1 = g * lucas (j+2) (m+2) := by
+  let h := (B : ℤ)-t
+  let J := (B : ℤ)+t+1
+  have prod : h*J = 2 * primes B := by
+    dsimp [h,J]
+    nlinarith only [partition (B : ℤ), twice_total B, twice_total t, lower]
+  have disc : (J-h)^2 = 8 * total t + 1 := by
+    dsimp [J,h]
+    nlinarith only [twice_total t]
+  have eqn : h^2+J^2-(2*D+1) = (j+2)*h*J := by
+    calc h^2+J^2-(2*D+1) = (J-h)^2+2*(h*J)-(2*D+1) := by ring
+         _ = (j+2)*(h*J) := by rw [disc, prod]; nlinarith only [repr]
+         _ = _ := by ring
+  exact vieta_orbit (j+2) (2*D+1) h J (by omega) (by omega) (by omega)
+    (by dsimp [h]; omega) (by dsimp [h,J]; omega) eqn
+
+/-- The specialization to integer multiples of the lower prime sum. -/
 theorem signed_remainder {t B : ℕ} {k r : ℤ} (order : t < B)
     (lower : total t = others B) (repr : total t = k * primes B + r)
     (size : 2 * |r| ≤ k) :
     ∃ g : ℤ, 8*r+1 = g^2 ∧ GcdWitness g ((B : ℤ)-t) ((B : ℤ)+t+1) ∧
       ∃ m : ℕ, (B : ℤ)-t = g * lucas (4*k+2) (m+1) ∧
         (B : ℤ)+t+1 = g * lucas (4*k+2) (m+2) := by
-  let x := (B : ℤ)-t
-  let y := (B : ℤ)+t+1
-  have product : x*y = 2 * primes B := by
-    dsimp [x, y]
-    nlinarith only [partition (B : ℤ), twice_total B, twice_total t, lower]
-  have square : (y-x)^2 = 8 * total t + 1 := by
-    dsimp [y, x]
-    nlinarith only [twice_total t]
-  have eqn : x^2+y^2-(8*r+1) = (4*k+2)*x*y := by
-    calc x^2+y^2-(8*r+1) = (y-x)^2+2*(x*y)-(8*r+1) := by ring
-         _ = (4*k+2)*(x*y) := by rw [square, repr, product]; ring
-         _ = _ := by ring
   have hi := le_abs_self r
   have lo := neg_le_abs r
   have pos := abs_nonneg r
-  exact vieta_orbit (4*k+2) (8*r+1) x y (by omega) (by omega) (by omega)
-    (by dsimp [x]; omega) (by dsimp [x,y]; omega) eqn
+  have scaled : 4 * total t = (4*k) * primes B + (4*r) := by rw [repr]; ring
+  obtain ⟨g, hg, cop, orbit⟩ := quarter_remainder order lower scaled (by omega)
+    (by omega) (by omega)
+  exact ⟨g, by omega, cop, orbit⟩
 
 /-- At least the smaller primitive factor survives removal of any prime power. -/
 theorem primitive_cofactor {u v M p a : ℕ} (order : u ≤ v) (pos : 0 < M)
@@ -128,6 +140,7 @@ theorem primitive_gap {x y k r : ℤ} (hx : 0 < x) (hxy : x ≤ y) (hk : 0 ≤ k
 #print axioms primitive_cofactor
 #print axioms primitive_gap
 #print axioms vieta_orbit
+#print axioms quarter_remainder
 #print axioms signed_remainder
 
 end OMA.S_mo_212985.SmallSignedRemainders

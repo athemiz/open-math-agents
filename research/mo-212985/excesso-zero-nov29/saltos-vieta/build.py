@@ -26,7 +26,7 @@ def main():
     report = proc.stdout.decode("utf8", "replace")
     print(report)
     proc.check_returncode()
-    for name in ("vieta_orbit", "signed_remainder", "primitive_cofactor", "primitive_gap"):
+    for name in ("vieta_orbit", "quarter_remainder", "signed_remainder", "primitive_cofactor", "primitive_gap"):
         match = re.search(rf"\.{name}' depends on axioms:\s*\[([^\]]+)\]", report)
         if not match or {s.strip() for s in match.group(1).split(",")} != {"propext", "Classical.choice", "Quot.sound"}:
             raise ValueError(f"Unexpected axioms for {name}")
