@@ -1,0 +1,9 @@
+'OMA.S_mo_212985.SharedTerminalRoot.same_root_at_triangular_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.SharedTerminalRoot.prefix_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.SharedTerminalRoot.preceding_discriminants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.SharedTerminalRoot.separate_integral_solutions' depends on axioms: [propext]
+'OMA.S_mo_212985.SharedTerminalRoot.equal_steps_mod_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.SharedTerminalRoot.no_shared_integral_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean work/SharedTerminalRoot.lean elapsed 00:00:57.8761516 exit 0

@@ -1,0 +1,6 @@
+'OMA.S_mo_212985.SharedTerminalRoot.same_root_at_triangular_target' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.SharedTerminalRoot.equal_steps_mod_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.SharedTerminalRoot.no_shared_integral_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean work/SharedTerminalRootCheck.lean elapsed 00:00:48.0001281 exit 0

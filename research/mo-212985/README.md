@@ -398,3 +398,7 @@ No two distinct triangular prime prefixes can be obtained from each other by mul
 ## Exact prime patterns at all three cutoffs
 
 A genuine later prime prefix has the same primality pattern as 28 out to radius three at all three cutoffs, including both excess residues modulo three. At radius four the triangular cutoff alone identifies the known value. For almost every sufficiently large prime center, even three much longer complete patterns and two matching residue tests can coexist with many distinct exact excesses. Other patterns could still contain isolated coincidences. [Proof and kernel-checked example](PrimePatternsAtCanonicalCutoffs.md).
+
+## One root for both terminal steps
+
+At the true prime prefix through 401 and its canonical nonprime cutoff 188, both terminal norm equations have integral solutions. No two solutions share their first coordinate, as the two forced square residues modulo nine differ. Lean checks the witness, the general modular condition and the necessary common root for any triangular target. A separate verifier checks the norm obstructions for the 13 recorded exact prime and nonprime overlaps. [Proof and certificates](SharedTerminalNorms.md).
