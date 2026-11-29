@@ -362,3 +362,7 @@ A Lean certificate excludes triangular prime sums throughout twelve separate win
 ## Simultaneous gaps on the triangular index and the empty-prefix convention
 
 A prescribed polynomial window of triangular indices contains a run across multiple prime-prefix steps with a growing lower bound on the distance to any prime sum. Combined with the lower-block theorem, the same triangles stay away from both prefix sums. The four-block arithmetic is verified in Lean. Direct prime-sum brackets also exclude both sequences on 903,014 consecutive triangular indices near the lower 10^15 anchor. [Proof and finite checks](GapsInBothPrefixSums.md). A separate Lean result relates the displayed MathOverflow formula to the zero-inclusive OEIS convention. [Empty-prefix equivalence](OeisEmptyPrefix.md).
+
+## Two-sided omission bounds at the two largest decimal anchors
+
+Definitive individual primality checks supply a lower bound on the rank moment after 10^25. A separate odd-offset sieve using 60,454,705 sieving primes supplies an upper bound after 10^26. Combined with exact integer-root tests, the elementary routes certify separate windows of 1,814,819,276 and 3,052,319,093 nonprime ranks. [Bounds, witnesses and reproduction](TwoSidedDecimalMoments.md).

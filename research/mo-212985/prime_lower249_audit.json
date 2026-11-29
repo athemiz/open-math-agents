@@ -1,0 +1,23 @@
+{
+  "triangular_index": 9911985872492897605217151,
+  "moment_zero_value": 49123731968249394291376513184698007753027006760300,
+  "even_only_upper_value": 49123731968249394291376513184699521041758132875453,
+  "uncompressed_offsets_sha256": "9cfc745edab200fc9ea03ed8d5e413be48af6e3fe1cc8e33ecf14c4c70cd2b4e",
+  "strict_margin": 182685640880317,
+  "stronger_moment": 1897071004671121,
+  "first_crossing_simple": {
+    "proven_primes": 1001711,
+    "last_offset": 57728943,
+    "moment": 1713768869429677
+  },
+  "first_crossing_strong": {
+    "proven_primes": 1001413,
+    "last_offset": 57711979,
+    "moment": 1713769052322610
+  },
+  "independent_primality_replay": {
+    "method": "PARI/GP isprime(x,1)",
+    "count": 2048,
+    "elapsed_s": 0.665
+  }
+}

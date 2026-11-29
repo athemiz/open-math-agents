@@ -1,0 +1,163 @@
+{
+  "anchor": 10000000000000000000000000,
+  "rank": 1739706142,
+  "required_moment": 1713768728126676,
+  "span_ceiling": 64000000,
+  "block_width": 4000000,
+  "workers": 2,
+  "primality": "PARI/GP isprime(x,0)",
+  "gp_binary_sha256": "1dd6a5a72fb8ecbbabe112281236fb1e19264501040e500109469b6cc07efccd",
+  "proven_primes": 1110527,
+  "offset_sum": 35536273749841,
+  "moment": 1896454369006993,
+  "strictly_exceeds_target": true,
+  "offsets_file": "prime_lower249_certificate.txt.gz",
+  "offsets_sha256": "08604bfac922fbf7eb1193a3ed2ed7527b056b639174c7fd62b870f861700665",
+  "elapsed_s": 232.707,
+  "blocks": [
+    {
+      "start_exclusive": 0,
+      "end_inclusive": 4000000,
+      "forprime_candidates": 69526,
+      "proven_primes": 69526,
+      "offset_sum": 138974569024,
+      "moment": 120815834659668,
+      "gp_ms": 32597
+    },
+    {
+      "start_exclusive": 4000000,
+      "end_inclusive": 8000000,
+      "forprime_candidates": 69409,
+      "proven_primes": 69409,
+      "offset_sum": 416308934407,
+      "moment": 120334954675671,
+      "gp_ms": 32704
+    },
+    {
+      "start_exclusive": 8000000,
+      "end_inclusive": 12000000,
+      "forprime_candidates": 69351,
+      "proven_primes": 69351,
+      "offset_sum": 693803828565,
+      "moment": 119956556825277,
+      "gp_ms": 31668
+    },
+    {
+      "start_exclusive": 12000000,
+      "end_inclusive": 16000000,
+      "forprime_candidates": 69278,
+      "proven_primes": 69278,
+      "offset_sum": 970127429330,
+      "moment": 119553234676146,
+      "gp_ms": 31699
+    },
+    {
+      "start_exclusive": 16000000,
+      "end_inclusive": 20000000,
+      "forprime_candidates": 69486,
+      "proven_primes": 69486,
+      "offset_sum": 1250403790442,
+      "moment": 119634817192570,
+      "gp_ms": 29363
+    },
+    {
+      "start_exclusive": 20000000,
+      "end_inclusive": 24000000,
+      "forprime_candidates": 69426,
+      "proven_primes": 69426,
+      "offset_sum": 1527121431910,
+      "moment": 119253717182582,
+      "gp_ms": 29402
+    },
+    {
+      "start_exclusive": 24000000,
+      "end_inclusive": 28000000,
+      "forprime_candidates": 69219,
+      "proven_primes": 69219,
+      "offset_sum": 1799928459789,
+      "moment": 118620790983309,
+      "gp_ms": 28300
+    },
+    {
+      "start_exclusive": 28000000,
+      "end_inclusive": 32000000,
+      "forprime_candidates": 69326,
+      "proven_primes": 69326,
+      "offset_sum": 2079148897382,
+      "moment": 118527719102910,
+      "gp_ms": 28551
+    },
+    {
+      "start_exclusive": 32000000,
+      "end_inclusive": 36000000,
+      "forprime_candidates": 69269,
+      "proven_primes": 69269,
+      "offset_sum": 2355022260665,
+      "moment": 118152682489533,
+      "gp_ms": 26309
+    },
+    {
+      "start_exclusive": 36000000,
+      "end_inclusive": 40000000,
+      "forprime_candidates": 69706,
+      "proven_primes": 69706,
+      "offset_sum": 2648855255794,
+      "moment": 118619101078458,
+      "gp_ms": 26428
+    },
+    {
+      "start_exclusive": 40000000,
+      "end_inclusive": 44000000,
+      "forprime_candidates": 69577,
+      "proven_primes": 69577,
+      "offset_sum": 2922168494957,
+      "moment": 118121365746977,
+      "gp_ms": 26603
+    },
+    {
+      "start_exclusive": 44000000,
+      "end_inclusive": 48000000,
+      "forprime_candidates": 69570,
+      "proven_primes": 69570,
+      "offset_sum": 3200441942770,
+      "moment": 117830914356170,
+      "gp_ms": 26574
+    },
+    {
+      "start_exclusive": 48000000,
+      "end_inclusive": 52000000,
+      "forprime_candidates": 69118,
+      "proven_primes": 69118,
+      "offset_sum": 3455568929034,
+      "moment": 116789440193722,
+      "gp_ms": 26033
+    },
+    {
+      "start_exclusive": 52000000,
+      "end_inclusive": 56000000,
+      "forprime_candidates": 69368,
+      "proven_primes": 69368,
+      "offset_sum": 3745454007432,
+      "moment": 116934481650824,
+      "gp_ms": 26284
+    },
+    {
+      "start_exclusive": 56000000,
+      "end_inclusive": 60000000,
+      "forprime_candidates": 69571,
+      "proven_primes": 69571,
+      "offset_sum": 4035091549277,
+      "moment": 116998004455805,
+      "gp_ms": 26284
+    },
+    {
+      "start_exclusive": 60000000,
+      "end_inclusive": 64000000,
+      "forprime_candidates": 69327,
+      "proven_primes": 69327,
+      "offset_sum": 4297853969063,
+      "moment": 116310753737371,
+      "gp_ms": 26076
+    }
+  ]
+}

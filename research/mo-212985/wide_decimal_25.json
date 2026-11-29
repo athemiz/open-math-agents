@@ -1,0 +1,10 @@
+{
+  "base": "10000000000000000000000000",
+  "last_certified_composite_offset": 1860627200,
+  "prime_limit": 30000000,
+  "small_prime_count": 1857859,
+  "surviving_offset_sum": 56402743533929052,
+  "surviving_offsets": 60627200,
+  "target_rank": 1800000000,
+  "upper_omission_pair_moment": 54564045186304548
+}
