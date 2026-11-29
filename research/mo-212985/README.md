@@ -274,3 +274,7 @@ Two sufficiently large coincidences with a repeated or decreasing intervening pr
 ## The prime mean and large divisors at one prospective coincidence
 
 The interval mean exceeds the upper median by rank and lies below the midpoint of the two endpoint primes. At most one endpoint prime divides the product of the interval sum and its total midpoint deficit. If distinct primes in the block divide these two integers, the reduced denominator of the mean determines exactly which divisors of the prime count yield a representation of a multiple of the endpoint sum. [Effective bounds and reflections](MediaNoIntervaloPrimo.md) · [Rigidity theorem and controls](RigidezDaRepresentacaoDaMedia.md).
+
+## Short and long spans between triangular nonprime sums
+
+A finite Lean determinant test forces collinearity at short spans. For sufficiently long spans in a dyadic interval all intermediate real triangular indices lie above the chord, even one step from an endpoint. All 1,330 triples of the 21 recorded integral cutoffs have negative determinant. [Theorems, proof, and checks](ShortSpansForTriangularNonprimePrefixes.md).

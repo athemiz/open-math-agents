@@ -1,0 +1,19 @@
+{
+  "points": 21,
+  "triples": 1330,
+  "triples_with_first_cut_at_least_4": 1140,
+  "determinant_signs": {
+    "-1": 1330,
+    "0": 0,
+    "1": 0
+  },
+  "smallest_nonzero_ratio": {
+    "abs_h_over_d": 10,
+    "B0": 1,
+    "B1": 9,
+    "B2": 34,
+    "h": -20,
+    "d": 2
+  },
+  "outer_pairs_with_first_cut_at_least_4_satisfying_finite_collinearity_test": 0
+}
