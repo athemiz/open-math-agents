@@ -1,0 +1,11 @@
+{
+ "limit": 10000000,
+ "pairs": 4940,
+ "examined": 1247,
+ "separate_intervals": {
+  "screened": 0,
+  "lower_scale_too_large": 0,
+  "upper_scale_too_large": 0
+ },
+ "survivors": []
+}

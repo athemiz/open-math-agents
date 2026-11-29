@@ -1,0 +1,142 @@
+[
+  {
+    "ratio": "91/15",
+    "windows": {
+      "p_window": [
+        16000011424207726,
+        16001980296742760
+      ],
+      "t_window": [
+        2637364520473801,
+        2637689059902652
+      ],
+      "b_window": [
+        2675850327839971,
+        2676180004303160
+      ]
+    },
+    "scan": {
+      "start_exclusive": 2675850327839970,
+      "end_inclusive": 2676180004303160,
+      "width": 2048,
+      "workers": 3,
+      "primes_in_interval": 9280619646,
+      "nonprime_sum_at_end": "3478702492287051732742744372823",
+      "rejected_blocks": 160974814,
+      "inspected_blocks": 23,
+      "hits": []
+    }
+  },
+  {
+    "ratio": "79/13",
+    "windows": {
+      "p_window": [
+        18121853158680096,
+        18124083133273368
+      ],
+      "t_window": [
+        2982077102061282,
+        2982444059905743
+      ],
+      "b_window": [
+        3025437715368139,
+        3025810444657017
+      ]
+    },
+    "scan": {
+      "start_exclusive": 3025437715368138,
+      "end_inclusive": 3025810444657017,
+      "width": 2048,
+      "workers": 3,
+      "primes_in_interval": 10456407175,
+      "nonprime_sum_at_end": "4447487156026744793840272541034",
+      "rejected_blocks": 181996707,
+      "inspected_blocks": 18,
+      "hits": []
+    }
+  },
+  {
+    "ratio": "67/11",
+    "windows": {
+      "p_window": [
+        21483335249324208,
+        21485538243324586
+      ],
+      "t_window": [
+        3527114742426363,
+        3527476428008513
+      ],
+      "b_window": [
+        3578151367548323,
+        3578518744586288
+      ]
+    },
+    "scan": {
+      "start_exclusive": 3578151367548322,
+      "end_inclusive": 3578518744586288,
+      "width": 2048,
+      "workers": 3,
+      "primes_in_interval": 10258056278,
+      "nonprime_sum_at_end": "6221546036451556110640712625354",
+      "rejected_blocks": 179383295,
+      "inspected_blocks": 25,
+      "hits": []
+    }
+  },
+  {
+    "ratio": "55/9",
+    "windows": {
+      "p_window": [
+        27487509981169745,
+        27490328669184016
+      ],
+      "t_window": [
+        4497956178736867,
+        4498417418593747
+      ],
+      "b_window": [
+        4562586000549253,
+        4563054406656993
+      ]
+    },
+    "scan": {
+      "start_exclusive": 4562586000549252,
+      "end_inclusive": 4563054406656993,
+      "width": 2048,
+      "workers": 3,
+      "primes_in_interval": 12990827595,
+      "nonprime_sum_at_end": "10117881254831961510463538461748",
+      "rejected_blocks": 228713903,
+      "inspected_blocks": 19,
+      "hits": []
+    }
+  },
+  {
+    "ratio": "43/7",
+    "windows": {
+      "p_window": [
+        40556053764111010,
+        40559380764353475
+      ],
+      "t_window": [
+        6602148287180862,
+        6602689891871495
+      ],
+      "b_window": [
+        6695978062254107,
+        6696528009386235
+      ]
+    },
+    "scan": {
+      "start_exclusive": 6695978062254106,
+      "end_inclusive": 6696528009386235,
+      "width": 2048,
+      "workers": 3,
+      "primes_in_interval": 15091834317,
+      "nonprime_sum_at_end": "21797759720660724314460984022165",
+      "rejected_blocks": 268528857,
+      "inspected_blocks": 18,
+      "hits": []
+    }
+  }
+]

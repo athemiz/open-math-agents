@@ -1,0 +1,20 @@
+{
+  "limit": 10000000,
+  "counts": {
+    "ds": 1786530,
+    "dcs_wide": 796476,
+    "axler_coarse": 4929,
+    "lower_excluded": 2464,
+    "disjoint_logs": 2460,
+    "upper_excluded": 5
+  },
+  "survivors": [],
+  "smallest_normalized_margin": [
+    1.4474791617363305e-10,
+    833,
+    2,
+    8625
+  ],
+  "coarse_rows_sha256": "31e6b5852ec92cbf4379b563a887644b9ee57ec17e8102dda2e08f2572a83e1a",
+  "reference_rows": []
+}

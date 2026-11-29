@@ -1,0 +1,949 @@
+{
+  "finite_fields": {
+    "translated_sign_pair_checks": 119548,
+    "quartics_with_repeated_root": 3124,
+    "square_intersection_counts": 1591
+  },
+  "genuine_probes": [
+    {
+      "B": 9,
+      "t": 7,
+      "p": 11,
+      "probes": [
+        {
+          "prime": 7,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "137",
+              "observed_discriminant": "137",
+              "product_square": true,
+              "witness": null
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "273",
+              "observed_discriminant": "273",
+              "product_square": true,
+              "witness": null
+            }
+          ]
+        },
+        {
+          "prime": 13,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "329",
+              "observed_discriminant": "329",
+              "product_square": true,
+              "witness": null
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "465",
+              "observed_discriminant": "465",
+              "product_square": true,
+              "witness": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 34,
+      "t": 29,
+      "p": 59,
+      "probes": [
+        {
+          "prime": 53,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "3009",
+              "observed_discriminant": "3049",
+              "product_square": false,
+              "witness": 7
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "4289",
+              "observed_discriminant": "4329",
+              "product_square": false,
+              "witness": 19
+            }
+          ]
+        },
+        {
+          "prime": 61,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "3969",
+              "observed_discriminant": "4009",
+              "product_square": false,
+              "witness": 13
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "5249",
+              "observed_discriminant": "5289",
+              "product_square": false,
+              "witness": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 160,
+      "t": 143,
+      "p": 347,
+      "probes": [
+        {
+          "prime": 337,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "79593",
+              "observed_discriminant": "81529",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "100265",
+              "observed_discriminant": "102201",
+              "product_square": false,
+              "witness": 13
+            }
+          ]
+        },
+        {
+          "prime": 349,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "85161",
+              "observed_discriminant": "87097",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "105833",
+              "observed_discriminant": "107769",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 989,
+      "t": 911,
+      "p": 2467,
+      "probes": [
+        {
+          "prime": 2459,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "3303593",
+              "observed_discriminant": "3307161",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "3896705",
+              "observed_discriminant": "3900273",
+              "product_square": false,
+              "witness": 7
+            }
+          ]
+        },
+        {
+          "prime": 2473,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "3343113",
+              "observed_discriminant": "3346681",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "3936225",
+              "observed_discriminant": "3939793",
+              "product_square": false,
+              "witness": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 1575,
+      "t": 1457,
+      "p": 4091,
+      "probes": [
+        {
+          "prime": 4079,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "8464497",
+              "observed_discriminant": "8495257",
+              "product_square": false,
+              "witness": 7
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "9896073",
+              "observed_discriminant": "9926833",
+              "product_square": false,
+              "witness": 17
+            }
+          ]
+        },
+        {
+          "prime": 4093,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "8529969",
+              "observed_discriminant": "8560729",
+              "product_square": false,
+              "witness": 11
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "9961545",
+              "observed_discriminant": "9992305",
+              "product_square": false,
+              "witness": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 2923,
+      "t": 2721,
+      "p": 7937,
+      "probes": [
+        {
+          "prime": 7933,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "29562753",
+              "observed_discriminant": "29590185",
+              "product_square": false,
+              "witness": 7
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "34123913",
+              "observed_discriminant": "34151345",
+              "product_square": false,
+              "witness": 7
+            }
+          ]
+        },
+        {
+          "prime": 7949,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "29689841",
+              "observed_discriminant": "29717273",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "34251001",
+              "observed_discriminant": "34278433",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 30808,
+      "t": 29210,
+      "p": 96731,
+      "probes": [
+        {
+          "prime": 96703,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "3412239393",
+              "observed_discriminant": "3412450689",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "3795880841",
+              "observed_discriminant": "3796092137",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        },
+        {
+          "prime": 96737,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "3413787137",
+              "observed_discriminant": "3413998433",
+              "product_square": false,
+              "witness": 13
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "3797428585",
+              "observed_discriminant": "3797639881",
+              "product_square": false,
+              "witness": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 41653,
+      "t": 39547,
+      "p": 132911,
+      "probes": [
+        {
+          "prime": 132893,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "6254955737",
+              "observed_discriminant": "6255394241",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "6938992961",
+              "observed_discriminant": "6939431465",
+              "product_square": false,
+              "witness": 7
+            }
+          ]
+        },
+        {
+          "prime": 132929,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "6257082457",
+              "observed_discriminant": "6257520961",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "6941119681",
+              "observed_discriminant": "6941558185",
+              "product_square": false,
+              "witness": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 472830,
+      "t": 453621,
+      "p": 1686749,
+      "probes": [
+        {
+          "prime": 1686743,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "823076367057",
+              "observed_discriminant": "823089149713",
+              "product_square": false,
+              "witness": 23
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "894261232929",
+              "observed_discriminant": "894274015585",
+              "product_square": false,
+              "witness": 7
+            }
+          ]
+        },
+        {
+          "prime": 1686779,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "823103355281",
+              "observed_discriminant": "823116137937",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "894288221153",
+              "observed_discriminant": "894301003809",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 1877617,
+      "t": 1808976,
+      "p": 7065041,
+      "probes": [
+        {
+          "prime": 7065031,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "13089527389881",
+              "observed_discriminant": "13089575154273",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "14101733384897",
+              "observed_discriminant": "14101781149289",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        },
+        {
+          "prime": 7065089,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "13089640430921",
+              "observed_discriminant": "13089688195313",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "14101846425937",
+              "observed_discriminant": "14101894190329",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 2432340,
+      "t": 2345107,
+      "p": 9239887,
+      "probes": [
+        {
+          "prime": 9239873,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "21998042827129",
+              "observed_discriminant": "21998053397721",
+              "product_square": false,
+              "witness": 7
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "23665047312665",
+              "observed_discriminant": "23665057883257",
+              "product_square": false,
+              "witness": 3
+            }
+          ]
+        },
+        {
+          "prime": 9239933,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "21998190665689",
+              "observed_discriminant": "21998201236281",
+              "product_square": false,
+              "witness": 17
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "23665195151225",
+              "observed_discriminant": "23665205721817",
+              "product_square": false,
+              "witness": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 11504355,
+      "t": 11133026,
+      "p": 46077943,
+      "probes": [
+        {
+          "prime": 46077931,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "495776747575265",
+              "observed_discriminant": "495776749042761",
+              "product_square": false,
+              "witness": 17
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "529400413257977",
+              "observed_discriminant": "529400414725473",
+              "product_square": false,
+              "witness": 11
+            }
+          ]
+        },
+        {
+          "prime": 46077961,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "495777484822497",
+              "observed_discriminant": "495777486289993",
+              "product_square": false,
+              "witness": 11
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "529401150505209",
+              "observed_discriminant": "529401151972705",
+              "product_square": false,
+              "witness": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 41577291,
+      "t": 40338012,
+      "p": 173297087,
+      "probes": [
+        {
+          "prime": 173297077,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "6508619623423929",
+              "observed_discriminant": "6508620433962049",
+              "product_square": false,
+              "witness": 29
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "6914683287527193",
+              "observed_discriminant": "6914684098065313",
+              "product_square": false,
+              "witness": 11
+            }
+          ]
+        },
+        {
+          "prime": 173297107,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "6508622396177481",
+              "observed_discriminant": "6508623206715601",
+              "product_square": false,
+              "witness": 11
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "6914686060280745",
+              "observed_discriminant": "6914686870818865",
+              "product_square": false,
+              "witness": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 58350828,
+      "t": 56646153,
+      "p": 245648639,
+      "probes": [
+        {
+          "prime": 245648617,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "12835144860193137",
+              "observed_discriminant": "12835145996109481",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "13619274781356537",
+              "observed_discriminant": "13619275917272881",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        },
+        {
+          "prime": 245648659,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "12835148790571521",
+              "observed_discriminant": "12835149926487865",
+              "product_square": false,
+              "witness": 11
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "13619278711734921",
+              "observed_discriminant": "13619279847651265",
+              "product_square": false,
+              "witness": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 87388600,
+      "t": 84894510,
+      "p": 372208231,
+      "probes": [
+        {
+          "prime": 372208229,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "28828308674472593",
+              "observed_discriminant": "28828310430716961",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "30547067011728553",
+              "observed_discriminant": "30547068767972921",
+              "product_square": false,
+              "witness": 3
+            }
+          ]
+        },
+        {
+          "prime": 372208247,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "28828314629804417",
+              "observed_discriminant": "28828316386048785",
+              "product_square": false,
+              "witness": 11
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "30547072967060377",
+              "observed_discriminant": "30547074723304745",
+              "product_square": false,
+              "witness": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 304770375,
+      "t": 296651209,
+      "p": 1343338849,
+      "probes": [
+        {
+          "prime": 1343338847,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "352007749644540769",
+              "observed_discriminant": "352007759881766857",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "371539916382933209",
+              "observed_discriminant": "371539926620159297",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        },
+        {
+          "prime": 1343338879,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "352007771137962593",
+              "observed_discriminant": "352007781375188681",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "371539937876355033",
+              "observed_discriminant": "371539948113581121",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 419791181,
+      "t": 408795555,
+      "p": 1865955979,
+      "probes": [
+        {
+          "prime": 1865955947,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "668455209858566489",
+              "observed_discriminant": "668455212123332369",
+              "product_square": false,
+              "witness": 29
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "704898529333015937",
+              "observed_discriminant": "704898531597781817",
+              "product_square": false,
+              "witness": 7
+            }
+          ]
+        },
+        {
+          "prime": 1865955997,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "668455239713862297",
+              "observed_discriminant": "668455241978628177",
+              "product_square": false,
+              "witness": 7
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "704898559188311745",
+              "observed_discriminant": "704898561453077625",
+              "product_square": false,
+              "witness": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 663430730,
+      "t": 646460121,
+      "p": 2983842709,
+      "probes": [
+        {
+          "prime": 2983842671,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "1671642730888437377",
+              "observed_discriminant": "1671642738801743497",
+              "product_square": false,
+              "witness": 3
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "1760561312816312849",
+              "observed_discriminant": "1760561320729618969",
+              "product_square": false,
+              "witness": 3
+            }
+          ]
+        },
+        {
+          "prime": 2983842733,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "1671642778629920913",
+              "observed_discriminant": "1671642786543227033",
+              "product_square": false,
+              "witness": 7
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "1760561360557796385",
+              "observed_discriminant": "1760561368471102505",
+              "product_square": false,
+              "witness": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 17009850813,
+      "t": 16636712240,
+      "p": 82559408543,
+      "probes": [
+        {
+          "prime": 82559408509,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "1107120776032334851017",
+              "observed_discriminant": "1107120776279523706409",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "1157340098129631178785",
+              "observed_discriminant": "1157340098376820034177",
+              "product_square": false,
+              "witness": 13
+            }
+          ]
+        },
+        {
+          "prime": 82559408641,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "1107120777353285388489",
+              "observed_discriminant": "1107120777600474243881",
+              "product_square": false,
+              "witness": 7
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "1157340099450581716257",
+              "observed_discriminant": "1157340099697770571649",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "B": 19124668901030,
+      "t": 18804014192964,
+      "p": 106016100865679,
+      "probes": [
+        {
+          "prime": 106016100865673,
+          "lag": -1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "1414363799075993296158267609",
+              "observed_discriminant": "1414363799076303432005167417",
+              "product_square": false,
+              "witness": 5
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "1463011842295324481608922289",
+              "observed_discriminant": "1463011842295634617455822097",
+              "product_square": false,
+              "witness": 5
+            }
+          ]
+        },
+        {
+          "prime": 106016100865687,
+          "lag": 1,
+          "tests": [
+            {
+              "coordinate": 0,
+              "predicted_discriminant": "1414363799077689553772118537",
+              "observed_discriminant": "1414363799077999689619018345",
+              "product_square": false,
+              "witness": 17
+            },
+            {
+              "coordinate": 1,
+              "predicted_discriminant": "1463011842297020739222773217",
+              "observed_discriminant": "1463011842297330875069673025",
+              "product_square": false,
+              "witness": 17
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

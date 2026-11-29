@@ -1,0 +1,111 @@
+[
+  {
+    "d": 1557,
+    "h": 9,
+    "s": 10549,
+    "mass": 13607144,
+    "status": "disjoint_logs",
+    "logarithmic_margin": 1.98310113854e-06
+  },
+  {
+    "d": 1927,
+    "h": 9,
+    "s": 14457,
+    "mass": 25661440,
+    "status": "disjoint_logs",
+    "logarithmic_margin": 6.83676700085e-06
+  },
+  {
+    "d": 2001,
+    "h": 10,
+    "s": 14533,
+    "mass": 25900511,
+    "status": "disjoint_logs",
+    "logarithmic_margin": 4.3180692396e-06
+  },
+  {
+    "d": 2353,
+    "h": 11,
+    "s": 17645,
+    "mass": 38226177,
+    "status": "disjoint_logs",
+    "logarithmic_margin": 2.27597761285e-06
+  },
+  {
+    "d": 2391,
+    "h": 16,
+    "s": 15111,
+    "mass": 27828180,
+    "status": "disjoint_logs",
+    "logarithmic_margin": 4.06285692765e-06
+  },
+  {
+    "d": 2447,
+    "h": 17,
+    "s": 15193,
+    "mass": 28104930,
+    "status": "disjoint_logs",
+    "logarithmic_margin": 2.41667877231e-06
+  },
+  {
+    "d": 2491,
+    "h": 19,
+    "s": 14799,
+    "mass": 26600665,
+    "status": "disjoint_logs",
+    "logarithmic_margin": 8.19969006e-09
+  },
+  {
+    "d": 2573,
+    "h": 21,
+    "s": 14807,
+    "mass": 26578365,
+    "status": "survivor",
+    "log_B_interval": [
+      31.891197142030922,
+      31.89122603651495
+    ],
+    "log_p_interval": [
+      33.62505741453727,
+      33.625070236041246
+    ]
+  },
+  {
+    "d": 2777,
+    "h": 15,
+    "s": 19433,
+    "mass": 46241220,
+    "status": "disjoint_logs",
+    "logarithmic_margin": 3.08452077675e-06
+  },
+  {
+    "d": 2933,
+    "h": 23,
+    "s": 17199,
+    "mass": 35900389,
+    "status": "survivor",
+    "log_B_interval": [
+      33.1402814279225,
+      33.140297524342905
+    ],
+    "log_p_interval": [
+      34.893538042855965,
+      34.89354510598631
+    ]
+  },
+  {
+    "d": 3135,
+    "h": 25,
+    "s": 18239,
+    "mass": 40354112,
+    "status": "survivor",
+    "log_B_interval": [
+      32.610012134578376,
+      32.610032773072454
+    ],
+    "log_p_interval": [
+      34.35513991558549,
+      34.35514901429576
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+ "limit": 50000000,
+ "pairs": 25800,
+ "examined": 6158,
+ "separate_intervals": {
+  "screened": 28,
+  "lower_scale_too_large": 14,
+  "upper_scale_too_large": 10
+ },
+ "survivors": [
+  {
+   "d": 2491,
+   "h": 19,
+   "s": 14799,
+   "mass": 26600665
+  },
+  {
+   "d": 2573,
+   "h": 21,
+   "s": 14807,
+   "mass": 26578365
+  },
+  {
+   "d": 2933,
+   "h": 23,
+   "s": 17199,
+   "mass": 35900389
+  },
+  {
+   "d": 3135,
+   "h": 25,
+   "s": 18239,
+   "mass": 40354112
+  }
+ ]
+}
