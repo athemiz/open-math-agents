@@ -550,3 +550,7 @@ The research argument gives N(X) = O(X^(51/86) (log X)^C) under the Riemann hypo
 ## An intrinsic square divisor of the actual sums and a formal catalog test
 
 At any triangular nonprime prefix, the gcd of the lower prime sum with the squared center of either endpoint equals the square of the gcd of the gap factors. A nonsquare gcd rules out a triple, including at two of the thirteen observed two-way coincidences. Any odd divisor of the target discriminant larger than the upper prime decides exact equality at that crossing. Lean verifies both statements and proves that 28 is the only triangular member of the thirteen-value list. A separate analysis gives all index classes when the lower sum is an odd prime power. [Gcd, crossing and reproducible counts](conjectura-nov29/potencia-no-modulo/IntrinsicDivisor.md) · [Odd prime powers](conjectura-nov29/potencia-no-modulo/RaizesNaPotencia.md) · [Kernel-checked catalog theorem](conjectura-nov29/intersecoes-distantes/CatalogSquares.lean).
+
+## Continuous uniqueness through 1,068,851,086,532,698,091,274,682,175
+
+The rank and prime-gap searches both found zero triangular nonprime sums in the next trillion cutoff positions, covering 968,224,223,588 nonprimes. A separately rebuilt pair of scanners reproduced the result with different segment boundaries. Prime-sum and prime-count cross-checks at both ends give the new inclusive common-value bound and imply j/i > 5.53179642 for a prospective second triple. [Endpoint values, certificate and reproduction](conjectura-nov29/fronte-47/README.md).
