@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only value at most 103,572,246,995,362** shared by the three prefix sums. The bound includes the final value. The witness is the sum of the integers through 7, the positive nonprimes through 9, and the primes through 11. Two independent finite computations extend uniqueness through **627,115,245,372,838,337,261,172,863**. Unrestricted uniqueness remains open. [Extended finite search](UpperPrimeSearchContinuation.md) and [Lean certificate](HundredTrillion.md). [Problem statement](https://lefttosolve.com/p/mo-212985)
+Lean proves that **28 is the only common value through 1,604,393,353,172,780**. The three sums giving 28 end at 7 among positive integers, 9 among positive nonprimes and 11 among primes. The continuous computational search reaches **630,386,234,177,496,617,696,922,238**. Both bounds are inclusive. Unrestricted uniqueness remains open. [Latest Lean proof](UpperJumpAndSecondLowerInterval.md) · [Continuous search](ContinuousCoverage36100.md) · [All-height divisibility results](legendre235_rank_note.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -310,3 +310,7 @@ Across 86,513,362,944 additional integer positions, both the block search and th
 ## The penultimate prime cannot divide a triple overlap
 
 Among triangular nonprime prefixes, the penultimate lower prime divides the value only at 435, which lies strictly between consecutive prime sums. No second triple can have a divisor of the common value or the lower prime sum among the last sixteen lower primes. Large divisors farther down the interval have explicit classifications. A Lean-checked descent for x²−8h²=1 excludes a strip of divisors of the true lower difference when the triangular index is odd. [Proofs, effective estimates and finite checks](legendre235_rank_note.md) · [Independent prime-sum computation by weighted Legendre recurrence](legendre235_note.md).
+
+## A certified prime jump extends official uniqueness through 1,604,393,353,172,780
+
+A kernel computation of actual prime sums at consecutive integer cutoffs excludes the triangular nonprime value 813,577,626,225,078. Another eight lower certificates eliminate 15,827,187 nonprime prefixes up to the next pair. The exact singleton theorem now reaches 1,604,393,353,172,780, inclusive. [Proof and reproduction](UpperJumpAndSecondLowerInterval.md).

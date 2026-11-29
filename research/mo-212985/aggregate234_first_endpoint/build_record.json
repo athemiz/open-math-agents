@@ -1,0 +1,242 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "plan": "manifest.json",
+  "parallel_workers": 2,
+  "lean_threads_per_worker": 1,
+  "dependencies": [
+    {
+      "path": "../SomaDaMascaraPrima.lean",
+      "sha256": "27e02c311a45a4d98437efb7a922c1736e324820d60819370b5cac45b31d1f66"
+    },
+    {
+      "path": "../TabelaParaSomasAgregadas.lean",
+      "sha256": "cbe109c1c0b7b725941de01384971e09c28d4ea5b103e7699f03ffa165b1a3f9"
+    },
+    {
+      "path": "../SomaDaMascaraPrima.olean",
+      "sha256": "57671a6a87f224464b0ea73cec549b4d2aa9709d339e01cc918387512bb7b885"
+    },
+    {
+      "path": "../TabelaParaSomasAgregadas.olean",
+      "sha256": "c4422eb4b313b6687269a34dcb05d4616716a1552337b07427c12e59fe825f4f"
+    }
+  ],
+  "parts": [
+    {
+      "module": "Aggregate234FirstPart001",
+      "seconds": 118.667,
+      "exit_code": 0
+    },
+    {
+      "module": "Aggregate234FirstPart002",
+      "seconds": 121.018,
+      "exit_code": 0
+    },
+    {
+      "module": "Aggregate234FirstPart003",
+      "seconds": 134.35,
+      "exit_code": 0
+    },
+    {
+      "module": "Aggregate234FirstPart004",
+      "seconds": 133.901,
+      "exit_code": 0
+    },
+    {
+      "module": "Aggregate234FirstPart005",
+      "seconds": 133.642,
+      "exit_code": 0
+    },
+    {
+      "module": "Aggregate234FirstPart006",
+      "seconds": 136.314,
+      "exit_code": 0
+    },
+    {
+      "module": "Aggregate234FirstPart007",
+      "seconds": 136.04,
+      "exit_code": 0
+    },
+    {
+      "module": "Aggregate234FirstPart008",
+      "seconds": 135.37,
+      "exit_code": 0
+    }
+  ],
+  "linked_module": "Aggregate234FirstEndpoint",
+  "bracket_module": "Aggregate234FirstBracket",
+  "bracket_seconds": 45.986,
+  "certified_prime": 173297087,
+  "certified_prime_prefixes": {
+    "173297086": 813577554245256,
+    "173297087": 813577727542343
+  },
+  "axiom_checks": [
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.Aggregate234FirstPart001.endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.Aggregate234FirstPart002.endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.Aggregate234FirstPart003.endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.Aggregate234FirstPart004.endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.Aggregate234FirstPart005.endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.Aggregate234FirstPart006.endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.Aggregate234FirstPart007.endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.Aggregate234FirstPart008.endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.aggregate_first_endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.aggregate_first_terminal_prime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.aggregate_first_bracket",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.AggregateRows.rows_ok",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.aggregate_segment",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OMA.S_mo_212985.BitSieve.Certified.SixtySevenMillion.checked_endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "manifest.json",
+      "sha256": "9066d82a76856c2c4dd570e13d58c35585a869db9e0af8860886f747c898088f"
+    },
+    {
+      "path": "Aggregate234FirstEndpoint.lean",
+      "sha256": "8d045efb9058f6fc337375f0890d7614937914b8566d638d224381c9ecf22a9f"
+    },
+    {
+      "path": "Aggregate234FirstEndpoint.olean",
+      "sha256": "b26aaefdd58303c01f794e6770058eafcf3c12130a270237359b2c9922cd4d03"
+    },
+    {
+      "path": "Aggregate234FirstBracket.lean",
+      "sha256": "9b580658df962732529242f4c0876e35a5a83dd696a983359ff058461834d4d9"
+    },
+    {
+      "path": "Aggregate234FirstBracket.olean",
+      "sha256": "0015b491f7983487b6c2bd9d14b3946f3dbaa4621a395c9fba8bcce04df77f9a"
+    },
+    {
+      "path": "Aggregate234FirstPart001.olean",
+      "sha256": "ece53cde71fe7f00de04936e5a95c7271fc3292dc5c1586d7f6494cd33ef1c32"
+    },
+    {
+      "path": "Aggregate234FirstPart002.olean",
+      "sha256": "5acde89aea3447eb7b10ff1b74d996ea2f88080a5026a81fc5f85b0ed6f25273"
+    },
+    {
+      "path": "Aggregate234FirstPart003.olean",
+      "sha256": "9d5644f18a8c3ac1dbcdd559fa9de59e796c373cb801e53352f97763ea8924a9"
+    },
+    {
+      "path": "Aggregate234FirstPart004.olean",
+      "sha256": "c242b07070f27c4e91f1f9f369d845d87e1382ab31167acf432146f26be83ee4"
+    },
+    {
+      "path": "Aggregate234FirstPart005.olean",
+      "sha256": "56294c893d9d4daf9f8cb4dc8ff5409d18a04363e2a5c27ac70ea6d2e55f2b1c"
+    },
+    {
+      "path": "Aggregate234FirstPart006.olean",
+      "sha256": "4b6c6c30ae6142ee49f83b7f0ccbef833c977897b2185fb0211ca076eb105786"
+    },
+    {
+      "path": "Aggregate234FirstPart007.olean",
+      "sha256": "fa40add842b0a68f1f49cb87244f229464cd6dd76fc62150e16088fb1c2dc69f"
+    },
+    {
+      "path": "Aggregate234FirstPart008.olean",
+      "sha256": "394337199c27021386f954984a6fe03b27dd94ee9c3993fd7fe18c1a4fd8de14"
+    }
+  ]
+}

@@ -4,12 +4,10 @@ package main
 
 import (
 	"encoding/json"
+	"flag"
 	"math"
 	"os"
 )
-
-const start = 16515072
-const end = 41577290
 
 type hit struct {
 	Cut   int    `json:"cut"`
@@ -30,6 +28,18 @@ func triangleIndex(value uint64) (uint64, bool) {
 }
 
 func main() {
+	afterFirst := flag.Bool("after-first-hit", false, "check the segment following the triangular value at cutoff 41577291")
+	flag.Parse()
+	start, end := 16515072, 41577290
+	wantStart, wantEnd := uint64(8466553196402), uint64(50757958012908)
+	wantCount := 1461520
+	next := hit{41577291, 40338012, 813577626225078}
+	if *afterFirst {
+		start, end = 41577291, 58350827
+		wantStart, wantEnd = 50757958012908, 98016240145425
+		wantCount = 946349
+		next = hit{58350828, 56646153, 1604393353172781}
+	}
 	composite := make([]bool, end+2)
 	composite[1] = true
 	for p := 2; p*p <= end+1; p++ {
@@ -63,8 +73,8 @@ func main() {
 			endSum, endPi = u, count
 		}
 	}
-	if baseSum != 8466553196402 || endSum != 50757958012908 || endPi-startPi != 1461520 ||
-		len(newHits) != 1 || newHits[0] != (hit{end + 1, 40338012, 813577626225078}) {
+	if baseSum != wantStart || endSum != wantEnd || endPi-startPi != wantCount ||
+		len(newHits) != 1 || newHits[0] != next {
 		panic("boundary or enumeration mismatch")
 	}
 	record := map[string]any{

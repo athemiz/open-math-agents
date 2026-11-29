@@ -1,0 +1,92 @@
+{
+  "start": 41577291,
+  "end": 58350827,
+  "start_prime_sum": 50757958012908,
+  "end_prime_sum": 98016240145425,
+  "start_nonprime_sum": 813577626225078,
+  "end_nonprime_sum": 1604393294821953,
+  "primes": 946349,
+  "factor_candidates": 452315,
+  "parts": [
+    {
+      "module": "FaixaAposEncontroParte1",
+      "start": 41577291,
+      "end": 43674443,
+      "initial": 50757958012908,
+      "prime_sum": 55840637963637,
+      "primes": 119241,
+      "factor_candidates": 57014,
+      "sha256": "438fdbaa731314e4de6a14a9f9199c20033fa23d0c9fd3928573f9e0f29e3ff2"
+    },
+    {
+      "module": "FaixaAposEncontroParte2",
+      "start": 43674443,
+      "end": 45771595,
+      "initial": 55840637963637,
+      "prime_sum": 61175383026323,
+      "primes": 119282,
+      "factor_candidates": 56906,
+      "sha256": "177ffb35114e3ace12fe08013f8c187877bda08077f4dbca3ead30fa38323fbd"
+    },
+    {
+      "module": "FaixaAposEncontroParte3",
+      "start": 45771595,
+      "end": 47868747,
+      "initial": 61175383026323,
+      "prime_sum": 66729268286787,
+      "primes": 118622,
+      "factor_candidates": 56781,
+      "sha256": "5c49fef7f3dea1f0b4d7aeb4146e08907edddb8458ae6894991b119a3aa96eed"
+    },
+    {
+      "module": "FaixaAposEncontroParte4",
+      "start": 47868747,
+      "end": 49965899,
+      "initial": 66729268286787,
+      "prime_sum": 72522632052292,
+      "primes": 118429,
+      "factor_candidates": 56680,
+      "sha256": "3bcb53667c689a0463f44e615feddd0f742d379a21c11d86649b1b0da0217930"
+    },
+    {
+      "module": "FaixaAposEncontroParte5",
+      "start": 49965899,
+      "end": 52063051,
+      "initial": 72522632052292,
+      "prime_sum": 78553075448116,
+      "primes": 118210,
+      "factor_candidates": 56448,
+      "sha256": "8c8894e0d6150d4984acfbaee70c6e62656d2c93e04cc3fed205e0de42c7920f"
+    },
+    {
+      "module": "FaixaAposEncontroParte6",
+      "start": 52063051,
+      "end": 54160203,
+      "initial": 78553075448116,
+      "prime_sum": 84808980813342,
+      "primes": 117788,
+      "factor_candidates": 56281,
+      "sha256": "92fd580c2cb36910d5ac69ae3b077600b5cc1d15cb225fd8aabfd85544e525e1"
+    },
+    {
+      "module": "FaixaAposEncontroParte7",
+      "start": 54160203,
+      "end": 56257355,
+      "initial": 84808980813342,
+      "prime_sum": 91302206454084,
+      "primes": 117610,
+      "factor_candidates": 56207,
+      "sha256": "362595e265d1140af1e32ba41ea22132521371581dc53888f26b0d51e1bb7ae5"
+    },
+    {
+      "module": "FaixaAposEncontroParte8",
+      "start": 56257355,
+      "end": 58350827,
+      "initial": 91302206454084,
+      "prime_sum": 98016240145425,
+      "primes": 117167,
+      "factor_candidates": 55998,
+      "sha256": "9e3ab1b7d91e3e392d17fc92bbfff2c73954a3e3480ea9be6cf6556a527e0a58"
+    }
+  ]
+}

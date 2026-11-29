@@ -1,0 +1,154 @@
+{
+  "bootstrap_module": "CertificadoAteDois26",
+  "required_modules": [
+    "SomaDaMascaraPrima",
+    "TabelaParaSomasAgregadas"
+  ],
+  "start": 67108864,
+  "end": 173297087,
+  "block_width": 262144,
+  "literal_masks": false,
+  "anchors": [
+    {
+      "index": 67108864,
+      "deleglise_rivat": 128615914639624,
+      "lmo": 128615914639624
+    },
+    {
+      "index": 80216064,
+      "deleglise_rivat": 181892681700997,
+      "lmo": 181892681700997
+    },
+    {
+      "index": 93585408,
+      "deleglise_rivat": 245440382558913,
+      "lmo": 245440382558913
+    },
+    {
+      "index": 106954752,
+      "deleglise_rivat": 318209623419544,
+      "lmo": 318209623419544
+    },
+    {
+      "index": 120324096,
+      "deleglise_rivat": 400105817172192,
+      "lmo": 400105817172192
+    },
+    {
+      "index": 133431296,
+      "deleglise_rivat": 489241408330402,
+      "lmo": 489241408330402
+    },
+    {
+      "index": 146800640,
+      "deleglise_rivat": 589110031726861,
+      "lmo": 589110031726861
+    },
+    {
+      "index": 160169984,
+      "deleglise_rivat": 697940928465441,
+      "lmo": 697940928465441
+    },
+    {
+      "index": 173297087,
+      "deleglise_rivat": 813577727542343,
+      "lmo": 813577727542343
+    }
+  ],
+  "independent_parts": [
+    {
+      "module": "Aggregate234FirstPart001",
+      "source": "Aggregate234FirstPart001.lean",
+      "sha256": "73027d6ed1f0e25390d6087efff71f0918880a4e97512eb4ee3fdbf02eb8e387",
+      "size_bytes": 39605,
+      "start": 67108864,
+      "end": 80216064,
+      "initial": 128615914639624,
+      "result": 181892681700997,
+      "blocks": 50
+    },
+    {
+      "module": "Aggregate234FirstPart002",
+      "source": "Aggregate234FirstPart002.lean",
+      "sha256": "106bb388ded7c9bb7fe35ec3acc8f659b1734ab6e3dcb1e7912a1c9014c7d2c9",
+      "size_bytes": 40411,
+      "start": 80216064,
+      "end": 93585408,
+      "initial": 181892681700997,
+      "result": 245440382558913,
+      "blocks": 51
+    },
+    {
+      "module": "Aggregate234FirstPart003",
+      "source": "Aggregate234FirstPart003.lean",
+      "sha256": "d8de2fc87ab109fd5779cbc4311b5c2b698f1f958cd6e600c347ef64beb90aa3",
+      "size_bytes": 40731,
+      "start": 93585408,
+      "end": 106954752,
+      "initial": 245440382558913,
+      "result": 318209623419544,
+      "blocks": 51
+    },
+    {
+      "module": "Aggregate234FirstPart004",
+      "source": "Aggregate234FirstPart004.lean",
+      "sha256": "eef7244d56ffbd74a579b44c75d9a75137e57f785399e3c77e233fa2535603dd",
+      "size_bytes": 41025,
+      "start": 106954752,
+      "end": 120324096,
+      "initial": 318209623419544,
+      "result": 400105817172192,
+      "blocks": 51
+    },
+    {
+      "module": "Aggregate234FirstPart005",
+      "source": "Aggregate234FirstPart005.lean",
+      "sha256": "f77365ea6eff5933b37b4ce1f130e31be9e9505666a732bc883e020ce1aff68c",
+      "size_bytes": 40235,
+      "start": 120324096,
+      "end": 133431296,
+      "initial": 400105817172192,
+      "result": 489241408330402,
+      "blocks": 50
+    },
+    {
+      "module": "Aggregate234FirstPart006",
+      "source": "Aggregate234FirstPart006.lean",
+      "sha256": "54a12ad8c69f218115ff811dcd94e6091a6f65951af05e5a0a835cc622fecedf",
+      "size_bytes": 41025,
+      "start": 133431296,
+      "end": 146800640,
+      "initial": 489241408330402,
+      "result": 589110031726861,
+      "blocks": 51
+    },
+    {
+      "module": "Aggregate234FirstPart007",
+      "source": "Aggregate234FirstPart007.lean",
+      "sha256": "abae3a8ae31d0664487155d84a83681eac84c74e649e937fe54dc1dbbad62993",
+      "size_bytes": 41025,
+      "start": 146800640,
+      "end": 160169984,
+      "initial": 589110031726861,
+      "result": 697940928465441,
+      "blocks": 51
+    },
+    {
+      "module": "Aggregate234FirstPart008",
+      "source": "Aggregate234FirstPart008.lean",
+      "sha256": "3b283eff45c7e3d879103819b718ca34b76d95757a3a154a8350524f56f6dc2e",
+      "size_bytes": 41019,
+      "start": 160169984,
+      "end": 173297087,
+      "initial": 697940928465441,
+      "result": 813577727542343,
+      "blocks": 51
+    }
+  ],
+  "linked_endpoint": {
+    "module": "Aggregate234FirstEndpoint",
+    "source": "Aggregate234FirstEndpoint.lean",
+    "sha256": "8d045efb9058f6fc337375f0890d7614937914b8566d638d224381c9ecf22a9f",
+    "size_bytes": 1040
+  }
+}

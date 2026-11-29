@@ -65,19 +65,26 @@ def guide_digit(a, w, u):
     return low*32+count,count
 
 
-def generate(destination, end, expected):
-    assert START<end<=END and START%WIDTH==0
+def generate(destination, end, expected, after_first_hit=False):
+    start, initial_sum = START, START_SUM
+    namespace, prefix = NS, "FaixaInferiorParte"
+    limit = END
+    if after_first_hit:
+        start, initial_sum, limit = 41_577_291, 50_757_958_012_908, 58_350_827
+        namespace, prefix = NS+".AfterFirst", "FaixaAposEncontroParte"
+    end = limit if end is None else end
+    assert start<end<=limit
     destination.mkdir(parents=True,exist_ok=True)
-    whole_end = ((end+WIDTH-1)//WIDTH)*WIDTH
-    flags = WindowFlags(START+1,whole_end)
-    total = START_SUM
+    whole_end = start+((end-start+WIDTH-1)//WIDTH)*WIDTH
+    flags = WindowFlags(start+1,whole_end)
+    total = initial_sum
     summaries = []
-    for part,begin in enumerate(range(START,end,PER_PART*WIDTH),1):
+    for part,begin in enumerate(range(start,end,PER_PART*WIDTH),1):
         finish = min(begin+PER_PART*WIDTH,end)
         initial = total
         prime_count = tested = 0
-        name = f"FaixaInferiorParte{part}"
-        lines = [PROLOGUE]
+        name = f"{prefix}{part}"
+        lines = [PROLOGUE.replace(NS,namespace)]
         highs = []
         for a in range(begin,finish,WIDTH):
             macro = f"mask_{a}"
@@ -104,23 +111,23 @@ def generate(destination, end, expected):
                 steps.append(e)
                 lines += [f"private def gaps_{e} : ℕ := 0x{encode_gaps(primes,b):x}",
                           f"private def guide_{e} : ℕ := 0x{int.from_bytes(digits,'little'):x}",
-                          f"private theorem step_{e} (old : State {START} {b} {previous}) : State {START} {e} {total} := by",
+                          f"private theorem step_{e} (old : State {start} {b} {previous}) : State {start} {e} {total} := by",
                           f"  have bits : gapMask {len(primes)} gaps_{e} = gapPrimeSlice {macro} {b-a} {e-b} := by kernel_rfl",
                           f"  exact extend (a:={a}) (offset:={b-a}) (k:={e-b}) (guide:=guide_{e})",
                           f"    rows_ok (by decide) (by decide) (by decide) {macro}_ok (by decide) old bits (by kernel_rfl)",""]
             right = steps[-1]
-            lines += [f"private theorem region_{right} (old : State {START} {a} {start_sum}) : State {START} {right} {total} := by"]
+            lines += [f"private theorem region_{right} (old : State {start} {a} {start_sum}) : State {start} {right} {total} := by"]
             lines += [f"  have old := step_{e} old" for e in steps]+["  exact old",""]
             highs.append(right)
-        lines += [f"theorem part{part} (old : State {START} {begin} {initial}) : State {START} {finish} {total} := by"]
-        lines += [f"  have old := region_{right} old" for right in highs]+["  exact old","",f"end {NS}",""]
+        lines += [f"theorem part{part} (old : State {start} {begin} {initial}) : State {start} {finish} {total} := by"]
+        lines += [f"  have old := region_{right} old" for right in highs]+["  exact old","",f"end {namespace}",""]
         data = "\n".join(lines).encode("utf8")
         (destination/f"{name}.lean").write_bytes(data)
         summaries.append({"module":name,"start":begin,"end":finish,"initial":initial,"prime_sum":total,
                           "primes":prime_count,"factor_candidates":tested,"sha256":sha256(data).hexdigest()})
         print(name,finish,total,flush=True)
-    metadata = {"start":START,"end":end,"start_prime_sum":START_SUM,"end_prime_sum":total,
-                "start_nonprime_sum":START*(START+1)//2-START_SUM,"end_nonprime_sum":end*(end+1)//2-total,
+    metadata = {"start":start,"end":end,"start_prime_sum":initial_sum,"end_prime_sum":total,
+                "start_nonprime_sum":start*(start+1)//2-initial_sum,"end_nonprime_sum":end*(end+1)//2-total,
                 "primes":sum(p["primes"] for p in summaries),"factor_candidates":sum(p["factor_candidates"] for p in summaries),
                 "parts":summaries}
     if expected is not None and metadata != expected:
@@ -134,8 +141,9 @@ if __name__=="__main__":
         raise RuntimeError("Run without -O to enable generator checks.")
     cli = ArgumentParser(description=__doc__)
     cli.add_argument("destination",type=Path)
-    cli.add_argument("--end",type=int,default=END)
-    cli.add_argument("--verify-manifest",type=Path,help="Compare all 12 source hashes and interval data to this file")
+    cli.add_argument("--end",type=int)
+    cli.add_argument("--after-first-hit",action="store_true",help="Start at the genuine triangular nonprime prefix at 41,577,291")
+    cli.add_argument("--verify-manifest",type=Path,help="Compare all source hashes and interval data to this file")
     args = cli.parse_args()
     expected = loads(args.verify_manifest.read_bytes()) if args.verify_manifest else None
-    generate(args.destination,args.end,expected)
+    generate(args.destination,args.end,expected,args.after_first_hit)
