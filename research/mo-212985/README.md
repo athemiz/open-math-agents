@@ -518,3 +518,7 @@ Two exact triangularity checks agree on the next 500,000,000,000 positions. Both
 ## Unbounded three-to-one uniqueness in the official sums
 
 Lean proves an explicit maximum common value for any prescribed integer upper bound on the ratio of nonprime to prime ranks. At a ratio of at most three, only 28 is triangular. Two independent prime/nonprime scans find the other overlapping sums in this rank range at 5, 71,208 and 74,139. Monotonicity extends the complete pairwise table to ratios through 327155751/76098848. [Formal theorem and derivation](conjectura-nov29/ranks/ThreeToOne.md) · [Independent scans and table](conjectura-nov29/encontros-3-para-1/README.md).
+
+## Why the local rank and congruence tests still allow an isolated equality
+
+For any fixed modulus and finite initial prime segment, one can modify the set of primes in sparse distant intervals and obtain infinitely many isolated triple equalities in the modified sums. The construction preserves exact local membership and counts at the selected cutoffs, restores prefix sums after each pair of intervals, and preserves eventual rank monotonicity. An explicit finite example is checked by sieve. The new equalities use modified sums. [Construction and verification](conjectura-nov29/cortes-controle/TrocasBalanceadasNosCortes.md).
