@@ -59,7 +59,7 @@ def axler_polynomial(inverse_log, quartic):
 def find_survivors(max_exponent, start):
     assert start >= DEFAULT_START
     assert log_bounds(start)[0] > 31 * SCALE
-    assert 16 * SCALE < 9 * (2 * TERMS + 1) * 3 ** (2 * TERMS + 1)
+    assert 9 * SCALE < 4 * (2 * TERMS + 1) * 3 ** (2 * TERMS + 1)
     assert 0 < LOG_TWO_LOW <= LOG_TWO_HIGH < SCALE
 
     base_bound = 2

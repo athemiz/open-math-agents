@@ -1,0 +1,36 @@
+{
+  "cutoff_exclusive": 36200000000000,
+  "maximum_absolute_residue": 5000,
+  "seed_counts": {
+    "negative": 90236,
+    "nonnegative_nontriangular": 78046,
+    "triangular_wrong_gcd": 2694
+  },
+  "envelope_counts": {
+    "negative": 318,
+    "nonnegative_nontriangular": 272,
+    "triangular_wrong_gcd": 9
+  },
+  "maximum_quotient_parameter": 20002,
+  "rejection_counts": {
+    "above_axler_upper_bound": 515,
+    "below_axler_lower_bound": 83,
+    "unresolved": 1
+  },
+  "exact_checks": [
+    {
+      "residue": 3651,
+      "gcd": 1,
+      "n": 122,
+      "seed": [29, 3546],
+      "step": 5,
+      "cutoff": "48295600125772",
+      "triangular_index": "47510253475758",
+      "required_prime_sum": "37620403088847043835785717",
+      "deleglise_rivat": "37620376055926576939119657",
+      "lagarias_miller_odlyzko": "37620376055926576939119657",
+      "required_minus_actual": "27032920466896666060"
+    }
+  ],
+  "unresolved_after_exact_prime_sums": 0
+}
