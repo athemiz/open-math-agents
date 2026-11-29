@@ -1,0 +1,308 @@
+{
+  "threshold": 6034256,
+  "complete_small_gaps": {
+    "B_scanned_inclusive": 6034392,
+    "first_prime_at_or_above_threshold": 6034393,
+    "triangular_nonprime_prefixes_for_B_at_least_4": [
+      {
+        "B": 9,
+        "Y": 28,
+        "last_prime": 7,
+        "Y_mod_q": 0,
+        "P_mod_q": 3
+      },
+      {
+        "B": 34,
+        "Y": 435,
+        "last_prime": 31,
+        "Y_mod_q": 1,
+        "P_mod_q": 5
+      },
+      {
+        "B": 160,
+        "Y": 10296,
+        "last_prime": 157,
+        "Y_mod_q": 91,
+        "P_mod_q": 72
+      },
+      {
+        "B": 989,
+        "Y": 415416,
+        "last_prime": 983,
+        "Y_mod_q": 590,
+        "P_mod_q": 414
+      },
+      {
+        "B": 1575,
+        "Y": 1062153,
+        "last_prime": 1571,
+        "Y_mod_q": 157,
+        "P_mod_q": 1424
+      },
+      {
+        "B": 2923,
+        "Y": 3703281,
+        "last_prime": 2917,
+        "Y_mod_q": 1608,
+        "P_mod_q": 1330
+      },
+      {
+        "B": 30808,
+        "Y": 426626655,
+        "last_prime": 30803,
+        "Y_mod_q": 5105,
+        "P_mod_q": 25713
+      },
+      {
+        "B": 41653,
+        "Y": 782002378,
+        "last_prime": 41651,
+        "Y_mod_q": 4853,
+        "P_mod_q": 36801
+      },
+      {
+        "B": 472830,
+        "Y": 102886232631,
+        "last_prime": 472817,
+        "Y_mod_q": 307797,
+        "P_mod_q": 165111
+      },
+      {
+        "B": 1877617,
+        "Y": 1636197988776,
+        "last_prime": 1877609,
+        "Y_mod_q": 688342,
+        "P_mod_q": 1189303
+      },
+      {
+        "B": 2432340,
+        "Y": 2749764593278,
+        "last_prime": 2432321,
+        "Y_mod_q": 1379568,
+        "P_mod_q": 1052943
+      }
+    ]
+  },
+  "strips": [
+    {
+      "B": 9,
+      "t": 7,
+      "Y": 28,
+      "number_of_primes_in_strip": 0,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 34,
+      "t": 29,
+      "Y": 435,
+      "number_of_primes_in_strip": 1,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 160,
+      "t": 143,
+      "Y": 10296,
+      "number_of_primes_in_strip": 3,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 989,
+      "t": 911,
+      "Y": 415416,
+      "number_of_primes_in_strip": 10,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 1575,
+      "t": 1457,
+      "Y": 1062153,
+      "number_of_primes_in_strip": 17,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 2923,
+      "t": 2721,
+      "Y": 3703281,
+      "number_of_primes_in_strip": 25,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 30808,
+      "t": 29210,
+      "Y": 426626655,
+      "number_of_primes_in_strip": 144,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 41653,
+      "t": 39547,
+      "Y": 782002378,
+      "number_of_primes_in_strip": 198,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 472830,
+      "t": 453621,
+      "Y": 102886232631,
+      "number_of_primes_in_strip": 1470,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 1877617,
+      "t": 1808976,
+      "Y": 1636197988776,
+      "number_of_primes_in_strip": 4784,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 2432340,
+      "t": 2345107,
+      "Y": 2749764593278,
+      "number_of_primes_in_strip": 5923,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 11504355,
+      "t": 11133026,
+      "Y": 61972139524851,
+      "number_of_primes_in_strip": 22850,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 41577291,
+      "t": 40338012,
+      "Y": 813577626225078,
+      "number_of_primes_in_strip": 70600,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 58350828,
+      "t": 56646153,
+      "Y": 1604393353172781,
+      "number_of_primes_in_strip": 95435,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 87388600,
+      "t": 84894510,
+      "Y": 3603538956517305,
+      "number_of_primes_in_strip": 136491,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 304770375,
+      "t": 296651209,
+      "Y": 44000970048906445,
+      "number_of_primes_in_strip": 415855,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 419791181,
+      "t": 408795555,
+      "Y": 83556903098276790,
+      "number_of_primes_in_strip": 554087,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 663430730,
+      "t": 646460121,
+      "Y": 208955344344897381,
+      "number_of_primes_in_strip": 836320,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 17009850813,
+      "t": 16636712240,
+      "Y": 138390097086601264920,
+      "number_of_primes_in_strip": 15849062,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    },
+    {
+      "B": 19124668901030,
+      "t": 18804014192964,
+      "Y": 176795474884605178120649130,
+      "number_of_primes_in_strip": 10488006324,
+      "divisors_in_strip": {
+        "U": [],
+        "Y": [],
+        "T_B": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "source": "cobertura_36t.json",
+  "total_lower_anchors": 21,
+  "eligible_lower_anchors": 20,
+  "eligible_rows": [
+    {
+      "B": 9,
+      "t": 7,
+      "Y": 28,
+      "U": 17,
+      "h": 2,
+      "J": 17,
+      "first_prime_after": 11,
+      "different_pairs_tested": 1,
+      "exceptional_q_and_pairs": [],
+      "first_upper_prime_reaching_Y": 11,
+      "upper_excess": 0
+    },
+    {
+      "B": 34,
+      "t": 29,
+      "Y": 435,
+      "U": 160,
+      "h": 5,
+      "J": 64,
+      "first_prime_after": 37,
+      "different_pairs_tested": 1,
+      "exceptional_q_and_pairs": [],
+      "first_upper_prime_reaching_Y": 59,
+      "upper_excess": 5
+    },
+    {
+      "B": 160,
+      "t": 143,
+      "Y": 10296,
+      "U": 2584,
+      "h": 17,
+      "J": 304,
+      "first_prime_after": 163,
+      "different_pairs_tested": 3,
+      "exceptional_q_and_pairs": [],
+      "first_upper_prime_reaching_Y": 347,
+      "upper_excess": 242
+    },
+    {
+      "B": 989,
+      "t": 911,
+      "Y": 415416,
+      "U": 74139,
+      "h": 78,
+      "J": 1901,
+      "first_prime_after": 991,
+      "different_pairs_tested": 7,
+      "exceptional_q_and_pairs": [
+        [
+          1907,
+          [
+            12353,
+            12359
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 2467,
+      "upper_excess": 446
+    },
+    {
+      "B": 1575,
+      "t": 1457,
+      "Y": 1062153,
+      "U": 178947,
+      "h": 118,
+      "J": 3033,
+      "first_prime_after": 1579,
+      "different_pairs_tested": 11,
+      "exceptional_q_and_pairs": [],
+      "first_upper_prime_reaching_Y": 4091,
+      "upper_excess": 3845
+    },
+    {
+      "B": 2923,
+      "t": 2721,
+      "Y": 3703281,
+      "U": 570145,
+      "h": 202,
+      "J": 5645,
+      "first_prime_after": 2927,
+      "different_pairs_tested": 7,
+      "exceptional_q_and_pairs": [
+        [
+          5647,
+          [
+            285071,
+            285073
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 7937,
+      "upper_excess": 3429
+    },
+    {
+      "B": 30808,
+      "t": 29210,
+      "Y": 426626655,
+      "U": 47955181,
+      "h": 1598,
+      "J": 60019,
+      "first_prime_after": 30809,
+      "different_pairs_tested": 11,
+      "exceptional_q_and_pairs": [
+        [
+          60017,
+          [
+            23977589,
+            23977591
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 96731,
+      "upper_excess": 26412
+    },
+    {
+      "B": 41653,
+      "t": 39547,
+      "Y": 782002378,
+      "U": 85504653,
+      "h": 2106,
+      "J": 81201,
+      "first_prime_after": 41659,
+      "different_pairs_tested": 23,
+      "exceptional_q_and_pairs": [
+        [
+          81199,
+          [
+            42752325,
+            42752327
+          ]
+        ],
+        [
+          81203,
+          [
+            42752325,
+            42752327
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 132911,
+      "upper_excess": 54813
+    },
+    {
+      "B": 472830,
+      "t": 453621,
+      "Y": 102886232631,
+      "U": 8898108234,
+      "h": 19209,
+      "J": 926452,
+      "first_prime_after": 472831,
+      "different_pairs_tested": 15,
+      "exceptional_q_and_pairs": [],
+      "first_upper_prime_reaching_Y": 1686749,
+      "upper_excess": 1597832
+    },
+    {
+      "B": 1877617,
+      "t": 1808976,
+      "Y": 1636197988776,
+      "U": 126525749377,
+      "h": 68641,
+      "J": 3686594,
+      "first_prime_after": 1877621,
+      "different_pairs_tested": 15,
+      "exceptional_q_and_pairs": [
+        [
+          3686677,
+          [
+            1524406577,
+            1524406660
+          ]
+        ],
+        [
+          3687421,
+          [
+            152993237,
+            152994064
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 7065041,
+      "upper_excess": 5970549
+    },
+    {
+      "B": 2432340,
+      "t": 2345107,
+      "Y": 2749764593278,
+      "U": 208375560692,
+      "h": 87233,
+      "J": 4777448,
+      "first_prime_after": 2432351,
+      "different_pairs_tested": 31,
+      "exceptional_q_and_pairs": [],
+      "first_upper_prime_reaching_Y": 9239887,
+      "upper_excess": 1321324
+    },
+    {
+      "B": 11504355,
+      "t": 11133026,
+      "Y": 61972139524851,
+      "U": 4202958210339,
+      "h": 371329,
+      "J": 22637382,
+      "first_prime_after": 11504357,
+      "different_pairs_tested": 31,
+      "exceptional_q_and_pairs": [
+        [
+          22637383,
+          [
+            4202958210338,
+            4202958210339
+          ]
+        ],
+        [
+          22637389,
+          [
+            600422601473,
+            600422601480
+          ]
+        ],
+        [
+          22690429,
+          [
+            79204313,
+            79257360
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 46077943,
+      "upper_excess": 183437
+    },
+    {
+      "B": 41577291,
+      "t": 40338012,
+      "Y": 813577626225078,
+      "U": 50757958012908,
+      "h": 1239279,
+      "J": 81915304,
+      "first_prime_after": 41577323,
+      "different_pairs_tested": 7,
+      "exceptional_q_and_pairs": [
+        [
+          81915307,
+          [
+            16919319337634,
+            16919319337637
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 173297087,
+      "upper_excess": 101317265
+    },
+    {
+      "B": 58350828,
+      "t": 56646153,
+      "Y": 1604393353172781,
+      "U": 98016240145425,
+      "h": 1704675,
+      "J": 114996982,
+      "first_prime_after": 58350833,
+      "different_pairs_tested": 383,
+      "exceptional_q_and_pairs": [
+        [
+          114963557,
+          [
+            2932406328,
+            2932439753
+          ]
+        ],
+        [
+          114982657,
+          [
+            6842313266,
+            6842327591
+          ]
+        ],
+        [
+          114987241,
+          [
+            10062231054,
+            10062240795
+          ]
+        ],
+        [
+          114996979,
+          [
+            32672080048473,
+            32672080048476
+          ]
+        ],
+        [
+          114996997,
+          [
+            6534416009687,
+            6534416009702
+          ]
+        ],
+        [
+          114997237,
+          [
+            384377412207,
+            384377412462
+          ]
+        ],
+        [
+          115000229,
+          [
+            30186706151,
+            30186709398
+          ]
+        ],
+        [
+          115000993,
+          [
+            24436856669,
+            24436860680
+          ]
+        ],
+        [
+          115003667,
+          [
+            14662111862,
+            14662118547
+          ]
+        ],
+        [
+          115005907,
+          [
+            10982207318,
+            10982216243
+          ]
+        ],
+        [
+          115065169,
+          [
+            1437428181,
+            1437496368
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 245648639,
+      "upper_excess": 141989543
+    },
+    {
+      "B": 87388600,
+      "t": 84894510,
+      "Y": 3603538956517305,
+      "U": 214844792156995,
+      "h": 2494090,
+      "J": 172283111,
+      "first_prime_after": 87388603,
+      "different_pairs_tested": 255,
+      "exceptional_q_and_pairs": [
+        [
+          172288741,
+          [
+            38160706271,
+            38160711901
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 372208231,
+      "upper_excess": 219530546
+    },
+    {
+      "B": 304770375,
+      "t": 296651209,
+      "Y": 44000970048906445,
+      "U": 2441520842299055,
+      "h": 8119166,
+      "J": 601421585,
+      "first_prime_after": 304770413,
+      "different_pairs_tested": 95,
+      "exceptional_q_and_pairs": [
+        [
+          601419031,
+          [
+            955959608080,
+            955959610634
+          ]
+        ],
+        [
+          601421959,
+          [
+            6528130594195,
+            6528130594569
+          ]
+        ],
+        [
+          601449679,
+          [
+            86905404985,
+            86905433079
+          ]
+        ],
+        [
+          601465003,
+          [
+            56232896488,
+            56232939906
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 1343338849,
+      "upper_excess": 1279653261
+    },
+    {
+      "B": 419791181,
+      "t": 408795555,
+      "Y": 83556903098276790,
+      "U": 4555414934306181,
+      "h": 10995626,
+      "J": 828586737,
+      "first_prime_after": 419791189,
+      "different_pairs_tested": 191,
+      "exceptional_q_and_pairs": [
+        [
+          828586739,
+          [
+            2277707467153089,
+            2277707467153091
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 1865955979,
+      "upper_excess": 283095735
+    },
+    {
+      "B": 663430730,
+      "t": 646460121,
+      "Y": 208955344344897381,
+      "U": 11114822740984434,
+      "h": 16970609,
+      "J": 1309890852,
+      "first_prime_after": 663430739,
+      "different_pairs_tested": 79,
+      "exceptional_q_and_pairs": [],
+      "first_upper_prime_reaching_Y": 2983842709,
+      "upper_excess": 989163265
+    },
+    {
+      "B": 17009850813,
+      "t": 16636712240,
+      "Y": 138390097086601264920,
+      "U": 6277415262162040971,
+      "h": 373138573,
+      "J": 33646563054,
+      "first_prime_after": 17009850817,
+      "different_pairs_tested": 255,
+      "exceptional_q_and_pairs": [
+        [
+          33646442023,
+          [
+            51866176887225,
+            51866177008256
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 82559408543,
+      "upper_excess": 30898606924
+    },
+    {
+      "B": 19124668901030,
+      "t": 18804014192964,
+      "Y": 176795474884605178120649130,
+      "U": 6081005402416398181331835,
+      "h": 320654708066,
+      "J": 37928683093995,
+      "first_prime_after": 19124668901053,
+      "different_pairs_tested": 287,
+      "exceptional_q_and_pairs": [
+        [
+          37928683093897,
+          [
+            62051075534861205931908,
+            62051075534861205932006
+          ]
+        ],
+        [
+          37928683094017,
+          [
+            276409336473472644605981,
+            276409336473472644606003
+          ]
+        ],
+        [
+          37928683095073,
+          [
+            5641006866805564175093,
+            5641006866805564176171
+          ]
+        ],
+        [
+          37929278000689,
+          [
+            10221779796378305,
+            10221780391284999
+          ]
+        ]
+      ],
+      "first_upper_prime_reaching_Y": 106016100865679,
+      "upper_excess": 38766980862476
+    }
+  ],
+  "self_dividing_prime_upper_exclusive": 6034256,
+  "prefix_primes_scanned": 415069,
+  "self_dividing_controls": [
+    {
+      "q": 5,
+      "next_q": 7,
+      "P_q": 10,
+      "quotient": 2,
+      "possible_indices": [],
+      "actual_triangular_cutoffs": []
+    },
+    {
+      "q": 71,
+      "next_q": 73,
+      "P_q": 639,
+      "quotient": 9,
+      "possible_indices": [
+        [
+          2,
+          75
+        ],
+        [
+          3,
+          109
+        ]
+      ],
+      "actual_triangular_cutoffs": []
+    },
+    {
+      "q": 369119,
+      "next_q": 369133,
+      "P_q": 5537154119,
+      "quotient": 15001,
+      "possible_indices": [
+        [
+          2,
+          376619
+        ]
+      ],
+      "actual_triangular_cutoffs": []
+    }
+  ]
+}

@@ -290,3 +290,7 @@ The only positive common value through 627,366,773,146,652,585,339,346,584 is 28
 ## Local changes that preserve prime counts and sums outside a window
 
 Every sufficiently large triangular target can be reached by altering prime labels in two short windows with exact conservation outside. One window suffices whenever either true pair already exists. The changes can use semiprimes whose least factor approaches their square root or squarefree numbers with any fixed number of prime factors. [Proof and factor checks](BalancedSemiprimesAtTheCutoffs.md) · [Elementary argument](LocalPrimeLabelChanges.md) · [Linear sieve alternative](RoughCompositeSwapsInShortWindows.md) · [Shorter windows for three factors](ThreePrimeFactorChanges.md).
+
+## The last lower prime distinguishes 28 and constrains every further candidate
+
+Among all triangular nonprime prefixes at composite cutoffs, 28 is the only one divisible by the last prime below that cutoff. The lower prime sum is always coprime to the same prime. A larger interval of primes has at most one explicitly prescribed divisor of either triangular sum or the lower prime sum. [All-height proof and reproducible checks](LastPrimeOfATriangularNonprimeSum.md) · [Classification of exceptional translation primes](isolated_arithmetic_translation_primes.md).
