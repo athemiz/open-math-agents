@@ -1,0 +1,1777 @@
+{
+  "cap": 2500,
+  "count": 77,
+  "examples": [
+    {
+      "B": 34,
+      "p": 67,
+      "q": 71,
+      "triangular_indices": [
+        32,
+        34,
+        36
+      ],
+      "nonprime_cutoffs": [
+        32,
+        34,
+        36
+      ],
+      "prime_prefixes": [
+        501,
+        568,
+        639
+      ],
+      "triangular_minus_nonprime": 160,
+      "upper_minus_triangular": -27,
+      "upper_minus_nonprime": 133
+    },
+    {
+      "B": 49,
+      "p": 97,
+      "q": 101,
+      "triangular_indices": [
+        47,
+        49,
+        51
+      ],
+      "nonprime_cutoffs": [
+        46,
+        49,
+        51
+      ],
+      "prime_prefixes": [
+        963,
+        1060,
+        1161
+      ],
+      "triangular_minus_nonprime": 328,
+      "upper_minus_triangular": -165,
+      "upper_minus_nonprime": 163
+    },
+    {
+      "B": 55,
+      "p": 109,
+      "q": 113,
+      "triangular_indices": [
+        53,
+        55,
+        57
+      ],
+      "nonprime_cutoffs": [
+        52,
+        55,
+        57
+      ],
+      "prime_prefixes": [
+        1371,
+        1480,
+        1593
+      ],
+      "triangular_minus_nonprime": 381,
+      "upper_minus_triangular": -60,
+      "upper_minus_nonprime": 321
+    },
+    {
+      "B": 64,
+      "p": 127,
+      "q": 131,
+      "triangular_indices": [
+        62,
+        64,
+        66
+      ],
+      "nonprime_cutoffs": [
+        62,
+        64,
+        66
+      ],
+      "prime_prefixes": [
+        1593,
+        1720,
+        1851
+      ],
+      "triangular_minus_nonprime": 501,
+      "upper_minus_triangular": -360,
+      "upper_minus_nonprime": 141
+    },
+    {
+      "B": 115,
+      "p": 229,
+      "q": 233,
+      "triangular_indices": [
+        113,
+        115,
+        117
+      ],
+      "nonprime_cutoffs": [
+        112,
+        115,
+        117
+      ],
+      "prime_prefixes": [
+        4888,
+        5117,
+        5350
+      ],
+      "triangular_minus_nonprime": 1593,
+      "upper_minus_triangular": -1553,
+      "upper_minus_nonprime": 40
+    },
+    {
+      "B": 154,
+      "p": 307,
+      "q": 311,
+      "triangular_indices": [
+        152,
+        154,
+        156
+      ],
+      "nonprime_cutoffs": [
+        152,
+        154,
+        156
+      ],
+      "prime_prefixes": [
+        8275,
+        8582,
+        8893
+      ],
+      "triangular_minus_nonprime": 2427,
+      "upper_minus_triangular": -3353,
+      "upper_minus_nonprime": -926
+    },
+    {
+      "B": 175,
+      "p": 349,
+      "q": 353,
+      "triangular_indices": [
+        173,
+        175,
+        177
+      ],
+      "nonprime_cutoffs": [
+        172,
+        175,
+        177
+      ],
+      "prime_prefixes": [
+        10538,
+        10887,
+        11240
+      ],
+      "triangular_minus_nonprime": 3087,
+      "upper_minus_triangular": -4513,
+      "upper_minus_nonprime": -1426
+    },
+    {
+      "B": 220,
+      "p": 439,
+      "q": 443,
+      "triangular_indices": [
+        218,
+        220,
+        222
+      ],
+      "nonprime_cutoffs": [
+        218,
+        220,
+        222
+      ],
+      "prime_prefixes": [
+        16401,
+        16840,
+        17283
+      ],
+      "triangular_minus_nonprime": 4438,
+      "upper_minus_triangular": -7470,
+      "upper_minus_nonprime": -3032
+    },
+    {
+      "B": 244,
+      "p": 487,
+      "q": 491,
+      "triangular_indices": [
+        242,
+        244,
+        246
+      ],
+      "nonprime_cutoffs": [
+        242,
+        244,
+        246
+      ],
+      "prime_prefixes": [
+        20059,
+        20546,
+        21037
+      ],
+      "triangular_minus_nonprime": 5830,
+      "upper_minus_triangular": -9344,
+      "upper_minus_nonprime": -3514
+    },
+    {
+      "B": 322,
+      "p": 643,
+      "q": 647,
+      "triangular_indices": [
+        320,
+        322,
+        324
+      ],
+      "nonprime_cutoffs": [
+        320,
+        322,
+        324
+      ],
+      "prime_prefixes": [
+        33625,
+        34268,
+        34915
+      ],
+      "triangular_minus_nonprime": 9523,
+      "upper_minus_triangular": -17735,
+      "upper_minus_nonprime": -8212
+    },
+    {
+      "B": 370,
+      "p": 739,
+      "q": 743,
+      "triangular_indices": [
+        368,
+        370,
+        372
+      ],
+      "nonprime_cutoffs": [
+        368,
+        370,
+        372
+      ],
+      "prime_prefixes": [
+        43201,
+        43940,
+        44683
+      ],
+      "triangular_minus_nonprime": 11966,
+      "upper_minus_triangular": -24695,
+      "upper_minus_nonprime": -12729
+    },
+    {
+      "B": 385,
+      "p": 769,
+      "q": 773,
+      "triangular_indices": [
+        383,
+        385,
+        387
+      ],
+      "nonprime_cutoffs": [
+        382,
+        385,
+        387
+      ],
+      "prime_prefixes": [
+        46952,
+        47721,
+        48494
+      ],
+      "triangular_minus_nonprime": 13101,
+      "upper_minus_triangular": -26584,
+      "upper_minus_nonprime": -13483
+    },
+    {
+      "B": 412,
+      "p": 823,
+      "q": 827,
+      "triangular_indices": [
+        410,
+        412,
+        414
+      ],
+      "nonprime_cutoffs": [
+        410,
+        412,
+        414
+      ],
+      "prime_prefixes": [
+        52519,
+        53342,
+        54169
+      ],
+      "triangular_minus_nonprime": 14697,
+      "upper_minus_triangular": -31736,
+      "upper_minus_nonprime": -17039
+    },
+    {
+      "B": 427,
+      "p": 853,
+      "q": 857,
+      "triangular_indices": [
+        425,
+        427,
+        429
+      ],
+      "nonprime_cutoffs": [
+        425,
+        427,
+        429
+      ],
+      "prime_prefixes": [
+        55837,
+        56690,
+        57547
+      ],
+      "triangular_minus_nonprime": 15537,
+      "upper_minus_triangular": -34688,
+      "upper_minus_nonprime": -19151
+    },
+    {
+      "B": 454,
+      "p": 907,
+      "q": 911,
+      "triangular_indices": [
+        452,
+        454,
+        456
+      ],
+      "nonprime_cutoffs": [
+        452,
+        454,
+        456
+      ],
+      "prime_prefixes": [
+        62797,
+        63704,
+        64615
+      ],
+      "triangular_minus_nonprime": 17732,
+      "upper_minus_triangular": -39581,
+      "upper_minus_nonprime": -21849
+    },
+    {
+      "B": 469,
+      "p": 937,
+      "q": 941,
+      "triangular_indices": [
+        467,
+        469,
+        471
+      ],
+      "nonprime_cutoffs": [
+        466,
+        469,
+        471
+      ],
+      "prime_prefixes": [
+        66463,
+        67400,
+        68341
+      ],
+      "triangular_minus_nonprime": 19580,
+      "upper_minus_triangular": -42815,
+      "upper_minus_nonprime": -23235
+    },
+    {
+      "B": 484,
+      "p": 967,
+      "q": 971,
+      "triangular_indices": [
+        482,
+        484,
+        486
+      ],
+      "nonprime_cutoffs": [
+        482,
+        484,
+        486
+      ],
+      "prime_prefixes": [
+        70241,
+        71208,
+        72179
+      ],
+      "triangular_minus_nonprime": 20059,
+      "upper_minus_triangular": -46162,
+      "upper_minus_nonprime": -26103
+    },
+    {
+      "B": 505,
+      "p": 1009,
+      "q": 1013,
+      "triangular_indices": [
+        503,
+        505,
+        507
+      ],
+      "nonprime_cutoffs": [
+        502,
+        505,
+        507
+      ],
+      "prime_prefixes": [
+        76127,
+        77136,
+        78149
+      ],
+      "triangular_minus_nonprime": 22039,
+      "upper_minus_triangular": -50629,
+      "upper_minus_nonprime": -28590
+    },
+    {
+      "B": 544,
+      "p": 1087,
+      "q": 1091,
+      "triangular_indices": [
+        542,
+        544,
+        546
+      ],
+      "nonprime_cutoffs": [
+        542,
+        544,
+        546
+      ],
+      "prime_prefixes": [
+        88585,
+        89672,
+        90763
+      ],
+      "triangular_minus_nonprime": 24133,
+      "upper_minus_triangular": -58568,
+      "upper_minus_nonprime": -34435
+    },
+    {
+      "B": 649,
+      "p": 1297,
+      "q": 1301,
+      "triangular_indices": [
+        647,
+        649,
+        651
+      ],
+      "nonprime_cutoffs": [
+        646,
+        649,
+        651
+      ],
+      "prime_prefixes": [
+        124211,
+        125508,
+        126809
+      ],
+      "triangular_minus_nonprime": 34915,
+      "upper_minus_triangular": -85417,
+      "upper_minus_nonprime": -50502
+    },
+    {
+      "B": 712,
+      "p": 1423,
+      "q": 1427,
+      "triangular_indices": [
+        710,
+        712,
+        714
+      ],
+      "nonprime_cutoffs": [
+        710,
+        712,
+        714
+      ],
+      "prime_prefixes": [
+        141676,
+        143099,
+        144526
+      ],
+      "triangular_minus_nonprime": 41022,
+      "upper_minus_triangular": -110729,
+      "upper_minus_nonprime": -69707
+    },
+    {
+      "B": 715,
+      "p": 1429,
+      "q": 1433,
+      "triangular_indices": [
+        713,
+        715,
+        717
+      ],
+      "nonprime_cutoffs": [
+        713,
+        715,
+        717
+      ],
+      "prime_prefixes": [
+        144526,
+        145955,
+        147388
+      ],
+      "triangular_minus_nonprime": 41022,
+      "upper_minus_triangular": -110015,
+      "upper_minus_nonprime": -68993
+    },
+    {
+      "B": 724,
+      "p": 1447,
+      "q": 1451,
+      "triangular_indices": [
+        722,
+        724,
+        726
+      ],
+      "nonprime_cutoffs": [
+        722,
+        724,
+        726
+      ],
+      "prime_prefixes": [
+        148827,
+        150274,
+        151725
+      ],
+      "triangular_minus_nonprime": 41741,
+      "upper_minus_triangular": -112176,
+      "upper_minus_nonprime": -70435
+    },
+    {
+      "B": 745,
+      "p": 1489,
+      "q": 1493,
+      "triangular_indices": [
+        743,
+        745,
+        747
+      ],
+      "nonprime_cutoffs": [
+        742,
+        745,
+        747
+      ],
+      "prime_prefixes": [
+        160559,
+        162048,
+        163541
+      ],
+      "triangular_minus_nonprime": 44683,
+      "upper_minus_triangular": -115837,
+      "upper_minus_nonprime": -71154
+    },
+    {
+      "B": 775,
+      "p": 1549,
+      "q": 1553,
+      "triangular_indices": [
+        773,
+        775,
+        777
+      ],
+      "nonprime_cutoffs": [
+        772,
+        775,
+        777
+      ],
+      "prime_prefixes": [
+        171148,
+        172697,
+        174250
+      ],
+      "triangular_minus_nonprime": 48494,
+      "upper_minus_triangular": -128003,
+      "upper_minus_nonprime": -79509
+    },
+    {
+      "B": 784,
+      "p": 1567,
+      "q": 1571,
+      "triangular_indices": [
+        782,
+        784,
+        786
+      ],
+      "nonprime_cutoffs": [
+        782,
+        784,
+        786
+      ],
+      "prime_prefixes": [
+        175809,
+        177376,
+        178947
+      ],
+      "triangular_minus_nonprime": 48494,
+      "upper_minus_triangular": -130344,
+      "upper_minus_nonprime": -81850
+    },
+    {
+      "B": 790,
+      "p": 1579,
+      "q": 1583,
+      "triangular_indices": [
+        788,
+        790,
+        792
+      ],
+      "nonprime_cutoffs": [
+        788,
+        790,
+        792
+      ],
+      "prime_prefixes": [
+        178947,
+        180526,
+        182109
+      ],
+      "triangular_minus_nonprime": 49281,
+      "upper_minus_triangular": -131919,
+      "upper_minus_nonprime": -82638
+    },
+    {
+      "B": 799,
+      "p": 1597,
+      "q": 1601,
+      "triangular_indices": [
+        797,
+        799,
+        801
+      ],
+      "nonprime_cutoffs": [
+        796,
+        799,
+        801
+      ],
+      "prime_prefixes": [
+        182109,
+        183706,
+        185307
+      ],
+      "triangular_minus_nonprime": 50078,
+      "upper_minus_triangular": -135894,
+      "upper_minus_nonprime": -85816
+    },
+    {
+      "B": 805,
+      "p": 1609,
+      "q": 1613,
+      "triangular_indices": [
+        803,
+        805,
+        807
+      ],
+      "nonprime_cutoffs": [
+        803,
+        805,
+        807
+      ],
+      "prime_prefixes": [
+        186914,
+        188523,
+        190136
+      ],
+      "triangular_minus_nonprime": 50078,
+      "upper_minus_triangular": -135892,
+      "upper_minus_nonprime": -85814
+    },
+    {
+      "B": 832,
+      "p": 1663,
+      "q": 1667,
+      "triangular_indices": [
+        830,
+        832,
+        834
+      ],
+      "nonprime_cutoffs": [
+        830,
+        832,
+        834
+      ],
+      "prime_prefixes": [
+        198297,
+        199960,
+        201627
+      ],
+      "triangular_minus_nonprime": 54998,
+      "upper_minus_triangular": -146568,
+      "upper_minus_nonprime": -91570
+    },
+    {
+      "B": 847,
+      "p": 1693,
+      "q": 1697,
+      "triangular_indices": [
+        845,
+        847,
+        849
+      ],
+      "nonprime_cutoffs": [
+        845,
+        847,
+        849
+      ],
+      "prime_prefixes": [
+        203296,
+        204989,
+        206686
+      ],
+      "triangular_minus_nonprime": 55837,
+      "upper_minus_triangular": -154139,
+      "upper_minus_nonprime": -98302
+    },
+    {
+      "B": 892,
+      "p": 1783,
+      "q": 1787,
+      "triangular_indices": [
+        890,
+        892,
+        894
+      ],
+      "nonprime_cutoffs": [
+        890,
+        892,
+        894
+      ],
+      "prime_prefixes": [
+        224048,
+        225831,
+        227618
+      ],
+      "triangular_minus_nonprime": 62797,
+      "upper_minus_triangular": -172447,
+      "upper_minus_nonprime": -109650
+    },
+    {
+      "B": 934,
+      "p": 1867,
+      "q": 1871,
+      "triangular_indices": [
+        932,
+        934,
+        936
+      ],
+      "nonprime_cutoffs": [
+        932,
+        934,
+        936
+      ],
+      "prime_prefixes": [
+        240381,
+        242248,
+        244119
+      ],
+      "triangular_minus_nonprime": 66463,
+      "upper_minus_triangular": -194397,
+      "upper_minus_nonprime": -127934
+    },
+    {
+      "B": 1000,
+      "p": 1999,
+      "q": 2003,
+      "triangular_indices": [
+        998,
+        1000,
+        1002
+      ],
+      "nonprime_cutoffs": [
+        998,
+        1000,
+        1002
+      ],
+      "prime_prefixes": [
+        275051,
+        277050,
+        279053
+      ],
+      "triangular_minus_nonprime": 76127,
+      "upper_minus_triangular": -223450,
+      "upper_minus_nonprime": -147323
+    },
+    {
+      "B": 1042,
+      "p": 2083,
+      "q": 2087,
+      "triangular_indices": [
+        1040,
+        1042,
+        1044
+      ],
+      "nonprime_cutoffs": [
+        1040,
+        1042,
+        1044
+      ],
+      "prime_prefixes": [
+        297442,
+        299525,
+        301612
+      ],
+      "triangular_minus_nonprime": 83292,
+      "upper_minus_triangular": -243878,
+      "upper_minus_nonprime": -160586
+    },
+    {
+      "B": 1120,
+      "p": 2239,
+      "q": 2243,
+      "triangular_indices": [
+        1118,
+        1120,
+        1122
+      ],
+      "nonprime_cutoffs": [
+        1118,
+        1120,
+        1122
+      ],
+      "prime_prefixes": [
+        338279,
+        340518,
+        342761
+      ],
+      "triangular_minus_nonprime": 96282,
+      "upper_minus_triangular": -287242,
+      "upper_minus_nonprime": -190960
+    },
+    {
+      "B": 1135,
+      "p": 2269,
+      "q": 2273,
+      "triangular_indices": [
+        1133,
+        1135,
+        1137
+      ],
+      "nonprime_cutoffs": [
+        1133,
+        1135,
+        1137
+      ],
+      "prime_prefixes": [
+        347279,
+        349548,
+        351821
+      ],
+      "triangular_minus_nonprime": 98534,
+      "upper_minus_triangular": -295132,
+      "upper_minus_nonprime": -196598
+    },
+    {
+      "B": 1147,
+      "p": 2293,
+      "q": 2297,
+      "triangular_indices": [
+        1145,
+        1147,
+        1149
+      ],
+      "nonprime_cutoffs": [
+        1145,
+        1147,
+        1149
+      ],
+      "prime_prefixes": [
+        356389,
+        358682,
+        360979
+      ],
+      "triangular_minus_nonprime": 98534,
+      "upper_minus_triangular": -299696,
+      "upper_minus_nonprime": -201162
+    },
+    {
+      "B": 1174,
+      "p": 2347,
+      "q": 2351,
+      "triangular_indices": [
+        1172,
+        1174,
+        1176
+      ],
+      "nonprime_cutoffs": [
+        1172,
+        1174,
+        1176
+      ],
+      "prime_prefixes": [
+        372612,
+        374959,
+        377310
+      ],
+      "triangular_minus_nonprime": 103172,
+      "upper_minus_triangular": -314766,
+      "upper_minus_nonprime": -211594
+    },
+    {
+      "B": 1189,
+      "p": 2377,
+      "q": 2381,
+      "triangular_indices": [
+        1187,
+        1189,
+        1191
+      ],
+      "nonprime_cutoffs": [
+        1186,
+        1189,
+        1191
+      ],
+      "prime_prefixes": [
+        382038,
+        384415,
+        386796
+      ],
+      "triangular_minus_nonprime": 105540,
+      "upper_minus_triangular": -323040,
+      "upper_minus_nonprime": -217500
+    },
+    {
+      "B": 1195,
+      "p": 2389,
+      "q": 2393,
+      "triangular_indices": [
+        1193,
+        1195,
+        1197
+      ],
+      "nonprime_cutoffs": [
+        1192,
+        1195,
+        1197
+      ],
+      "prime_prefixes": [
+        389179,
+        391568,
+        393961
+      ],
+      "triangular_minus_nonprime": 106733,
+      "upper_minus_triangular": -323042,
+      "upper_minus_nonprime": -216309
+    },
+    {
+      "B": 1219,
+      "p": 2437,
+      "q": 2441,
+      "triangular_indices": [
+        1217,
+        1219,
+        1221
+      ],
+      "nonprime_cutoffs": [
+        1216,
+        1219,
+        1221
+      ],
+      "prime_prefixes": [
+        403611,
+        406048,
+        408489
+      ],
+      "triangular_minus_nonprime": 110364,
+      "upper_minus_triangular": -337542,
+      "upper_minus_nonprime": -227178
+    },
+    {
+      "B": 1270,
+      "p": 2539,
+      "q": 2543,
+      "triangular_indices": [
+        1268,
+        1270,
+        1272
+      ],
+      "nonprime_cutoffs": [
+        1268,
+        1270,
+        1272
+      ],
+      "prime_prefixes": [
+        428367,
+        430906,
+        433449
+      ],
+      "triangular_minus_nonprime": 117792,
+      "upper_minus_triangular": -376179,
+      "upper_minus_nonprime": -258387
+    },
+    {
+      "B": 1309,
+      "p": 2617,
+      "q": 2621,
+      "triangular_indices": [
+        1307,
+        1309,
+        1311
+      ],
+      "nonprime_cutoffs": [
+        1306,
+        1309,
+        1311
+      ],
+      "prime_prefixes": [
+        451478,
+        454095,
+        456716
+      ],
+      "triangular_minus_nonprime": 129419,
+      "upper_minus_triangular": -403300,
+      "upper_minus_nonprime": -273881
+    },
+    {
+      "B": 1330,
+      "p": 2659,
+      "q": 2663,
+      "triangular_indices": [
+        1328,
+        1330,
+        1332
+      ],
+      "nonprime_cutoffs": [
+        1328,
+        1330,
+        1332
+      ],
+      "prime_prefixes": [
+        464653,
+        467312,
+        469975
+      ],
+      "triangular_minus_nonprime": 133386,
+      "upper_minus_triangular": -417803,
+      "upper_minus_nonprime": -284417
+    },
+    {
+      "B": 1342,
+      "p": 2683,
+      "q": 2687,
+      "triangular_indices": [
+        1340,
+        1342,
+        1344
+      ],
+      "nonprime_cutoffs": [
+        1340,
+        1342,
+        1344
+      ],
+      "prime_prefixes": [
+        475323,
+        478006,
+        480693
+      ],
+      "triangular_minus_nonprime": 133386,
+      "upper_minus_triangular": -423147,
+      "upper_minus_nonprime": -289761
+    },
+    {
+      "B": 1345,
+      "p": 2689,
+      "q": 2693,
+      "triangular_indices": [
+        1343,
+        1345,
+        1347
+      ],
+      "nonprime_cutoffs": [
+        1343,
+        1345,
+        1347
+      ],
+      "prime_prefixes": [
+        480693,
+        483382,
+        486075
+      ],
+      "triangular_minus_nonprime": 133386,
+      "upper_minus_triangular": -421803,
+      "upper_minus_nonprime": -288417
+    },
+    {
+      "B": 1354,
+      "p": 2707,
+      "q": 2711,
+      "triangular_indices": [
+        1352,
+        1354,
+        1356
+      ],
+      "nonprime_cutoffs": [
+        1352,
+        1354,
+        1356
+      ],
+      "prime_prefixes": [
+        488774,
+        491481,
+        494192
+      ],
+      "triangular_minus_nonprime": 133386,
+      "upper_minus_triangular": -425854,
+      "upper_minus_nonprime": -292468
+    },
+    {
+      "B": 1375,
+      "p": 2749,
+      "q": 2753,
+      "triangular_indices": [
+        1373,
+        1375,
+        1377
+      ],
+      "nonprime_cutoffs": [
+        1372,
+        1375,
+        1377
+      ],
+      "prime_prefixes": [
+        507825,
+        510574,
+        513327
+      ],
+      "triangular_minus_nonprime": 137487,
+      "upper_minus_triangular": -435426,
+      "upper_minus_nonprime": -297939
+    },
+    {
+      "B": 1417,
+      "p": 2833,
+      "q": 2837,
+      "triangular_indices": [
+        1415,
+        1417,
+        1419
+      ],
+      "nonprime_cutoffs": [
+        1415,
+        1417,
+        1419
+      ],
+      "prime_prefixes": [
+        535671,
+        538504,
+        541341
+      ],
+      "triangular_minus_nonprime": 141676,
+      "upper_minus_triangular": -466149,
+      "upper_minus_nonprime": -324473
+    },
+    {
+      "B": 1477,
+      "p": 2953,
+      "q": 2957,
+      "triangular_indices": [
+        1475,
+        1477,
+        1479
+      ],
+      "nonprime_cutoffs": [
+        1475,
+        1477,
+        1479
+      ],
+      "prime_prefixes": [
+        576011,
+        578964,
+        581921
+      ],
+      "triangular_minus_nonprime": 156108,
+      "upper_minus_triangular": -512539,
+      "upper_minus_nonprime": -356431
+    },
+    {
+      "B": 1519,
+      "p": 3037,
+      "q": 3041,
+      "triangular_indices": [
+        1517,
+        1519,
+        1521
+      ],
+      "nonprime_cutoffs": [
+        1517,
+        1519,
+        1521
+      ],
+      "prime_prefixes": [
+        605877,
+        608914,
+        611955
+      ],
+      "triangular_minus_nonprime": 166551,
+      "upper_minus_triangular": -545526,
+      "upper_minus_nonprime": -378975
+    },
+    {
+      "B": 1540,
+      "p": 3079,
+      "q": 3083,
+      "triangular_indices": [
+        1538,
+        1540,
+        1542
+      ],
+      "nonprime_cutoffs": [
+        1538,
+        1540,
+        1542
+      ],
+      "prime_prefixes": [
+        621132,
+        624211,
+        627294
+      ],
+      "triangular_minus_nonprime": 169605,
+      "upper_minus_triangular": -562359,
+      "upper_minus_nonprime": -392754
+    },
+    {
+      "B": 1594,
+      "p": 3187,
+      "q": 3191,
+      "triangular_indices": [
+        1592,
+        1594,
+        1596
+      ],
+      "nonprime_cutoffs": [
+        1592,
+        1594,
+        1596
+      ],
+      "prime_prefixes": [
+        655549,
+        658736,
+        661927
+      ],
+      "triangular_minus_nonprime": 182109,
+      "upper_minus_triangular": -612479,
+      "upper_minus_nonprime": -430370
+    },
+    {
+      "B": 1660,
+      "p": 3319,
+      "q": 3323,
+      "triangular_indices": [
+        1658,
+        1660,
+        1662
+      ],
+      "nonprime_cutoffs": [
+        1658,
+        1660,
+        1662
+      ],
+      "prime_prefixes": [
+        707517,
+        710836,
+        714159
+      ],
+      "triangular_minus_nonprime": 198297,
+      "upper_minus_triangular": -667794,
+      "upper_minus_nonprime": -469497
+    },
+    {
+      "B": 1672,
+      "p": 3343,
+      "q": 3347,
+      "triangular_indices": [
+        1670,
+        1672,
+        1674
+      ],
+      "nonprime_cutoffs": [
+        1670,
+        1672,
+        1674
+      ],
+      "prime_prefixes": [
+        720819,
+        724162,
+        727509
+      ],
+      "triangular_minus_nonprime": 203296,
+      "upper_minus_triangular": -674466,
+      "upper_minus_nonprime": -471170
+    },
+    {
+      "B": 1729,
+      "p": 3457,
+      "q": 3461,
+      "triangular_indices": [
+        1727,
+        1729,
+        1731
+      ],
+      "nonprime_cutoffs": [
+        1727,
+        1729,
+        1731
+      ],
+      "prime_prefixes": [
+        761455,
+        764912,
+        768373
+      ],
+      "triangular_minus_nonprime": 213538,
+      "upper_minus_triangular": -730673,
+      "upper_minus_nonprime": -517135
+    },
+    {
+      "B": 1765,
+      "p": 3529,
+      "q": 3533,
+      "triangular_indices": [
+        1763,
+        1765,
+        1767
+      ],
+      "nonprime_cutoffs": [
+        1763,
+        1765,
+        1767
+      ],
+      "prime_prefixes": [
+        796317,
+        799846,
+        803379
+      ],
+      "triangular_minus_nonprime": 222271,
+      "upper_minus_triangular": -758649,
+      "upper_minus_nonprime": -536378
+    },
+    {
+      "B": 1807,
+      "p": 3613,
+      "q": 3617,
+      "triangular_indices": [
+        1805,
+        1807,
+        1809
+      ],
+      "nonprime_cutoffs": [
+        1805,
+        1807,
+        1809
+      ],
+      "prime_prefixes": [
+        839057,
+        842670,
+        846287
+      ],
+      "triangular_minus_nonprime": 231208,
+      "upper_minus_triangular": -790858,
+      "upper_minus_nonprime": -559650
+    },
+    {
+      "B": 1837,
+      "p": 3673,
+      "q": 3677,
+      "triangular_indices": [
+        1835,
+        1837,
+        1839
+      ],
+      "nonprime_cutoffs": [
+        1835,
+        1837,
+        1839
+      ],
+      "prime_prefixes": [
+        868151,
+        871824,
+        875501
+      ],
+      "triangular_minus_nonprime": 236673,
+      "upper_minus_triangular": -816379,
+      "upper_minus_nonprime": -579706
+    },
+    {
+      "B": 1849,
+      "p": 3697,
+      "q": 3701,
+      "triangular_indices": [
+        1847,
+        1849,
+        1851
+      ],
+      "nonprime_cutoffs": [
+        1846,
+        1849,
+        1851
+      ],
+      "prime_prefixes": [
+        879192,
+        882889,
+        886590
+      ],
+      "triangular_minus_nonprime": 238520,
+      "upper_minus_triangular": -827436,
+      "upper_minus_nonprime": -588916
+    },
+    {
+      "B": 1897,
+      "p": 3793,
+      "q": 3797,
+      "triangular_indices": [
+        1895,
+        1897,
+        1899
+      ],
+      "nonprime_cutoffs": [
+        1895,
+        1897,
+        1899
+      ],
+      "prime_prefixes": [
+        920293,
+        924086,
+        927883
+      ],
+      "triangular_minus_nonprime": 251637,
+      "upper_minus_triangular": -876167,
+      "upper_minus_nonprime": -624530
+    },
+    {
+      "B": 1924,
+      "p": 3847,
+      "q": 3851,
+      "triangular_indices": [
+        1922,
+        1924,
+        1926
+      ],
+      "nonprime_cutoffs": [
+        1922,
+        1924,
+        1926
+      ],
+      "prime_prefixes": [
+        943163,
+        947010,
+        950861
+      ],
+      "triangular_minus_nonprime": 257358,
+      "upper_minus_triangular": -904840,
+      "upper_minus_nonprime": -647482
+    },
+    {
+      "B": 1939,
+      "p": 3877,
+      "q": 3881,
+      "triangular_indices": [
+        1937,
+        1939,
+        1941
+      ],
+      "nonprime_cutoffs": [
+        1937,
+        1939,
+        1941
+      ],
+      "prime_prefixes": [
+        958577,
+        962454,
+        966335
+      ],
+      "triangular_minus_nonprime": 261222,
+      "upper_minus_triangular": -918376,
+      "upper_minus_nonprime": -657154
+    },
+    {
+      "B": 1954,
+      "p": 3907,
+      "q": 3911,
+      "triangular_indices": [
+        1952,
+        1954,
+        1956
+      ],
+      "nonprime_cutoffs": [
+        1952,
+        1954,
+        1956
+      ],
+      "prime_prefixes": [
+        970224,
+        974131,
+        978042
+      ],
+      "triangular_minus_nonprime": 265122,
+      "upper_minus_triangular": -935904,
+      "upper_minus_nonprime": -670782
+    },
+    {
+      "B": 1960,
+      "p": 3919,
+      "q": 3923,
+      "triangular_indices": [
+        1958,
+        1960,
+        1962
+      ],
+      "nonprime_cutoffs": [
+        1958,
+        1960,
+        1962
+      ],
+      "prime_prefixes": [
+        981959,
+        985878,
+        989801
+      ],
+      "triangular_minus_nonprime": 265122,
+      "upper_minus_triangular": -935902,
+      "upper_minus_nonprime": -670780
+    },
+    {
+      "B": 2065,
+      "p": 4129,
+      "q": 4133,
+      "triangular_indices": [
+        2063,
+        2065,
+        2067
+      ],
+      "nonprime_cutoffs": [
+        2062,
+        2065,
+        2067
+      ],
+      "prime_prefixes": [
+        1082428,
+        1086557,
+        1090690
+      ],
+      "triangular_minus_nonprime": 293292,
+      "upper_minus_triangular": -1046588,
+      "upper_minus_nonprime": -753296
+    },
+    {
+      "B": 2077,
+      "p": 4153,
+      "q": 4157,
+      "triangular_indices": [
+        2075,
+        2077,
+        2079
+      ],
+      "nonprime_cutoffs": [
+        2075,
+        2077,
+        2079
+      ],
+      "prime_prefixes": [
+        1094829,
+        1098982,
+        1103139
+      ],
+      "triangular_minus_nonprime": 295361,
+      "upper_minus_triangular": -1059021,
+      "upper_minus_nonprime": -763660
+    },
+    {
+      "B": 2224,
+      "p": 4447,
+      "q": 4451,
+      "triangular_indices": [
+        2222,
+        2224,
+        2226
+      ],
+      "nonprime_cutoffs": [
+        2222,
+        2224,
+        2226
+      ],
+      "prime_prefixes": [
+        1236380,
+        1240827,
+        1245278
+      ],
+      "triangular_minus_nonprime": 336042,
+      "upper_minus_triangular": -1233373,
+      "upper_minus_nonprime": -897331
+    },
+    {
+      "B": 2257,
+      "p": 4513,
+      "q": 4517,
+      "triangular_indices": [
+        2255,
+        2257,
+        2259
+      ],
+      "nonprime_cutoffs": [
+        2255,
+        2257,
+        2259
+      ],
+      "prime_prefixes": [
+        1272162,
+        1276675,
+        1281192
+      ],
+      "triangular_minus_nonprime": 345012,
+      "upper_minus_triangular": -1271478,
+      "upper_minus_nonprime": -926466
+    },
+    {
+      "B": 2260,
+      "p": 4519,
+      "q": 4523,
+      "triangular_indices": [
+        2258,
+        2260,
+        2262
+      ],
+      "nonprime_cutoffs": [
+        2258,
+        2260,
+        2262
+      ],
+      "prime_prefixes": [
+        1281192,
+        1285711,
+        1290234
+      ],
+      "triangular_minus_nonprime": 345012,
+      "upper_minus_triangular": -1269219,
+      "upper_minus_nonprime": -924207
+    },
+    {
+      "B": 2320,
+      "p": 4639,
+      "q": 4643,
+      "triangular_indices": [
+        2318,
+        2320,
+        2322
+      ],
+      "nonprime_cutoffs": [
+        2318,
+        2320,
+        2322
+      ],
+      "prime_prefixes": [
+        1336090,
+        1340729,
+        1345372
+      ],
+      "triangular_minus_nonprime": 365599,
+      "upper_minus_triangular": -1351631,
+      "upper_minus_nonprime": -986032
+    },
+    {
+      "B": 2365,
+      "p": 4729,
+      "q": 4733,
+      "triangular_indices": [
+        2363,
+        2365,
+        2367
+      ],
+      "nonprime_cutoffs": [
+        2363,
+        2365,
+        2367
+      ],
+      "prime_prefixes": [
+        1392182,
+        1396911,
+        1401644
+      ],
+      "triangular_minus_nonprime": 379667,
+      "upper_minus_triangular": -1400884,
+      "upper_minus_nonprime": -1021217
+    },
+    {
+      "B": 2395,
+      "p": 4789,
+      "q": 4793,
+      "triangular_indices": [
+        2393,
+        2395,
+        2397
+      ],
+      "nonprime_cutoffs": [
+        2392,
+        2395,
+        2397
+      ],
+      "prime_prefixes": [
+        1420724,
+        1425513,
+        1430306
+      ],
+      "triangular_minus_nonprime": 393961,
+      "upper_minus_triangular": -1443697,
+      "upper_minus_nonprime": -1049736
+    },
+    {
+      "B": 2407,
+      "p": 4813,
+      "q": 4817,
+      "triangular_indices": [
+        2405,
+        2407,
+        2409
+      ],
+      "nonprime_cutoffs": [
+        2405,
+        2407,
+        2409
+      ],
+      "prime_prefixes": [
+        1439906,
+        1444719,
+        1449536
+      ],
+      "triangular_minus_nonprime": 396360,
+      "upper_minus_triangular": -1453309,
+      "upper_minus_nonprime": -1056949
+    },
+    {
+      "B": 2485,
+      "p": 4969,
+      "q": 4973,
+      "triangular_indices": [
+        2483,
+        2485,
+        2487
+      ],
+      "nonprime_cutoffs": [
+        2483,
+        2485,
+        2487
+      ],
+      "prime_prefixes": [
+        1523215,
+        1528184,
+        1533157
+      ],
+      "triangular_minus_nonprime": 420812,
+      "upper_minus_triangular": -1560671,
+      "upper_minus_nonprime": -1139859
+    },
+    {
+      "B": 2500,
+      "p": 4999,
+      "q": 5003,
+      "triangular_indices": [
+        2498,
+        2500,
+        2502
+      ],
+      "nonprime_cutoffs": [
+        2498,
+        2500,
+        2502
+      ],
+      "prime_prefixes": [
+        1543137,
+        1548136,
+        1553139
+      ],
+      "triangular_minus_nonprime": 420812,
+      "upper_minus_triangular": -1578114,
+      "upper_minus_nonprime": -1157302
+    }
+  ]
+}

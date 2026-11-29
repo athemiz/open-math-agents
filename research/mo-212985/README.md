@@ -326,3 +326,7 @@ The new prime bracket excludes the triangular nonprime prefix at cutoff 58,350,8
 ## Prime divisors near the end of a prefix and neighborhoods of an exact triple
 
 The second preceding prime divides a triangular prime prefix exactly at 2+3+5=10, which is skipped by the nonprime sums. Every hypothetical further triple has a certified upper cutoff above 254,683,531. A separate result gives bilateral approximate returns on a polynomial scale and lower bounds on the distance to the two lower sequences at intervening ranks. [Divisor classification](tail241_prime_divisors.md) · [Signed near and distant prefixes](SymmetricReturnsAroundAHit.md) · [Exact adjacent blocks](jump240_adjacent_nonprime_blocks.md) · [Changes of the two cutoffs](phase240_overshoot.md).
+
+## Local lines through exact hits in all three rank coordinates
+
+Any sufficiently high cluster inside a polynomial window of upper prime ranks must lie on one line in prime rank, triangular index and nonprime rank. The finite determinant, moment and parity tests have Lean proofs. At stride one, two matching triangular and nonprime blocks force four consecutive composites and leave a positive central discrepancy equal to the prime sum through the middle cutoff. [Local lines and exceptional windows](exact242_rank_lines.md) · [Complete stride-one classification](TwoPrimeJumpsInThreeProgressions.md).
