@@ -438,3 +438,7 @@ The lower certificate covers every nonprime cutoff strictly after 419,791,181 th
 ## Two distinct prime divisors at triangular nonprime prefixes
 
 At every genuine triangular nonprime cutoff from 4 onward, two of four specified coprime factors each have a prime divisor greater than 5. Both separate sequences of triangular prefixes also satisfy a growing lower bound on two prime factors. At actual prime/nonprime overlaps with one further square, a Lean proof and S-unit computations exclude additional supports. [Unrestricted lower-prefix result](prime-nonprime-nov29/FourFactorsAtActualPrefixes.md) · [One-square branch](prime-nonprime-nov29/SmoothPrimeFactorsAtOneOuterSquare.md).
+
+## Rational directions at genuine prime cutoffs
+
+The first prime sum reaching a triangular nonprime prefix determines two rational ratios. In each octave of the upper ratio, only a subpolynomial number of pairs have both reduced denominators bounded by a fixed power of that ratio. The proof also counts actual exceptional indices in fixed Pell and exponential families. A separate Lean theorem gives an exact spacing inequality when two triangular nonprime prefixes cross exactly one prime. [Rational directions](centro-comum-nov29/RationalDirections.md) · [Uniform smooth expansion](centro-comum-nov29/FullExpansion.md) · [Spacing across primes](spacing-new-nov29/LowerHitsInPrimeGaps.md).

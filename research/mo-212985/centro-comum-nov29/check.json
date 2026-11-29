@@ -1,0 +1,84 @@
+{
+  "finite": {
+    "k": 1,
+    "y": 1,
+    "minimumNumerator": 7,
+    "maximumNumerator": "1000000000000000000000000000001",
+    "levels": 137,
+    "survivors": 0
+  },
+  "known": {
+    "t": 7,
+    "B": 9,
+    "p": 11,
+    "value": 28,
+    "geometry": {
+      "k": "2",
+      "x": "15",
+      "y": "15",
+      "z": "23",
+      "lowerGcd": "1",
+      "upperGcd": "1",
+      "isInRange": false,
+      "inside": true,
+      "reject": false,
+      "diagnostic": {
+        "difference": 0.51525067309201,
+        "tolerance": 0.7732731533482877
+      }
+    }
+  },
+  "primeSumsRecomputedWithDelegliseRivat": true,
+  "verified": [
+    {
+      "label": "known exact lower coincidence and first upper crossing",
+      "t": "18804014192964",
+      "B": "19124668901030",
+      "p": "106016100865679",
+      "target": "176795474884605178120649130",
+      "lowerResidual": "0",
+      "upperResidual": "38766980862476",
+      "requiredUpperMassRatioFits": true,
+      "geometry": {
+        "k": "320654708066",
+        "x": "37608028385929",
+        "y": "37608028385929",
+        "z": "212032201731359",
+        "lowerGcd": "1",
+        "upperGcd": "1",
+        "isInRange": true,
+        "inside": true,
+        "reject": false,
+        "diagnostic": {
+          "difference": 0.0005531985919757347,
+          "tolerance": 0.017117514848193648
+        }
+      }
+    },
+    {
+      "label": "excluded arithmetic direction with a genuine prime p and even B",
+      "t": "116577069561187",
+      "B": "118442302674166",
+      "p": "676147003454887",
+      "target": "6795106573736974566903205078",
+      "lowerResidual": "-718990233016022602947008",
+      "upperResidual": "46953223331031140242912",
+      "requiredUpperMassRatioFits": true,
+      "geometry": {
+        "k": "1",
+        "x": "125",
+        "y": "5",
+        "z": "29",
+        "lowerGcd": "1865233112979",
+        "upperGcd": "46630827824475",
+        "isInRange": true,
+        "inside": false,
+        "reject": true,
+        "diagnostic": {
+          "difference": 0.10485256677948425,
+          "tolerance": 0.015533588467246166
+        }
+      }
+    }
+  ]
+}
