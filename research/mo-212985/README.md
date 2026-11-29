@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 1,604,393,353,172,780**. The three sums giving 28 end at 7 among positive integers, 9 among positive nonprimes and 11 among primes. The continuous computational search reaches **630,386,234,177,496,617,696,922,238**. Both bounds are inclusive. Unrestricted uniqueness remains open. [Latest Lean proof](UpperJumpAndSecondLowerInterval.md) · [Continuous search](ContinuousCoverage36100.md) · [All-height divisibility results](legendre235_rank_note.md).
+Lean proves that **28 is the only common value through 1,604,393,353,172,780**. The three sums giving 28 end at 7 among positive integers, 9 among positive nonprimes and 11 among primes. The continuous computational search reaches **630,386,234,177,496,617,696,922,238**. Both bounds are inclusive. Without any bound, 28 is the only triangular prime sum divisible by its penultimate prime summand. Unrestricted triple uniqueness remains open. [Latest Lean interval](UpperJumpAndSecondLowerInterval.md) · [Continuous search](ContinuousCoverage36100.md) · [Penultimate prime theorem](PreviousPrimeOfATriangularPrimeSum.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -314,3 +314,7 @@ Among triangular nonprime prefixes, the penultimate lower prime divides the valu
 ## A certified prime jump extends official uniqueness through 1,604,393,353,172,780
 
 A kernel computation of actual prime sums at consecutive integer cutoffs excludes the triangular nonprime value 813,577,626,225,078. Another eight lower certificates eliminate 15,827,187 nonprime prefixes up to the next pair. The exact singleton theorem now reaches 1,604,393,353,172,780, inclusive. [Proof and reproduction](UpperJumpAndSecondLowerInterval.md).
+
+## The predecessor prime characterizes 28 without a height bound
+
+If the prime prefix through p is triangular, the largest prime strictly below p divides that prefix precisely when p=11, giving q=t=7 and value 28. Lean checks the full classification. A separate factorization excludes any terminal prime divisor of the interval sum when 8(B−t)²+1 is square at a prospective further hit. [All-height predecessor theorem](PreviousPrimeOfATriangularPrimeSum.md) · [Interval sum and its preceding prime jump](legendre235_terminal_cofactor.md).

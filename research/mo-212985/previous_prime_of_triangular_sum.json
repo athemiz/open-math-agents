@@ -1,0 +1,22 @@
+{
+  "limit_exclusive": 1000,
+  "primes": 168,
+  "hits": [
+    {
+      "p": 11,
+      "predecessor": 7,
+      "sum": 28,
+      "triangular_index": 7
+    }
+  ],
+  "nontriangular_control": {
+    "p": 8269,
+    "predecessor": 8263,
+    "sum": 3982766,
+    "quotient": 482,
+    "triangular_bracket": [
+      3980431,
+      3983253
+    ]
+  }
+}
