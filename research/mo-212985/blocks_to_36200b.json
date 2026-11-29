@@ -1,0 +1,11 @@
+{
+  "start_exclusive": 36100000000000,
+  "end_inclusive": 36200000000000,
+  "width": 2048,
+  "workers": 2,
+  "primes_in_interval": 3203204768,
+  "nonprime_sum_at_end": "633885438327708999026813890",
+  "rejected_blocks": 48827572,
+  "inspected_blocks": 554,
+  "hits": []
+}

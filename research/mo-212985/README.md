@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 3,603,538,956,517,304**. The three sums giving 28 end at 7 among positive integers, 9 among positive nonprimes and 11 among primes. The continuous computational search reaches **630,386,234,177,496,617,696,922,238**. Both bounds are inclusive. Unrestricted uniqueness remains open. [Latest Lean interval](ThirdLowerInterval.md) · [Continuous coverage](ContinuousCoverage36100.md) · [Predecessor divisibility theorem](PreviousPrimeOfATriangularPrimeSum.md).
+Lean proves that 28 is the unique common value through 3,603,538,956,517,304 inclusive. Two finite search methods and independent endpoint checks give the computational bound 633,885,438,327,708,999,026,813,890. The unrestricted conjecture remains open. [Formal certificate](ThirdLowerInterval.md) · [Computational coverage](ContinuousCoverage36200.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -334,3 +334,7 @@ Any sufficiently high cluster inside a polynomial window of upper prime ranks mu
 ## Prime-power differences with no upper cutoff on the later value
 
 Lean proves that every later triangular prime prefix has at least two distinct prime divisors in its difference from 28 or from 10, when that difference is positive. For the 21 registered lower pairs, the only later triangular nonprime pair at a prime-power distance is (1,28). None of the ten listed upper pairs has a later triangular prime-prefix partner at such a distance. [Classification](difference243_prime_power_differences.md) · [One-sided search and independent brackets](UnboundedPartnersOfKnownPrefixes.md).
+
+## All lower pairs through 36.2 trillion and ratios at one triangular pivot
+
+A block scan and a prime-gap scan found zero new triangular nonprime sums in the additional 100 billion cutoff positions. The previously unexamined stretch in the lower-pair inventory has also been checked. Exactly 21 lower pairs occur through 36.2 trillion. For every lower pair above 28, in any range, each pair of the five specified growth and density ratios is multiplicatively independent. [Coverage record](ContinuousCoverage36200.md) · [All-height ratio theorem and proof](PrimeDensityAtThePivot.md).
