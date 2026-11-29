@@ -250,3 +250,7 @@ If the sum of primes between the lower nonprime cutoff and the upper prime endpo
 ## A lower bound of 378 digits for a power-of-two interval sum
 
 At a triple coincidence, a power-of-two sum of the primes between the two endpoints has exponent at least 1253. Two independent enumerations agreed at each of the 291 eligible exponents from 89 through 1249. A separate audit enumerates the norm solutions for each of the 13 positive prime-sum and nonprime-sum coincidences in the cited OEIS record. Only 28 attains its true lower endpoint among these entries. [Derivation and reproducible search](DyadicPrimeIntervalBound.md) · [Audit of the 13 known coincidences](auditoria_normas_a154587.md).
+
+## Continuous coverage through the next forty billion upper endpoints
+
+Two separate sieves checked all 1,214,441,666 prime sums in the next block. No additional sum was triangular. Both endpoint prime counts and both prime sums were independently verified, giving bounded uniqueness of 28 through 627,360,196,888,738,959,883,864,195 inclusive. [Proof and reproduction](upper_prime_40b/UpperPrimeFortyBillion.md) · [Combined continuous coverage](ContinuousCoverage.md).

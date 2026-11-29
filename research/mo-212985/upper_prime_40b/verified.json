@@ -1,0 +1,36 @@
+{
+  "start_exclusive": 201678873037097,
+  "end_inclusive": 201718873037097,
+  "start_prime_count": 6321402304876,
+  "end_prime_count": 6322616746542,
+  "primes_examined": 1214441666,
+  "start_prime_sum": "627115245372838337261172863",
+  "end_prime_sum": "627360196888738959883864195",
+  "final_sum_independently_checked_by_lmo": true,
+  "first_prime_examined": 201678873037121,
+  "last_prime_examined": 201718873037093,
+  "start_triangle_bracket": {
+    "lower": "627115245372836225049307110",
+    "upper": "627115245372871640166005290",
+    "above_lower": "2112211865753",
+    "below_upper": "33302904832427"
+  },
+  "end_triangle_bracket": {
+    "lower": "627360196888704345545335753",
+    "upper": "627360196888739767577939451",
+    "above_lower": "34614338528442",
+    "below_upper": "807694075256"
+  },
+  "triangular_prime_sums_in_extension": [],
+  "sha256": {
+    "previous_boundary.json": "41c1a91f40c05d2e184a548ee66fdb521299b79090698e2ae65905e92633c0f5",
+    "segmented.json": "5441aba51e57b78943579df2d39ac0f15591571d1bf6f17313e1d96780539627",
+    "ceiling.json": "63621fd624043a646f4c454dcf38fcba9e99c2354a6e40d7a854bbc6afa20558",
+    "endpoint_counts.json": "c139585b30bca9c7b5a37c12bcde9f69bf2016596b20c6a0b3bb952974165a34",
+    "endpoint_sums_dr_separate.json": "f9a6b5a9f3f9253235b991bd7bae289c1178bb27cc7f145195b4ba7c578188da",
+    "segmented_triangle.go": "1f34e3f6f686eba2431b9f9c6aaceb65bd479ff786ac170b986d1b3611d3aa57",
+    "ceiling_triangle.go": "b1da5c8693dbf5b03f576f9e674bcdb4abb2794a4dd5b993b5ab070b72480376",
+    "verify.py": "3ab6826dc8a54f70ca2f53d1879026fedc086876e8f10f5014832fa8c38ce83c",
+    "endpoint_sums.json": "30785e1c397430bef0eac9f68d3c7a1278eee768d514cb966637893ccf1acef1"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "start_inclusive": 201678873037098,
+  "target_end_inclusive": 201718873037097,
+  "verified_end_inclusive": 201718873037097,
+  "complete": true,
+  "anchor_index": 201678873037097,
+  "anchor_prime_sum": "627115245372838337261172863",
+  "anchor_prime_count": 6321402304876,
+  "anchor_triangular_ceiling": 35415116698180,
+  "anchor_triangular_slack": 33302904832427,
+  "first_prime_in_interval": 201678873037121,
+  "first_prime_sum_in_interval": "627115245373040016134209984",
+  "last_prime_in_interval": 201718873037093,
+  "prime_sum_at_end": "627360196888738959883864195",
+  "prime_count_at_end": 6322616746542,
+  "primes_in_interval": 1214441666,
+  "triangular_ceiling_at_end": 35422032603698,
+  "triangular_slack_at_end": 807694075256,
+  "triangular_advances_of_five": 370744478,
+  "triangular_advances_of_six": 843697188,
+  "other_triangular_advances": 0,
+  "triangular_hits": []
+}
