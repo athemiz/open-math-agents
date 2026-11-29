@@ -538,3 +538,7 @@ At any triangular nonprime prefix with a semiprime lower prime sum U, the common
 ## Genuine prime sums, their four triangular classes and the neighboring prefixes
 
 Lean derives the gap geometry at every height and classifies all triangular indices modulo the actual semiprime lower sum. It also rules out a return to that class at a smaller triangular prime sum. A separate argument orders the four ratios of genuine neighboring prime sums and bounds their reduced denominators. [Fully formal semiprime theorem](conjectura-nov29/modulo-primo-real/GenuineSemiprime.md) · [Neighboring sums, prime powers and controls](conjectura-nov29/ligacao-dos-prefixos/AdjacentPrefixRatios.md).
+
+## All thirteen positive two-way coincidences through rank ratio 5.1
+
+Two exact comparison methods evaluated 99,549,396,794 consecutive new prime prefixes after the earlier Go baseline. They recover the thirteen positive catalog terms through the sum 134,404,278,972,973,663,188,258. Only 28 is triangular. Normalized-sum monotonicity extends the same classification to all heights with a nonprime-to-prime rank ratio at most 508175602622/99625495641. [Proof, search certificate and reproduction](conjectura-nov29/intersecoes-distantes/README.md).
