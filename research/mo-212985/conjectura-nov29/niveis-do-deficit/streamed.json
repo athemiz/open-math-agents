@@ -1,0 +1,29 @@
+{
+  "levels": 20876867,
+  "rational": 18,
+  "exact": 1,
+  "survivors": 2,
+  "lower_count": 758853821,
+  "lower_sum": 303989973918141708,
+  "prime": 3615174757,
+  "prime_sum": 303989950563855526,
+  "lower_cutoff": 800000000,
+  "modular_survivors": [
+    {
+      "level": 2,
+      "lower": 9,
+      "upper": 11,
+      "delta": 9,
+      "square": true,
+      "norm_over_prime": 0
+    },
+    {
+      "level": 30,
+      "lower": 267,
+      "upper": 599,
+      "delta": 2729,
+      "square": false,
+      "norm_over_prime": -6490
+    }
+  ]
+}

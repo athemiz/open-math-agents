@@ -1,0 +1,54 @@
+{
+  "numeratorLimit": 4,
+  "jitter": 5,
+  "localRadius": 32,
+  "p": 105211,
+  "t": 31624,
+  "B": 33348,
+  "target": 500054500,
+  "lowerRadius": 325,
+  "upperRadius": 7014,
+  "lowerSwaps": [
+    {
+      "deleted": 33151,
+      "inserted": 33269,
+      "factors": [
+        17,
+        19,
+        103
+      ]
+    },
+    {
+      "deleted": 33629,
+      "inserted": 33511,
+      "factors": [
+        23,
+        31,
+        47
+      ]
+    }
+  ],
+  "upperSwaps": [
+    {
+      "deleted": 98479,
+      "inserted": 104371,
+      "factors": [
+        29,
+        59,
+        61
+      ]
+    },
+    {
+      "deleted": 111323,
+      "inserted": 105431,
+      "factors": [
+        19,
+        31,
+        179
+      ]
+    }
+  ],
+  "genuinePrime": 500048608,
+  "genuineComplement": 500054618,
+  "distinctQuotientProbes": 6444
+}
