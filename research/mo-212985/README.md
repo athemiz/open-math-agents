@@ -570,3 +570,7 @@ Each of the 19 missed triangular targets in the lower catalog has a prime-modulu
 ## Uniqueness through 1,076,827,307,225,469,958,184,320,139
 
 Two exact scans agree that none of the 30,111,015,122 new prime prefixes is triangular. One uses a continued-fraction approximation to restrict positions within each block. Separate prime-sum and prime-count evaluations verify the endpoints. A second triple would require a nonprime-to-prime rank ratio greater than 5.53211548. [Proof, computational certificate and replay](conjectura-nov29/cruzamentos-triangulares-primos/README.md).
+
+## Divisibility and a quadratic test using the genuine lower cutoff
+
+All 19 missed lower targets in the catalog admit a prime-modulus certificate at an immediate neighbor of the upper crossing. The cases formerly requiring 28 and 52 steps use the lower prime sum transported to a divisor of the full triangular sum at the nonprime cutoff. The note also bounds the number of triangular indices that can evade all prime-modulus tests from five families. A separate square test on the product of the two cutoff totals removes 11 of 12 nontriangular prime/nonprime overlaps. Counting formal errors with the actual increments fixed quantifies the absolute prime-sum information still needed. [Immediate witnesses and general estimates](conjectura-nov29/duas-fatoracoes-reais/ResiduosDosDoisCortes.md) · [Square test](conjectura-nov29/acoplamento-dos-extremos/DefeitoQuadratico.md) · [Compatible errors in growing neighborhoods](conjectura-nov29/erros-nos-vizinhos/README.md).
