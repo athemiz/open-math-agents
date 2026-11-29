@@ -2,6 +2,8 @@
 
 The only common value through **633,885,438,327,708,999,026,813,890** inclusive is 28. There are 21 triangular nonprime-prefix sums through a lower cutoff of 36.2 trillion. The latest two searches covered the remaining lower-pair gap above 36 trillion and 96,796,795,232 additional nonprime cutoffs beyond 36.1 trillion. Both searches found zero new triangular nonprime-prefix sums. [Computational verification](ContinuousCoverage36200.md) · [Earlier interval](ContinuousCoverage36100.md)
 
+The kernel-checked uniqueness theorem reaches **4,720,790,338,332,705**, inclusive. [Lean theorem and reproduction](HundredMillionLowerCutoff.md)
+
 Earlier extensions covered another billion lower endpoints, then successive groups of 303,607,101, 607,208,009, 1,214,441,666 and 32,601,017 prime sums. The last of those upper-prefix searches reached 627,366,773,146,652,585,339,346,584. [First extension](RationalCrossings.md) · [Second extension](UpperPrimeSearchContinuation.md) · [Forty-billion-position extension](upper_prime_40b/UpperPrimeFortyBillion.md) · [Checks on the earlier frontier](ExactPrefixEnvelopes.md)
 
 For every integer value $1\le Y\le626{,}896{,}719{,}621{,}498{,}971{,}437{,}630{,}595$, the only common value of the triangular, prime-prefix and positive-nonprime-prefix sums is 28. Here 1 counts as a nonprime. This is a finite computation. The companion Lean theorem covers all values through 8,729,068,693,022. [Combined computational record](cobertura_36t.json), [Lean certificate](CertificadoDezesseis.lean)

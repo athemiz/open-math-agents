@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that 28 is the unique common value through 3,603,538,956,517,304 inclusive. Two finite search methods and independent endpoint checks give the computational bound 633,885,438,327,708,999,026,813,890. The unrestricted conjecture remains open. [Formal certificate](ThirdLowerInterval.md) · [Computational coverage](ContinuousCoverage36200.md).
+Lean proves that **28 is the only common value through 4,720,790,338,332,705**. Two finite search methods and independent endpoint checks give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Formal theorem](HundredMillionLowerCutoff.md) · [Computational coverage](ContinuousCoverage36200.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -338,3 +338,7 @@ Lean proves that every later triangular prime prefix has at least two distinct p
 ## All lower pairs through 36.2 trillion and ratios at one triangular pivot
 
 A block scan and a prime-gap scan found zero new triangular nonprime sums in the additional 100 billion cutoff positions. The previously unexamined stretch in the lower-pair inventory has also been checked. Exactly 21 lower pairs occur through 36.2 trillion. For every lower pair above 28, in any range, each pair of the five specified growth and density ratios is multiplicatively independent. [Coverage record](ContinuousCoverage36200.md) · [All-height ratio theorem and proof](PrimeDensityAtThePivot.md).
+
+## Formal interval through 4,720,790,338,332,705
+
+Lean verifies the two prime prefixes around the candidate at 3,603,538,956,517,305. Seven lower proof modules extend uniqueness through the next 11,924,374 nonprime cutoffs and isolate the following triangular boundary. A separate quotient-table sieve is proved correct for all natural inputs. [Theorem and reproduction](HundredMillionLowerCutoff.md) · [Quotient-table sieve](legendre244_note.md).

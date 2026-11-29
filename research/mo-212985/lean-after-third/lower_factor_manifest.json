@@ -1,0 +1,82 @@
+{
+  "start": 87388600,
+  "end": 99999999,
+  "start_prime_sum": 214844792156995,
+  "end_prime_sum": 279209790387276,
+  "start_nonprime_sum": 3603538956517305,
+  "end_nonprime_sum": 4720790159612724,
+  "primes": 687025,
+  "factor_candidates": 328621,
+  "parts": [
+    {
+      "module": "FaixaAposTerceiroParte1",
+      "start": 87388600,
+      "end": 89485752,
+      "initial": 214844792156995,
+      "prime_sum": 224982504573219,
+      "primes": 114632,
+      "factor_candidates": 54824,
+      "sha256": "06e90c02c507b73edb57f37926164a357a6940dd0b16e53a9fbac8d5a1582aad"
+    },
+    {
+      "module": "FaixaAposTerceiroParte2",
+      "start": 89485752,
+      "end": 91582904,
+      "initial": 224982504573219,
+      "prime_sum": 235339975946856,
+      "primes": 114403,
+      "factor_candidates": 54756,
+      "sha256": "9e2fe226b67b85419f671b6220aaabc13fcc930d961567b3c01f173b0e6b50cb"
+    },
+    {
+      "module": "FaixaAposTerceiroParte3",
+      "start": 91582904,
+      "end": 93680056,
+      "initial": 235339975946856,
+      "prime_sum": 245921186897300,
+      "primes": 114230,
+      "factor_candidates": 54703,
+      "sha256": "44602a44b7bfdd943422f960d0f120fa4c7b9ca2bc77142fe0c0bcf38985663a"
+    },
+    {
+      "module": "FaixaAposTerceiroParte4",
+      "start": 93680056,
+      "end": 95777208,
+      "initial": 245921186897300,
+      "prime_sum": 256746507756284,
+      "primes": 114278,
+      "factor_candidates": 54615,
+      "sha256": "a2b488668a7ec6b4a2710ea7d3e4547f523ca6f08c7c479cd8a883a047720677"
+    },
+    {
+      "module": "FaixaAposTerceiroParte5",
+      "start": 95777208,
+      "end": 97874360,
+      "initial": 256746507756284,
+      "prime_sum": 267801892804914,
+      "primes": 114178,
+      "factor_candidates": 54526,
+      "sha256": "de099c6852f8db8d36dad2ca9325ff6036e43382687d33d63810b01cd60e3cfa"
+    },
+    {
+      "module": "FaixaAposTerceiroParte6",
+      "start": 97874360,
+      "end": 99971512,
+      "initial": 267801892804914,
+      "prime_sum": 279055512420007,
+      "primes": 113761,
+      "factor_candidates": 54448,
+      "sha256": "79ed28c3b2ccb22511705608bbe8ecc2faecf7b6eb4f2d14101b877b8d504204"
+    },
+    {
+      "module": "FaixaAposTerceiroParte7",
+      "start": 99971512,
+      "end": 99999999,
+      "initial": 279055512420007,
+      "prime_sum": 279209790387276,
+      "primes": 1543,
+      "factor_candidates": 749,
+      "sha256": "d659670f765f7649b87984bdf45267110327099ffd8cc67e354b6e4f07509aca"
+    }
+  ]
+}

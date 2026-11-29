@@ -1,0 +1,9 @@
+'OMA.S_mo_212985.LowerFactors.Range.AfterThird.through_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterThird.third_skipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterThird.third_lower_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.LowerFactors.Range.AfterThird.certified_through_prime_jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Legendre244ThirdCertifiedInterval 38,558 seconds exit 0

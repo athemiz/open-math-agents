@@ -1,0 +1,153 @@
+{
+  "bootstrap": "Aggregate240SecondEndpoint",
+  "start": 245648639,
+  "end": 372208231,
+  "radius": 19300,
+  "block_width": 262144,
+  "blocks": 483,
+  "sieve_rows": {
+    "module": "Legendre244ThirdRows",
+    "source": "Legendre244ThirdRows.lean",
+    "sha256": "1b9e6d422d272a86d1ba91a1f9846510ddb12a3f3d4f65bbaf084c31121bfbbf",
+    "size_bytes": 16970
+  },
+  "independent_parts": [
+    {
+      "module": "Legendre244ThirdPart001",
+      "source": "Legendre244ThirdPart001.lean",
+      "sha256": "918d6cb83f09f97fad3b0b5c10d54f61cdb1c83b4f2ebf3b8290385851b1a3d3",
+      "size_bytes": 63380,
+      "start": 245648639,
+      "end": 266358015,
+      "initial": 1604393495162324,
+      "result": 1878245931684643,
+      "blocks": 79
+    },
+    {
+      "module": "Legendre244ThirdPart002",
+      "source": "Legendre244ThirdPart002.lean",
+      "sha256": "8e9044888a5f3ea498761aaa0618f2ff7a77b245ff48f8bc3946f6e252971bf1",
+      "size_bytes": 64173,
+      "start": 266358015,
+      "end": 287329535,
+      "initial": 1878245931684643,
+      "result": 2176808668340816,
+      "blocks": 80
+    },
+    {
+      "module": "Legendre244ThirdPart003",
+      "source": "Legendre244ThirdPart003.lean",
+      "sha256": "6c703c915a6e1731515db1f7845abac6108d79f4107d75340bb65693dfb195a9",
+      "size_bytes": 64173,
+      "start": 287329535,
+      "end": 308301055,
+      "initial": 2176808668340816,
+      "result": 2496992134894566,
+      "blocks": 80
+    },
+    {
+      "module": "Legendre244ThirdPart004",
+      "source": "Legendre244ThirdPart004.lean",
+      "sha256": "f6c4ebc3d9b3ff095225cdbeb0dbdcb32f1f3097c39d318aa6c677e88c877dcc",
+      "size_bytes": 64173,
+      "start": 308301055,
+      "end": 329272575,
+      "initial": 2496992134894566,
+      "result": 2838285316023779,
+      "blocks": 80
+    },
+    {
+      "module": "Legendre244ThirdPart005",
+      "source": "Legendre244ThirdPart005.lean",
+      "sha256": "977e7b96f560741d5ef2c878204c7c79e7a2f95854040bfc187735ad6ed8a215",
+      "size_bytes": 64173,
+      "start": 329272575,
+      "end": 350244095,
+      "initial": 2838285316023779,
+      "result": 3201055498385839,
+      "blocks": 80
+    },
+    {
+      "module": "Legendre244ThirdPart006",
+      "source": "Legendre244ThirdPart006.lean",
+      "sha256": "cdbfc406ad17d7e37a40cf661f502384a5fb6902c8fcecde9bf872f4a38bce51",
+      "size_bytes": 64173,
+      "start": 350244095,
+      "end": 371215615,
+      "initial": 3201055498385839,
+      "result": 3584824953532535,
+      "blocks": 80
+    },
+    {
+      "module": "Legendre244ThirdPart007",
+      "source": "Legendre244ThirdPart007.lean",
+      "sha256": "d5ed1e7c71bc37be6f498e5e4631d8c55ac60293a92d40e154fc9c7cf0a8f6a4",
+      "size_bytes": 3905,
+      "start": 371215615,
+      "end": 372208231,
+      "initial": 3584824953532535,
+      "result": 3603539176047851,
+      "blocks": 4
+    }
+  ],
+  "linked_endpoint": {
+    "module": "Legendre244ThirdEndpoint",
+    "source": "Legendre244ThirdEndpoint.lean",
+    "sha256": "4b489db7d4b78dffa75f9db01110079dbc067f9c62be0243e3acfa0961584adb",
+    "size_bytes": 871
+  },
+  "bracket": {
+    "module": "Legendre244ThirdBracket",
+    "source": "Legendre244ThirdBracket.lean",
+    "sha256": "83813084a5652f4e748ceb648bfcae8021df14fd5c1ae5a4cb4bda51d48d37be",
+    "size_bytes": 1723
+  },
+  "primesum_sha256": "e9d0ec476a3c04662c953010832f435e9c9d4204c4e0997fac1f7a6d1ace28a0",
+  "anchors": [
+    {
+      "index": 245648639,
+      "deleglise_rivat": 1604393495162324,
+      "lmo": 1604393495162324
+    },
+    {
+      "index": 266358015,
+      "deleglise_rivat": 1878245931684643,
+      "lmo": 1878245931684643
+    },
+    {
+      "index": 287329535,
+      "deleglise_rivat": 2176808668340816,
+      "lmo": 2176808668340816
+    },
+    {
+      "index": 308301055,
+      "deleglise_rivat": 2496992134894566,
+      "lmo": 2496992134894566
+    },
+    {
+      "index": 329272575,
+      "deleglise_rivat": 2838285316023779,
+      "lmo": 2838285316023779
+    },
+    {
+      "index": 350244095,
+      "deleglise_rivat": 3201055498385839,
+      "lmo": 3201055498385839
+    },
+    {
+      "index": 371215615,
+      "deleglise_rivat": 3584824953532535,
+      "lmo": 3584824953532535
+    },
+    {
+      "index": 372208230,
+      "deleglise_rivat": 3603538803839620,
+      "lmo": 3603538803839620
+    },
+    {
+      "index": 372208231,
+      "deleglise_rivat": 3603539176047851,
+      "lmo": 3603539176047851
+    }
+  ]
+}

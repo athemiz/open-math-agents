@@ -1,0 +1,45 @@
+'OMA.S_mo_212985.BitSieve.Certified.Legendre244Rows.rows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+Legendre244ThirdRows 66,409 seconds exit 0
+'OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart007.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Legendre244ThirdPart007 53,726 seconds exit 0
+'OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart001.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Legendre244ThirdPart001 253,091 seconds exit 0
+'OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart002.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Legendre244ThirdPart002 256,428 seconds exit 0
+'OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart003.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Legendre244ThirdPart003 259,867 seconds exit 0
+'OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart004.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Legendre244ThirdPart004 242,014 seconds exit 0
+'OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart005.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Legendre244ThirdPart005 241,802 seconds exit 0
+'OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart006.endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Legendre244ThirdPart006 233,012 seconds exit 0
+Rows and parts 613,225 wall seconds with 3 workers
+'OMA.S_mo_212985.BitSieve.Certified.aggregate_third_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Legendre244ThirdEndpoint 38,423 seconds exit 0
+'OMA.S_mo_212985.BitSieve.Certified.aggregate_third_terminal_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.BitSieve.Certified.aggregate_third_previous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.BitSieve.Certified.aggregate_third_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.BitSieve.Certified.Legendre244Rows.rows_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.BitSieve.aggregate_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.BitSieve.Certified.aggregate_second_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Legendre244ThirdBracket 40,903 seconds exit 0
+Total 692,553 wall seconds

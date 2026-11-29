@@ -1,0 +1,179 @@
+{
+  "manifest_sha256": "54ec36b55f151127716d5bffdf88cde88a186aa7572ae660df9ca052c1844ba7",
+  "modules": [
+    {
+      "module": "Legendre244ThirdRows",
+      "source_sha256": "1b9e6d422d272a86d1ba91a1f9846510ddb12a3f3d4f65bbaf084c31121bfbbf",
+      "object_sha256": "ced61b45b0c5307bfd22cdd73854c75448212f40c5263eafa015a0aa5b7ecdf7",
+      "seconds": 66.409,
+      "exit_code": 0
+    },
+    {
+      "module": "Legendre244ThirdPart001",
+      "source_sha256": "918d6cb83f09f97fad3b0b5c10d54f61cdb1c83b4f2ebf3b8290385851b1a3d3",
+      "object_sha256": "124e6f6420fdc05cadf48bc131ec617fda3386ff05d4a429c5a1ddcbc64a5b82",
+      "seconds": 253.091,
+      "exit_code": 0
+    },
+    {
+      "module": "Legendre244ThirdPart002",
+      "source_sha256": "8e9044888a5f3ea498761aaa0618f2ff7a77b245ff48f8bc3946f6e252971bf1",
+      "object_sha256": "4e66f0f7a58e3c41066173ce08ca1d9a71d00132bfeff2996c3e4262aec0db16",
+      "seconds": 256.428,
+      "exit_code": 0
+    },
+    {
+      "module": "Legendre244ThirdPart003",
+      "source_sha256": "6c703c915a6e1731515db1f7845abac6108d79f4107d75340bb65693dfb195a9",
+      "object_sha256": "c3e8490028658f49f3d9aff360dc52b633a7abf97ab68b303f70d1d377463580",
+      "seconds": 259.867,
+      "exit_code": 0
+    },
+    {
+      "module": "Legendre244ThirdPart004",
+      "source_sha256": "f6c4ebc3d9b3ff095225cdbeb0dbdcb32f1f3097c39d318aa6c677e88c877dcc",
+      "object_sha256": "ed0e363936252abce3d1bfcfb3e86fcfb3712d98cb0965be3cdedf6ea4d6cb5e",
+      "seconds": 242.014,
+      "exit_code": 0
+    },
+    {
+      "module": "Legendre244ThirdPart005",
+      "source_sha256": "977e7b96f560741d5ef2c878204c7c79e7a2f95854040bfc187735ad6ed8a215",
+      "object_sha256": "fb4a5ad53879e8298881507ea7725db8afb72b949efb60758f9c99378be6e606",
+      "seconds": 241.802,
+      "exit_code": 0
+    },
+    {
+      "module": "Legendre244ThirdPart006",
+      "source_sha256": "cdbfc406ad17d7e37a40cf661f502384a5fb6902c8fcecde9bf872f4a38bce51",
+      "object_sha256": "472331b99d67a997b5eb8198225ddb4ea07b72cd1c4ae06394b78e337a8cfbc6",
+      "seconds": 233.012,
+      "exit_code": 0
+    },
+    {
+      "module": "Legendre244ThirdPart007",
+      "source_sha256": "d5ed1e7c71bc37be6f498e5e4631d8c55ac60293a92d40e154fc9c7cf0a8f6a4",
+      "object_sha256": "9d4b591a020cd5672930ca61e58e0ab91991bb90c403d1717c0fe3d491599fab",
+      "seconds": 53.726,
+      "exit_code": 0
+    },
+    {
+      "module": "Legendre244ThirdEndpoint",
+      "source_sha256": "4b489db7d4b78dffa75f9db01110079dbc067f9c62be0243e3acfa0961584adb",
+      "object_sha256": "6c6f0052ac9e1357f4a3e376f15f08f942d3732fde8a6e6014fc24478452d43c",
+      "seconds": 38.423,
+      "exit_code": 0
+    },
+    {
+      "module": "Legendre244ThirdBracket",
+      "source_sha256": "83813084a5652f4e748ceb648bfcae8021df14fd5c1ae5a4cb4bda51d48d37be",
+      "object_sha256": "434beda8b1687f472ad170a023df1a9e61a782603a538f16b099d849213fa7a8",
+      "seconds": 40.903,
+      "exit_code": 0
+    },
+    {
+      "module": "Legendre244ThirdCertifiedInterval",
+      "source_sha256": "17e55bf0d8717b493efd00edebbe146a4b8811c73e4f84d209bac127e45de62e",
+      "object_sha256": "d8b8b55acf92837ad06436bcf18deb9e243a26af046ba034064aa27422e22186",
+      "seconds": 38.558,
+      "exit_code": 0
+    }
+  ],
+  "prime_certificate_wall_seconds": 692.553,
+  "log_sha256": {
+    "build.log": "d2377ec816c564a213b638b85dd977f494b16410a6c2051492a7045d0076dc94",
+    "gap.log": "858c3431d81c26f293ee98ff72fd4f5dc73d2e7a0b04ad7361693cac5924e2d2"
+  },
+  "axiom_checks": {
+    "OMA.S_mo_212985.BitSieve.Certified.Legendre244Rows.rows_ok": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart001.endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart002.endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart003.endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart004.endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart005.endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart006.endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.Legendre244ThirdPart007.endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.aggregate_second_endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.aggregate_third_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.aggregate_third_endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.aggregate_third_previous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.Certified.aggregate_third_terminal_prime": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.BitSieve.aggregate_segment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.LowerFactors.Range.AfterThird.certified_through_prime_jump": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.LowerFactors.Range.AfterThird.third_lower_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.LowerFactors.Range.AfterThird.third_skipped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.LowerFactors.Range.AfterThird.through_jump": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

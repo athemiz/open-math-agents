@@ -30,6 +30,7 @@ func triangleIndex(value uint64) (uint64, bool) {
 func main() {
 	afterFirst := flag.Bool("after-first-hit", false, "check the segment following the triangular value at cutoff 41577291")
 	afterSecond := flag.Bool("after-second-hit", false, "check the segment following the triangular value at cutoff 58350828")
+	afterThird := flag.Bool("after-third-hit", false, "check the segment following the triangular value at cutoff 87388600 through 100000000")
 	flag.Parse()
 	start, end := 16515072, 41577290
 	wantStart, wantEnd := uint64(8466553196402), uint64(50757958012908)
@@ -49,6 +50,14 @@ func main() {
 		wantStart, wantEnd = 98016240145425, 214844792156995
 		wantCount = 1604460
 		next = hit{87388600, 84894510, 3603538956517305}
+	}
+	if *afterThird {
+		if *afterFirst || *afterSecond {
+			panic("choose one segment")
+		}
+		start, end = 87388600, 99999999
+		wantStart, wantEnd = 214844792156995, 279209790387276
+		wantCount = 687025
 	}
 	composite := make([]bool, end+2)
 	composite[1] = true
@@ -83,15 +92,24 @@ func main() {
 			endSum, endPi = u, count
 		}
 	}
-	if baseSum != wantStart || endSum != wantEnd || endPi-startPi != wantCount ||
-		len(newHits) != 1 || newHits[0] != next {
+	if baseSum != wantStart || endSum != wantEnd || endPi-startPi != wantCount {
 		panic("boundary or enumeration mismatch")
+	}
+	bound := next.Value - 1
+	if *afterThird {
+		q, exact := triangleIndex(c)
+		if exact || len(newHits) != 0 || q != 97167795 || c != 4720790259612724 {
+			panic("unexpected lower hit or triangular boundary")
+		}
+		bound = (q+1)*(q+2)/2 - 1
+	} else if len(newHits) != 1 || newHits[0] != next {
+		panic("unexpected triangular nonprime prefix")
 	}
 	record := map[string]any{
 		"start": start, "end": end, "start_prime_count": startPi, "end_prime_count": endPi,
 		"start_prime_sum": baseSum, "end_prime_sum": endSum, "new_primes": endPi - startPi,
 		"new_nonprimes": end - start - (endPi - startPi), "triangular_nonprime_prefixes_through_next": anchors,
-		"inclusive_formal_bound": newHits[0].Value - 1,
+		"inclusive_formal_bound": bound,
 	}
 	encoder := json.NewEncoder(os.Stdout)
 	encoder.SetIndent("", "  ")

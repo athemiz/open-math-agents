@@ -65,7 +65,7 @@ def guide_digit(a, w, u):
     return low*32+count,count
 
 
-def generate(destination, end, expected, after_first_hit=False, after_second_hit=False):
+def generate(destination, end, expected, after_first_hit=False, after_second_hit=False, after_third_hit=False):
     start, initial_sum = START, START_SUM
     namespace, prefix = NS, "FaixaInferiorParte"
     limit = END
@@ -75,6 +75,9 @@ def generate(destination, end, expected, after_first_hit=False, after_second_hit
     if after_second_hit:
         start, initial_sum, limit = 58_350_828, 98_016_240_145_425, 87_388_599
         namespace, prefix = NS+".AfterSecond", "FaixaAposSegundoParte"
+    if after_third_hit:
+        start, initial_sum, limit = 87_388_600, 214_844_792_156_995, 99_999_999
+        namespace, prefix = NS+".AfterThird", "FaixaAposTerceiroParte"
     end = limit if end is None else end
     assert start<end<=limit
     destination.mkdir(parents=True,exist_ok=True)
@@ -88,7 +91,7 @@ def generate(destination, end, expected, after_first_hit=False, after_second_hit
         prime_count = tested = 0
         name = f"{prefix}{part}"
         prologue = PROLOGUE.replace(NS,namespace)
-        if after_second_hit:
+        if after_second_hit or after_third_hit:
             prologue = prologue.replace("TabelaParaCemTrilhoes","TabelaParaSomasAgregadas")
             prologue = prologue.replace(".Certified.HundredTrillion",".Certified.AggregateRows")
         lines = [prologue]
@@ -152,7 +155,8 @@ if __name__=="__main__":
     region = cli.add_mutually_exclusive_group()
     region.add_argument("--after-first-hit",action="store_true",help="Start at the genuine triangular nonprime prefix at 41,577,291")
     region.add_argument("--after-second-hit",action="store_true",help="Start at the genuine triangular nonprime prefix at 58,350,828")
+    region.add_argument("--after-third-hit",action="store_true",help="Start at the genuine triangular nonprime prefix at 87,388,600")
     cli.add_argument("--verify-manifest",type=Path,help="Compare all source hashes and interval data to this file")
     args = cli.parse_args()
     expected = loads(args.verify_manifest.read_bytes()) if args.verify_manifest else None
-    generate(args.destination,args.end,expected,args.after_first_hit,args.after_second_hit)
+    generate(args.destination,args.end,expected,args.after_first_hit,args.after_second_hit,args.after_third_hit)
