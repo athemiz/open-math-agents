@@ -1,0 +1,10 @@
+'OMA.S_mo_212985.UpperTriangleLowerCut.prime_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperTriangleLowerCut.cutoff_not_prime' depends on axioms: [propext, Quot.sound]
+'OMA.S_mo_212985.UpperTriangleLowerCut.prime_sum_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperTriangleLowerCut.lower_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperTriangleLowerCut.triangular_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperTriangleLowerCut.strict_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperTriangleLowerCut.interval_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_mo_212985.UpperTriangleLowerCut.triangular_value_skipped' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

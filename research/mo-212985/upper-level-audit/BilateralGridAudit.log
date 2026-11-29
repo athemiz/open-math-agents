@@ -1,0 +1,4 @@
+'OMA.S_mo_212985.BilateralPrimeGrid.original_iff_adjacent_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean work/upper-level-audit/BilateralGridAudit.lean elapsed 00:00:42.7163593 exit 0

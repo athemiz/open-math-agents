@@ -1,0 +1,7 @@
+'OMA.S_mo_212985.BilateralPrimeGrid.distance_two_iff_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_mo_212985.BilateralPrimeGrid.original_iff_adjacent_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Lean work/upper-level-audit/BilateralPrimeGrid.lean elapsed 00:00:47.5679320 exit 0

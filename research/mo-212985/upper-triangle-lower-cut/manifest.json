@@ -1,0 +1,35 @@
+{
+  "cutoff": 1123993716,
+  "triangular_index": 1095997277,
+  "triangular_value": 600605016143706003,
+  "prime_sum": 31075921020992131,
+  "nonprime_sum_before": 600605015220755339,
+  "nonprime_sum_at_cutoff": 600605016344749055,
+  "distance_from_left": 922950664,
+  "excess": 201043052,
+  "radius": 1103,
+  "sqrt": 33526,
+  "sifted": 50716071600434999,
+  "semiprime_correction": 19640150579442868,
+  "rough_levels": 181,
+  "rough_states": 149451,
+  "rough_leaf_max": 1071490,
+  "semiprime_quotient_max": 1018110,
+  "oracle_cap": 1216847,
+  "numerical_recipe": "lower-sixth-endpoint/generate.py",
+  "numerical_recipe_sha256": "88ecdbb501f2ff2c321d091f3195a2d0cb31d54b6300d2dd8219b273f586582b",
+  "independent_checks": {
+    "1123993715": {
+      "--deleglise_rivat": 31075921020992131,
+      "--lmo": 31075921020992131
+    },
+    "1123993716": {
+      "--deleglise_rivat": 31075921020992131,
+      "--lmo": 31075921020992131
+    }
+  },
+  "module": "UpperTriangleLowerCut",
+  "source": "UpperTriangleLowerCut.lean",
+  "sha256": "bcb0eb5a7613e4bac61cd843fb2afdd486bbe887bbf8053691538dfca86d61ef",
+  "size_bytes": 85303
+}

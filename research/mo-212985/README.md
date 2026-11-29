@@ -422,3 +422,7 @@ For every terminal prime from 400,000,000 onward, Lean proves that two integer p
 ## Effective separation of lower coincidences within actual prime jumps
 
 For every lower coincidence at a cutoff of at least 400,000,000, Lean bounds the distance to every larger lower coincidence. At most one can occur in the same prime jump. At the upper endpoint, two specified genuine sums are both triangular exactly when the lower candidate is hit. [Theorems, controls and proof](SpacingAtLowerCoincidences.md) · [Possible collisions of other square classes](lower-class-collision/LowerShiftSquareclasses.md).
+
+## Two-sided grid levels and the nonprime jump at 600,605,016,143,706,003
+
+Strictly adjacent grid levels around the true prime endpoint have label difference two exactly at a triple coincidence. All ten listed triangular prime prefixes have exact two-sided controls. Lean separately excludes the full open interval between two genuine consecutive nonprime sums around the listed value 600,605,016,143,706,003. [Two-sided proof and controls](upper-level-audit/BilateralLevelsAtPrimeEndpoints.md) · [Nonprime-prefix interval certificate](upper-triangle-lower-cut/Reproduction.md).

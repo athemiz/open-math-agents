@@ -1,0 +1,61 @@
+{
+  "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "workers": 1,
+  "module": "UpperTriangleLowerCut",
+  "seconds": 203.18,
+  "source_sha256": "bcb0eb5a7613e4bac61cd843fb2afdd486bbe887bbf8053691538dfca86d61ef",
+  "object_sha256": "efcc28d57b94b1d165888c0363de4a38ad6cc9401f306b05a0824d9fa3ec59aa",
+  "log_sha256": "b14cc9d267571387a5d44bfbe53b939a7a5f4890784514466d00fc65d73550a4",
+  "checked_axioms": {
+    "OMA.S_mo_212985.UpperTriangleLowerCut.prime_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.UpperTriangleLowerCut.cutoff_not_prime": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.UpperTriangleLowerCut.prime_sum_before": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.UpperTriangleLowerCut.lower_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.UpperTriangleLowerCut.triangular_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.UpperTriangleLowerCut.strict_bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.UpperTriangleLowerCut.interval_disjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OMA.S_mo_212985.UpperTriangleLowerCut.triangular_value_skipped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "inputs_sha256": {
+    "upper-triangle-lower-cut/generate.py": "a940e553c45f3eb3fa2e8c4da50459f2cdd0f03b6671164bdf7c761cd3492a84",
+    "upper-triangle-lower-cut/build.ps1": "f7880af4e3cfb956deee0aaf5582f8899691343ef02cdd7c0ed0e61275923b69",
+    "upper-triangle-lower-cut/manifest.json": "ba123f03deed0dac267392a0e36beccd8ee32ccb957b557bae6a50fd153de758",
+    "lower-sixth-endpoint/generate.py": "88ecdbb501f2ff2c321d091f3195a2d0cb31d54b6300d2dd8219b273f586582b",
+    "upper-fifth/FifthRoughCorrect.lean": "a0652de011f00b4a57b9b37797f2b257eb9843f7fcdf2ca0476dec0ac563f382",
+    "upper-fifth/FifthRoughCore.lean": "72c44d40f5387b1fd245e21e59bdeef70b4877702540a9cd60049152dd583f76",
+    "lean-after-fourth/FourthMeissel.lean": "7421da4b2dec940bdb6444ae34c60c84e3cc0e7804c7a9f68a56e953264f8458",
+    "lean-after-fourth/FourthSemiprimeEval.lean": "d63eb5019111cc992bd7d7e1fd59a23a3b5d12fbf2ae75ad701097d3acb1521f",
+    "lean-after-fourth/FourthSmallBand001.lean": "fc820a3073527e0621d0bd3ed9d6a39e0cc6c0fb91c8d48b048b0a25028d62d1"
+  }
+}
