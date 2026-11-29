@@ -1,0 +1,170 @@
+{
+  "replay": {
+    "lower_cutoff": 1000000,
+    "levels": 40214,
+    "upper_ceiling_residue_survivors": [
+      [
+        1,
+        6,
+        4,
+        5,
+        7,
+        1
+      ],
+      [
+        2,
+        9,
+        7,
+        11,
+        13,
+        0
+      ]
+    ],
+    "excluded_by_second_residue": 1,
+    "upper_floor_residue_survivors": [
+      [
+        2,
+        9,
+        7,
+        11,
+        13,
+        0,
+        false
+      ]
+    ],
+    "old_norm_survivors": [
+      [
+        2,
+        9,
+        11,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        30,
+        267,
+        599,
+        -3887510,
+        135,
+        16,
+        7,
+        260
+      ]
+    ],
+    "triples": [
+      [
+        2,
+        9,
+        7,
+        11,
+        13,
+        28
+      ]
+    ]
+  },
+  "known_upper_triangles": [
+    {
+      "p": 5,
+      "t": 4,
+      "lower_cutoff": 6,
+      "lower_excess": 1,
+      "lower_h": 2,
+      "next_triangle_distance": 5,
+      "ceiling_residue_passes": true,
+      "lower_cell_alias": false
+    },
+    {
+      "p": 11,
+      "t": 7,
+      "lower_cutoff": 9,
+      "lower_excess": 0,
+      "lower_h": 2,
+      "next_triangle_distance": 8,
+      "ceiling_residue_passes": true,
+      "lower_cell_alias": false
+    },
+    {
+      "p": 1327,
+      "t": 516,
+      "lower_cutoff": 564,
+      "lower_excess": 144,
+      "lower_h": 48,
+      "next_triangle_distance": 517,
+      "ceiling_residue_passes": false,
+      "lower_cell_alias": false
+    },
+    {
+      "p": 8539,
+      "t": 2904,
+      "lower_cutoff": 3115,
+      "lower_excess": 1618,
+      "lower_h": 211,
+      "next_triangle_distance": 2905,
+      "ceiling_residue_passes": false,
+      "lower_cell_alias": false
+    },
+    {
+      "p": 1207429,
+      "t": 328777,
+      "lower_cutoff": 343101,
+      "lower_excess": 90320,
+      "lower_h": 14324,
+      "next_triangle_distance": 328778,
+      "ceiling_residue_passes": false,
+      "lower_cell_alias": false
+    },
+    {
+      "p": 767241479,
+      "t": 171790983,
+      "lower_cutoff": 176637805,
+      "lower_excess": 88415183,
+      "lower_h": 4846822,
+      "next_triangle_distance": 171790984,
+      "ceiling_residue_passes": false,
+      "lower_cell_alias": false
+    },
+    {
+      "p": 5122568573,
+      "t": 1095997277,
+      "lower_cutoff": 1123993716,
+      "lower_excess": 201043052,
+      "lower_h": 27996439,
+      "next_triangle_distance": 1095997278,
+      "ceiling_residue_passes": false,
+      "lower_cell_alias": false
+    },
+    {
+      "p": 44467195021,
+      "t": 9075459423,
+      "lower_cutoff": 9284694604,
+      "lower_excess": 3823534080,
+      "lower_h": 209235181,
+      "next_triangle_distance": 9075459424,
+      "ceiling_residue_passes": false,
+      "lower_cell_alias": false
+    },
+    {
+      "p": 3698556899839,
+      "t": 693657303293,
+      "lower_cutoff": 706985480161,
+      "lower_excess": 446322466586,
+      "lower_h": 13328176868,
+      "next_triangle_distance": 693657303294,
+      "ceiling_residue_passes": false,
+      "lower_cell_alias": false
+    },
+    {
+      "p": 8895645933511,
+      "t": 1643184242208,
+      "lower_cutoff": 1673744414056,
+      "lower_excess": 121371164572,
+      "lower_h": 30560171848,
+      "next_triangle_distance": 1643184242209,
+      "ceiling_residue_passes": false,
+      "lower_cell_alias": false
+    }
+  ]
+}

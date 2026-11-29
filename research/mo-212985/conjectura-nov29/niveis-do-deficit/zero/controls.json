@@ -1,0 +1,68 @@
+{
+  "small_bound_exclusive": 1000,
+  "levels": 88,
+  "rational": 4,
+  "lower_congruence": [
+    {
+      "k": 2,
+      "B": 9,
+      "p": 11,
+      "next_prime": 13,
+      "C_B": 28,
+      "P_p": 28,
+      "delta": 9,
+      "mass_ceiling": 28,
+      "norm": 0,
+      "rational": true,
+      "mass_difference_mod_B": 0,
+      "norm_mod_p": 0,
+      "preceding_norm": 418,
+      "successor_norm": -182,
+      "successor_norm_mod_next_prime": 0
+    }
+  ],
+  "prime_norm_divisibility": [
+    {
+      "k": 2,
+      "B": 9,
+      "p": 11,
+      "next_prime": 13,
+      "C_B": 28,
+      "P_p": 28,
+      "delta": 9,
+      "mass_ceiling": 28,
+      "norm": 0,
+      "rational": true,
+      "mass_difference_mod_B": 0,
+      "norm_mod_p": 0,
+      "preceding_norm": 418,
+      "successor_norm": -182,
+      "successor_norm_mod_next_prime": 0
+    },
+    {
+      "k": 30,
+      "B": 267,
+      "p": 599,
+      "next_prime": 601,
+      "C_B": 29177,
+      "P_p": 29296,
+      "delta": 2729,
+      "mass_ceiling": 29012,
+      "norm": -3887510,
+      "rational": false,
+      "mass_difference_mod_B": 119,
+      "norm_mod_p": 0,
+      "preceding_norm": 4485312,
+      "successor_norm": -11567088,
+      "successor_norm_mod_next_prime": 359
+    }
+  ],
+  "both": [
+    2
+  ],
+  "audited_lower_catalog": 20,
+  "lower_congruence_in_catalog_B": [
+    9
+  ],
+  "local_transport_checks": 3785
+}

@@ -1,0 +1,206 @@
+{
+  "lower_cutoff": 2000000,
+  "levels": 76151,
+  "direct_triples": [
+    28
+  ],
+  "first_power_survivors": [
+    {
+      "k": 2,
+      "B": 9,
+      "p": 11,
+      "t": 7,
+      "ell": 0,
+      "e": 0,
+      "d": 3,
+      "norm": 0,
+      "denominator": 1,
+      "shortest_vector": [
+        0,
+        1
+      ],
+      "max_norm": 1
+    },
+    {
+      "k": 30,
+      "B": 267,
+      "p": 599,
+      "t": 241,
+      "ell": 16,
+      "e": 119,
+      "d": 51,
+      "norm": -3887510,
+      "denominator": 267,
+      "shortest_vector": [
+        13,
+        4
+      ],
+      "max_norm": 13
+    }
+  ],
+  "first_small_denominators": [
+    [
+      2,
+      9,
+      11,
+      0,
+      1
+    ],
+    [
+      613,
+      9560,
+      28087,
+      8365,
+      8
+    ],
+    [
+      6147,
+      127420,
+      429581,
+      12742,
+      10
+    ],
+    [
+      18964,
+      440304,
+      1565929,
+      440304,
+      1
+    ],
+    [
+      24372,
+      579306,
+      2083513,
+      1282749,
+      14
+    ],
+    [
+      28068,
+      675845,
+      2446417,
+      396185,
+      29
+    ],
+    [
+      37913,
+      937902,
+      3437393,
+      -446620,
+      21
+    ],
+    [
+      44938,
+      1128440,
+      4166251,
+      310321,
+      40
+    ]
+  ],
+  "octave_counts": [
+    {
+      "log2_p": 2,
+      "levels": 1,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 3,
+      "levels": 1,
+      "denominator_fourth_power_le_p": 1
+    },
+    {
+      "log2_p": 4,
+      "levels": 2,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 5,
+      "levels": 2,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 6,
+      "levels": 4,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 7,
+      "levels": 6,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 8,
+      "levels": 11,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 9,
+      "levels": 17,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 10,
+      "levels": 31,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 11,
+      "levels": 55,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 12,
+      "levels": 95,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 13,
+      "levels": 169,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 14,
+      "levels": 301,
+      "denominator_fourth_power_le_p": 1
+    },
+    {
+      "log2_p": 15,
+      "levels": 544,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 16,
+      "levels": 986,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 17,
+      "levels": 1793,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 18,
+      "levels": 3290,
+      "denominator_fourth_power_le_p": 1
+    },
+    {
+      "log2_p": 19,
+      "levels": 6039,
+      "denominator_fourth_power_le_p": 0
+    },
+    {
+      "log2_p": 20,
+      "levels": 11164,
+      "denominator_fourth_power_le_p": 2
+    },
+    {
+      "log2_p": 21,
+      "levels": 20694,
+      "denominator_fourth_power_le_p": 3
+    },
+    {
+      "log2_p": 22,
+      "levels": 30946,
+      "denominator_fourth_power_le_p": 0
+    }
+  ]
+}
