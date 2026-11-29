@@ -278,3 +278,7 @@ The interval mean exceeds the upper median by rank and lies below the midpoint o
 ## Short and long spans between triangular nonprime sums
 
 A finite Lean determinant test forces collinearity at short spans. For sufficiently long spans in a dyadic interval all intermediate real triangular indices lie above the chord, even one step from an endpoint. All 1,330 triples of the 21 recorded integral cutoffs have negative determinant. [Theorems, proof, and checks](ShortSpansForTriangularNonprimePrefixes.md).
+
+## Opposite chord inequalities for the two prime-count coordinates
+
+For three exact overlaps of the prime and nonprime sums the ratio of new prime to new nonprime terms strictly decreases across the split when the outer span exceeds the short-interval threshold. This includes nontriangular overlaps, arbitrarily unbalanced cuts and different octaves. A finite determinant test gives exact collinearity at short spans. [Proof and signed checks](OppositeCurvaturesAtPrimeNonprimeOverlaps.md).

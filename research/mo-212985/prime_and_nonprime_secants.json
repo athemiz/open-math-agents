@@ -1,0 +1,77 @@
+{
+  "exact_overlaps": {
+    "points": 13,
+    "rank_determinant_signs": {
+      "1": 286
+    },
+    "chord_signs_lower_upper": {
+      "-1,1": 286
+    },
+    "least_absolute_rank_determinant": [
+      119,
+      [
+        9,
+        414,
+        423
+      ],
+      119
+    ]
+  },
+  "triangular_prime_prefixes": 10,
+  "upper_integral_triple_signs": {
+    "1": 120
+  },
+  "ordinary_upper_windows": [
+    {
+      "nominal_span": 100,
+      "windows": 9,
+      "strictly_below_everywhere": 3,
+      "interior_signs": {
+        "-1": 45,
+        "1": 24
+      }
+    },
+    {
+      "nominal_span": 1000,
+      "windows": 9,
+      "strictly_below_everywhere": 3,
+      "interior_signs": {
+        "-1": 255,
+        "1": 392
+      }
+    },
+    {
+      "nominal_span": 10000,
+      "windows": 9,
+      "strictly_below_everywhere": 8,
+      "interior_signs": {
+        "-1": 215,
+        "1": 6254
+      }
+    },
+    {
+      "nominal_span": 100000,
+      "windows": 9,
+      "strictly_below_everywhere": 9,
+      "interior_signs": {
+        "1": 64785
+      }
+    },
+    {
+      "nominal_span": 500000,
+      "windows": 9,
+      "strictly_below_everywhere": 9,
+      "interior_signs": {
+        "1": 320110
+      }
+    },
+    {
+      "nominal_span": 1000000,
+      "windows": 9,
+      "strictly_below_everywhere": 9,
+      "interior_signs": {
+        "1": 632691
+      }
+    }
+  ]
+}
