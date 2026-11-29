@@ -1,0 +1,80 @@
+[
+  {
+    "interval": [
+      0,
+      1300000
+    ],
+    "start_sum": 0,
+    "start_rank": 0,
+    "filtered": {
+      "first": 2,
+      "last": 1299989,
+      "primes": 100021,
+      "t": 352953,
+      "slack": 90809,
+      "blocks": 100,
+      "candidates": 0,
+      "fallbacks": 100021,
+      "hit_count": 5,
+      "sum": 62287995772,
+      "hits": [
+        {
+          "prime": 5,
+          "rank": 3,
+          "t": 4
+        },
+        {
+          "prime": 11,
+          "rank": 5,
+          "t": 7
+        },
+        {
+          "prime": 1327,
+          "rank": 217,
+          "t": 516
+        },
+        {
+          "prime": 8539,
+          "rank": 1065,
+          "t": 2904
+        },
+        {
+          "prime": 1207429,
+          "rank": 93448,
+          "t": 328777
+        }
+      ]
+    },
+    "filtered_seconds": 0.0013,
+    "direct_seconds": 0.001
+  },
+  {
+    "interval": [
+      8895625933511,
+      8895680933511
+    ],
+    "start_sum": 1350021260867218234818024,
+    "start_rank": 309100527583,
+    "filtered": {
+      "first": 8895625933517,
+      "last": 8895680933483,
+      "primes": 1843675,
+      "t": 1643190592452,
+      "slack": 1149636244609,
+      "blocks": 1810,
+      "candidates": 33,
+      "fallbacks": 134711,
+      "hit_count": 1,
+      "sum": 1350037661561049338737769,
+      "hits": [
+        {
+          "prime": 8895645933511,
+          "rank": 309101198255,
+          "t": 1643184242208
+        }
+      ]
+    },
+    "filtered_seconds": 0.0238,
+    "direct_seconds": 0.0265
+  }
+]

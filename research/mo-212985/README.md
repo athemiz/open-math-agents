@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 210,306,232,365,867,099**. It also proves uniqueness at every height when there are at most three times as many nonprime terms as prime terms. Exhaustive computations extend the inclusive bound for arbitrary ranks to **1,023,828,416,264,468,708,305,655,810**. The unrestricted conjecture remains open. [Unbounded three-to-one theorem](conjectura-nov29/ranks/ThreeToOne.md) · [Finite Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Latest computational certificate](conjectura-nov29/novo-fronte/README.md).
+Lean proves that **28 is the only common value through 210,306,232,365,867,099**. It also proves uniqueness at every height when there are at most three times as many nonprime terms as prime terms. Exhaustive computations extend the inclusive bound for arbitrary ranks to **1,076,827,307,225,469,958,184,320,139**. The unrestricted conjecture remains open. [Unbounded three-to-one theorem](conjectura-nov29/ranks/ThreeToOne.md) · [Finite Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Latest computational certificate](conjectura-nov29/cruzamentos-triangulares-primos/README.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -566,3 +566,7 @@ A factor test at genuine neighboring prime sums rejects three primitive lower cu
 ## Single-neighbor witnesses for missed triangular targets
 
 Each of the 19 missed triangular targets in the lower catalog has a prime-modulus obstruction at a neighboring prime prefix. Seventeen occur at rank distance one, and the other distances are 28 and 52. Arbitrarily late witnesses exist for every missed triangular target, and the note bounds the number that can evade all prime-modulus tests. An independently checked example requires 997772 neighbors when the lower equality is absent. [Catalog and exact witnesses](conjectura-nov29/testemunhas-de-um-prefixo/README.md) · [General theorem and long-distance control](conjectura-nov29/testemunhas-de-um-prefixo/CompleteWitnesses.md).
+
+## Uniqueness through 1,076,827,307,225,469,958,184,320,139
+
+Two exact scans agree that none of the 30,111,015,122 new prime prefixes is triangular. One uses a continued-fraction approximation to restrict positions within each block. Separate prime-sum and prime-count evaluations verify the endpoints. A second triple would require a nonprime-to-prime rank ratio greater than 5.53211548. [Proof, computational certificate and replay](conjectura-nov29/cruzamentos-triangulares-primos/README.md).
