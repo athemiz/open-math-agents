@@ -1,0 +1,119 @@
+{
+  "previous_cut": 36200000000000,
+  "final_cut": 45500000000000,
+  "nonprime_sum_at_end": "1001669529049088542098838882",
+  "inclusive_value_bound": "1001669529049152996526375106",
+  "first_sequence_values_above_final_cut": {
+    "triangular": "1001669529049112485727141301",
+    "nonprime_prefix": "1001669529049134042098838883",
+    "prime_prefix": "1001669529049152996526375107"
+  },
+  "additional_nonprime_positions": 9003241481202,
+  "prime_count_at_end": 1496051223771,
+  "prime_sum_at_end": "33455470950934207901161118",
+  "common_values": [
+    28
+  ],
+  "triangular_nonprime_count": 21,
+  "new_triangular_nonprime_pairs": [],
+  "segments_after_near_search": [
+    {
+      "lo": 36400000000000,
+      "hi": 37100000000000,
+      "primes": 22410734642,
+      "nonprimes": 677589265358,
+      "pairs": 0
+    },
+    {
+      "lo": 37100000000000,
+      "hi": 37800000000000,
+      "primes": 22397119701,
+      "nonprimes": 677602880299,
+      "pairs": 0
+    },
+    {
+      "lo": 37800000000000,
+      "hi": 38500000000000,
+      "primes": 22383801377,
+      "nonprimes": 677616198623,
+      "pairs": 0
+    },
+    {
+      "lo": 38500000000000,
+      "hi": 39200000000000,
+      "primes": 22370900781,
+      "nonprimes": 677629099219,
+      "pairs": 0
+    },
+    {
+      "lo": 39200000000000,
+      "hi": 39900000000000,
+      "primes": 22358059403,
+      "nonprimes": 677641940597,
+      "pairs": 0
+    },
+    {
+      "lo": 39900000000000,
+      "hi": 40600000000000,
+      "primes": 22345627235,
+      "nonprimes": 677654372765,
+      "pairs": 0
+    },
+    {
+      "lo": 40600000000000,
+      "hi": 41300000000000,
+      "primes": 22333255942,
+      "nonprimes": 677666744058,
+      "pairs": 0
+    },
+    {
+      "lo": 41300000000000,
+      "hi": 42000000000000,
+      "primes": 22321236340,
+      "nonprimes": 677678763660,
+      "pairs": 0
+    },
+    {
+      "lo": 42000000000000,
+      "hi": 42700000000000,
+      "primes": 22309344526,
+      "nonprimes": 677690655474,
+      "pairs": 0
+    },
+    {
+      "lo": 42700000000000,
+      "hi": 43400000000000,
+      "primes": 22297662848,
+      "nonprimes": 677702337152,
+      "pairs": 0
+    },
+    {
+      "lo": 43400000000000,
+      "hi": 44100000000000,
+      "primes": 22286255354,
+      "nonprimes": 677713744646,
+      "pairs": 0
+    },
+    {
+      "lo": 44100000000000,
+      "hi": 44800000000000,
+      "primes": 22275034275,
+      "nonprimes": 677724965725,
+      "pairs": 0
+    },
+    {
+      "lo": 44800000000000,
+      "hi": 45500000000000,
+      "primes": 22263839271,
+      "nonprimes": 677736160729,
+      "pairs": 0
+    }
+  ],
+  "necessary_indices_above_final_cut": {
+    "triangular_index": 44758675785798,
+    "nonprime_cutoff": 45500000000001,
+    "nonprime_terms": 44003948776230,
+    "prime_cutoff": 255820784974523,
+    "prime_terms": 7959031204476
+  }
+}

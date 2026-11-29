@@ -1,0 +1,106 @@
+[
+  {
+    "start_exclusive": 36400000000000,
+    "end_inclusive": 37100000000000,
+    "radius": 0,
+    "primes_in_interval": 22410734642,
+    "nonprime_sum_at_end": "665814319648324080175114933",
+    "hits": []
+  },
+  {
+    "start_exclusive": 37100000000000,
+    "end_inclusive": 37800000000000,
+    "radius": 0,
+    "primes_in_interval": 22397119701,
+    "nonprime_sum_at_end": "691190548288179957579648744",
+    "hits": []
+  },
+  {
+    "start_exclusive": 37800000000000,
+    "end_inclusive": 38500000000000,
+    "radius": 0,
+    "primes_in_interval": 22383801377,
+    "nonprime_sum_at_end": "717041607066531489946105927",
+    "hits": []
+  },
+  {
+    "start_exclusive": 38500000000000,
+    "end_inclusive": 39200000000000,
+    "radius": 0,
+    "primes_in_interval": 22370900781,
+    "nonprime_sum_at_end": "743367498330544161824456100",
+    "hits": []
+  },
+  {
+    "start_exclusive": 39200000000000,
+    "end_inclusive": 39900000000000,
+    "radius": 0,
+    "primes_in_interval": 22358059403,
+    "nonprime_sum_at_end": "770168237815010959632129835",
+    "hits": []
+  },
+  {
+    "start_exclusive": 39900000000000,
+    "end_inclusive": 40600000000000,
+    "radius": 0,
+    "primes_in_interval": 22345627235,
+    "nonprime_sum_at_end": "797443827049502370288543874",
+    "hits": []
+  },
+  {
+    "start_exclusive": 40600000000000,
+    "end_inclusive": 41300000000000,
+    "radius": 0,
+    "primes_in_interval": 22333255942,
+    "nonprime_sum_at_end": "825194280922647428223246682",
+    "hits": []
+  },
+  {
+    "start_exclusive": 41300000000000,
+    "end_inclusive": 42000000000000,
+    "radius": 0,
+    "primes_in_interval": 22321236340,
+    "nonprime_sum_at_end": "853419602127242861460966128",
+    "hits": []
+  },
+  {
+    "start_exclusive": 42000000000000,
+    "end_inclusive": 42700000000000,
+    "radius": 0,
+    "primes_in_interval": 22309344526,
+    "nonprime_sum_at_end": "882119802071441739524854224",
+    "hits": []
+  },
+  {
+    "start_exclusive": 42700000000000,
+    "end_inclusive": 43400000000000,
+    "radius": 0,
+    "primes_in_interval": 22297662848,
+    "nonprime_sum_at_end": "911294888355229817250908828",
+    "hits": []
+  },
+  {
+    "start_exclusive": 43400000000000,
+    "end_inclusive": 44100000000000,
+    "radius": 0,
+    "primes_in_interval": 22286255354,
+    "nonprime_sum_at_end": "940944865366911291641620850",
+    "hits": []
+  },
+  {
+    "start_exclusive": 44100000000000,
+    "end_inclusive": 44800000000000,
+    "radius": 0,
+    "primes_in_interval": 22275034275,
+    "nonprime_sum_at_end": "971069740748427006117381133",
+    "hits": []
+  },
+  {
+    "start_exclusive": 44800000000000,
+    "end_inclusive": 45500000000000,
+    "radius": 0,
+    "primes_in_interval": 22263839271,
+    "nonprime_sum_at_end": "1001669529049088542098838882",
+    "hits": []
+  }
+]

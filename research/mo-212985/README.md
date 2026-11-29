@@ -1,6 +1,6 @@
 # Verified range for MathOverflow 212985
 
-Lean proves that **28 is the only common value through 210,306,232,365,867,099**. Two exhaustive search methods give the computational bound **633,885,438,327,708,999,026,813,890**. Both bounds are inclusive. The unrestricted conjecture remains open. [Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Computational coverage](ContinuousCoverage36200.md).
+Lean proves that **28 is the only common value through 210,306,232,365,867,099**. Two exhaustive searches give the computational bound **1,001,669,529,049,152,996,526,375,106**. Both bounds are inclusive. The unrestricted conjecture remains open. [Lean certificate](excesso-zero-nov29/lean/Reproduction.md) · [Computational coverage](excesso-zero-nov29/cobertura/ThroughTenTo27.md).
 
 The earlier theorem `OMA.S_mo_212985.BitSieve.Certified.closed_range` uses the three sets from the accepted problem statement. The kernel checks the prime sums through 4,194,304. Between the previous bound of 37,551,402,026 and 596,946,687,124, the only triangular prime-prefix sum is 54,047,322,253. The nonprime-prefix sums through 343,100 and 343,101 lie strictly on either side of it.
 
@@ -466,3 +466,7 @@ At every sufficiently large nontriangular overlap of the prime and nonprime pref
 ## Uniqueness when the lower prime sum is a prime power
 
 When C(B) is triangular and P(B) is a prime power of exponent at most 10,000, the only possible cutoff is B=9, giving C(B)=28 and P(B)=17. The proof uses two independent enumerations with rigorous logarithm bounds. For arbitrary exponents, cutoffs with P(B) equal to a fixed multiple of a prime power grow more slowly in number than every positive power of log B. A separate Lean module checks modular exclusions on all thirteen archived prime/nonprime overlaps and proves an explicit sufficient condition for unrestricted uniqueness. [Prime-power exclusion](excesso-zero-nov29/sinal-exato/PotenciaPrimaInferior.md) · [All-exponent count](excesso-zero-nov29/sinal-exato/PowersAtOneLowerCut.md) · [Kernel-checked exclusions](excesso-zero-nov29/discriminante/LeanObstructions.md).
+
+## Continuous computational coverage above ten to the twenty-seventh
+
+Two exhaustive algorithms and independent boundary checks extend coverage by 9,003,241,481,202 nonprime endpoints, with no new triangular nonprime prefix. The complete lower-cutoff search through 45.5 trillion contains 21 triangular values, of which 28 alone is a prime prefix. The next prime sum raises the inclusive value bound to 1,001,669,529,049,152,996,526,375,106. [Proof of the finite bound, data, and reproduction](excesso-zero-nov29/cobertura/ThroughTenTo27.md).
