@@ -502,3 +502,7 @@ Lean proves that prime and nonprime prefix sums with at most as many nonprime te
 ## Restrictions involving all three numbers of summands
 
 At a triple write t for the triangular rank, i and j for the prime and nonprime ranks, and d = 2t + 1 − 2j. At 28, jd = i². Every possible second triple has 1 < jd/i² < 16/15, so the reduced denominator exceeds 15. If d divides both ranks, a second triple requires a last nonprime summand greater than exp(exp(1024)). A separate certificate excludes 16d = 3i at every height. [Proof of the product inequality](conjectura-nov29/ranks/ThreeRankProduct.md) · [Divisibility family and its verifier](conjectura-nov29/ranks/PrimitiveUnitExcess.md) · [Exact exclusion of 3/16](conjectura-nov29/direcao-3-16/ThreeSixteenths.md) · [Spacing at fixed primitive numerator](conjectura-nov29/ranks/PrimitiveRankGaps.md).
+
+## A gap after removing the common factor of all three ranks
+
+Put d = 2t + 1 − 2j and g = gcd(i,j,d), where t, i and j count the triangular, prime and nonprime terms. At 28, jd − i² vanishes. Every possible second common value must have jd − i² ≥ 513g², i/g ≥ 88 and j/g ≥ 487. The proof covers all heights and all primitive numerators, using exact interval arithmetic and unconditional bounds for the Chebyshev function. [Proof, data and replay](conjectura-nov29/ranks/PrimitiveDeterminant.md) · [Lean algebra](conjectura-nov29/ranks/PrimitiveDeterminant.lean).
