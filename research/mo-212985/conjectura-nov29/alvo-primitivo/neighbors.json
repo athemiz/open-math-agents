@@ -1,0 +1,776 @@
+{
+  "catalogTotals": {
+    "rows": 21,
+    "primitiveRows": 18,
+    "resievedAnchors": 12,
+    "labels": 2196,
+    "immediateNeighborLabels": 27,
+    "testedPairs": 139236,
+    "rejectedPairs": 3,
+    "rejectedLowerCutoffs": [
+      34,
+      160,
+      1575
+    ]
+  },
+  "catalog": [
+    {
+      "b": 1,
+      "t": 1,
+      "p": 2,
+      "target": "1",
+      "primitive": false,
+      "overshoot": 1,
+      "anchorsResieved": true,
+      "nontrivialLabels": 0,
+      "immediateNeighborLabels": 0,
+      "oneFactorReturns": [],
+      "testedPairs": 0,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": false
+    },
+    {
+      "b": 9,
+      "t": 7,
+      "p": 11,
+      "target": "28",
+      "primitive": true,
+      "overshoot": 0,
+      "anchorsResieved": true,
+      "nontrivialLabels": 62,
+      "immediateNeighborLabels": 0,
+      "oneFactorReturns": [
+        {
+          "k": 3,
+          "side": 0,
+          "divisor": "7",
+          "cofactor": "1",
+          "size": "3",
+          "raw": "7",
+          "localSum": "49",
+          "prime": 19,
+          "prefix": "77"
+        },
+        {
+          "k": 4,
+          "side": 1,
+          "divisor": "4",
+          "cofactor": "2",
+          "size": "4",
+          "raw": "8",
+          "localSum": "72",
+          "prime": 23,
+          "prefix": "100"
+        },
+        {
+          "k": 6,
+          "side": 1,
+          "divisor": "4",
+          "cofactor": "2",
+          "size": "6",
+          "raw": "8",
+          "localSum": "132",
+          "prime": 31,
+          "prefix": "160"
+        },
+        {
+          "k": 8,
+          "side": 0,
+          "divisor": "7",
+          "cofactor": "1",
+          "size": "8",
+          "raw": "7",
+          "localSum": "210",
+          "prime": 41,
+          "prefix": "238"
+        },
+        {
+          "k": 10,
+          "side": 1,
+          "divisor": "4",
+          "cofactor": "2",
+          "size": "10",
+          "raw": "8",
+          "localSum": "300",
+          "prime": 47,
+          "prefix": "328"
+        },
+        {
+          "k": 12,
+          "side": 1,
+          "divisor": "4",
+          "cofactor": "2",
+          "size": "12",
+          "raw": "8",
+          "localSum": "412",
+          "prime": 59,
+          "prefix": "440"
+        },
+        {
+          "k": 14,
+          "side": 1,
+          "divisor": "4",
+          "cofactor": "2",
+          "size": "14",
+          "raw": "8",
+          "localSum": "540",
+          "prime": 67,
+          "prefix": "568"
+        },
+        {
+          "k": 16,
+          "side": 1,
+          "divisor": "4",
+          "cofactor": "2",
+          "size": "16",
+          "raw": "8",
+          "localSum": "684",
+          "prime": 73,
+          "prefix": "712"
+        },
+        {
+          "k": 17,
+          "side": 0,
+          "divisor": "7",
+          "cofactor": "1",
+          "size": "17",
+          "raw": "7",
+          "localSum": "763",
+          "prime": 79,
+          "prefix": "791"
+        },
+        {
+          "k": 20,
+          "side": 1,
+          "divisor": "4",
+          "cofactor": "2",
+          "size": "20",
+          "raw": "8",
+          "localSum": "1032",
+          "prime": 97,
+          "prefix": "1060"
+        },
+        {
+          "k": 22,
+          "side": 1,
+          "divisor": "4",
+          "cofactor": "2",
+          "size": "22",
+          "raw": "8",
+          "localSum": "1236",
+          "prime": 103,
+          "prefix": "1264"
+        },
+        {
+          "k": 24,
+          "side": 1,
+          "divisor": "4",
+          "cofactor": "2",
+          "size": "24",
+          "raw": "8",
+          "localSum": "1452",
+          "prime": 109,
+          "prefix": "1480"
+        }
+      ],
+      "testedPairs": 1887,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": false
+    },
+    {
+      "b": 34,
+      "t": 29,
+      "p": 59,
+      "target": "435",
+      "primitive": true,
+      "overshoot": 5,
+      "anchorsResieved": true,
+      "nontrivialLabels": 54,
+      "immediateNeighborLabels": 2,
+      "oneFactorReturns": [
+        {
+          "k": -10,
+          "side": 0,
+          "divisor": "29",
+          "cofactor": "1",
+          "size": "10",
+          "raw": "29",
+          "localSum": "382",
+          "prime": 17,
+          "prefix": "58"
+        }
+      ],
+      "testedPairs": 1431,
+      "pairRejectCount": 1,
+      "pairRejects": [
+        {
+          "left": {
+            "k": -1,
+            "side": 1,
+            "divisor": "3",
+            "cofactor": "10",
+            "size": "1",
+            "raw": "30",
+            "localSum": "59",
+            "prime": 53,
+            "prefix": "381"
+          },
+          "right": {
+            "k": 1,
+            "side": 1,
+            "divisor": "3",
+            "cofactor": "10",
+            "size": "1",
+            "raw": "30",
+            "localSum": "61",
+            "prime": 61,
+            "prefix": "501"
+          },
+          "difference": "60",
+          "numeratorMultiple": "90"
+        }
+      ],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 160,
+      "t": 143,
+      "p": 347,
+      "target": "10296",
+      "primitive": true,
+      "overshoot": 242,
+      "anchorsResieved": true,
+      "nontrivialLabels": 129,
+      "immediateNeighborLabels": 2,
+      "oneFactorReturns": [
+        {
+          "k": 18,
+          "side": 0,
+          "divisor": "143",
+          "cofactor": "1",
+          "size": "18",
+          "raw": "143",
+          "localSum": "7194",
+          "prime": 449,
+          "prefix": "17732"
+        }
+      ],
+      "testedPairs": 8244,
+      "pairRejectCount": 1,
+      "pairRejects": [
+        {
+          "left": {
+            "k": -1,
+            "side": 1,
+            "divisor": "3",
+            "cofactor": "48",
+            "size": "1",
+            "raw": "144",
+            "localSum": "347",
+            "prime": 337,
+            "prefix": "10191"
+          },
+          "right": {
+            "k": 1,
+            "side": 1,
+            "divisor": "3",
+            "cofactor": "48",
+            "size": "1",
+            "raw": "144",
+            "localSum": "349",
+            "prime": 349,
+            "prefix": "10887"
+          },
+          "difference": "288",
+          "numeratorMultiple": "432"
+        }
+      ],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 989,
+      "t": 911,
+      "p": 2467,
+      "target": "415416",
+      "primitive": true,
+      "overshoot": 446,
+      "anchorsResieved": true,
+      "nontrivialLabels": 141,
+      "immediateNeighborLabels": 1,
+      "oneFactorReturns": [],
+      "testedPairs": 9870,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 1575,
+      "t": 1457,
+      "p": 4091,
+      "target": "1062153",
+      "primitive": true,
+      "overshoot": 3845,
+      "anchorsResieved": true,
+      "nontrivialLabels": 71,
+      "immediateNeighborLabels": 2,
+      "oneFactorReturns": [],
+      "testedPairs": 2482,
+      "pairRejectCount": 1,
+      "pairRejects": [
+        {
+          "left": {
+            "k": -1,
+            "side": 1,
+            "divisor": "3",
+            "cofactor": "486",
+            "size": "1",
+            "raw": "1458",
+            "localSum": "4091",
+            "prime": 4079,
+            "prefix": "1061907"
+          },
+          "right": {
+            "k": 1,
+            "side": 1,
+            "divisor": "81",
+            "cofactor": "18",
+            "size": "1",
+            "raw": "1458",
+            "localSum": "4093",
+            "prime": 4093,
+            "prefix": "1070091"
+          },
+          "difference": "2916",
+          "numeratorMultiple": "4374"
+        }
+      ],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 2923,
+      "t": 2721,
+      "p": 7937,
+      "target": "3703281",
+      "primitive": true,
+      "overshoot": 3429,
+      "anchorsResieved": true,
+      "nontrivialLabels": 69,
+      "immediateNeighborLabels": 0,
+      "oneFactorReturns": [],
+      "testedPairs": 2346,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 30808,
+      "t": 29210,
+      "p": 96731,
+      "target": "426626655",
+      "primitive": false,
+      "overshoot": 26412,
+      "anchorsResieved": true,
+      "nontrivialLabels": 138,
+      "immediateNeighborLabels": 1,
+      "oneFactorReturns": [],
+      "testedPairs": 9430,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 41653,
+      "t": 39547,
+      "p": 132911,
+      "target": "782002378",
+      "primitive": false,
+      "overshoot": 54813,
+      "anchorsResieved": true,
+      "nontrivialLabels": 97,
+      "immediateNeighborLabels": 2,
+      "oneFactorReturns": [],
+      "testedPairs": 4655,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 472830,
+      "t": 453621,
+      "p": 1686749,
+      "target": "102886232631",
+      "primitive": true,
+      "overshoot": 1597832,
+      "anchorsResieved": true,
+      "nontrivialLabels": 109,
+      "immediateNeighborLabels": 1,
+      "oneFactorReturns": [],
+      "testedPairs": 5878,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 1877617,
+      "t": 1808976,
+      "p": 7065041,
+      "target": "1636197988776",
+      "primitive": true,
+      "overshoot": 5970549,
+      "anchorsResieved": true,
+      "nontrivialLabels": 123,
+      "immediateNeighborLabels": 2,
+      "oneFactorReturns": [],
+      "testedPairs": 7503,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 2432340,
+      "t": 2345107,
+      "p": 9239887,
+      "target": "2749764593278",
+      "primitive": true,
+      "overshoot": 1321324,
+      "anchorsResieved": true,
+      "nontrivialLabels": 97,
+      "immediateNeighborLabels": 0,
+      "oneFactorReturns": [],
+      "testedPairs": 4655,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 11504355,
+      "t": 11133026,
+      "p": 46077943,
+      "target": "61972139524851",
+      "primitive": true,
+      "overshoot": 183437,
+      "anchorsResieved": false,
+      "nontrivialLabels": 66,
+      "immediateNeighborLabels": 1,
+      "oneFactorReturns": [],
+      "testedPairs": 2145,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 41577291,
+      "t": 40338012,
+      "p": 173297087,
+      "target": "813577626225078",
+      "primitive": true,
+      "overshoot": 101317265,
+      "anchorsResieved": false,
+      "nontrivialLabels": 135,
+      "immediateNeighborLabels": 2,
+      "oneFactorReturns": [],
+      "testedPairs": 9045,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 58350828,
+      "t": 56646153,
+      "p": 245648639,
+      "target": "1604393353172781",
+      "primitive": true,
+      "overshoot": 141989543,
+      "anchorsResieved": false,
+      "nontrivialLabels": 73,
+      "immediateNeighborLabels": 2,
+      "oneFactorReturns": [],
+      "testedPairs": 2628,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 87388600,
+      "t": 84894510,
+      "p": 372208231,
+      "target": "3603538956517305",
+      "primitive": true,
+      "overshoot": 219530546,
+      "anchorsResieved": false,
+      "nontrivialLabels": 101,
+      "immediateNeighborLabels": 1,
+      "oneFactorReturns": [],
+      "testedPairs": 5043,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 304770375,
+      "t": 296651209,
+      "p": 1343338849,
+      "target": "44000970048906445",
+      "primitive": true,
+      "overshoot": 1279653261,
+      "anchorsResieved": false,
+      "nontrivialLabels": 43,
+      "immediateNeighborLabels": 1,
+      "oneFactorReturns": [],
+      "testedPairs": 903,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 419791181,
+      "t": 408795555,
+      "p": 1865955979,
+      "target": "83556903098276790",
+      "primitive": true,
+      "overshoot": 283095735,
+      "anchorsResieved": false,
+      "nontrivialLabels": 209,
+      "immediateNeighborLabels": 3,
+      "oneFactorReturns": [],
+      "testedPairs": 21680,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 663430730,
+      "t": 646460121,
+      "p": 2983842709,
+      "target": "208955344344897381",
+      "primitive": true,
+      "overshoot": 989163265,
+      "anchorsResieved": false,
+      "nontrivialLabels": 115,
+      "immediateNeighborLabels": 1,
+      "oneFactorReturns": [],
+      "testedPairs": 6536,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 17009850813,
+      "t": 16636712240,
+      "p": 82559408543,
+      "target": "138390097086601264920",
+      "primitive": true,
+      "overshoot": 30898606924,
+      "anchorsResieved": false,
+      "nontrivialLabels": 179,
+      "immediateNeighborLabels": 1,
+      "oneFactorReturns": [],
+      "testedPairs": 15883,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    },
+    {
+      "b": 19124668901030,
+      "t": 18804014192964,
+      "p": 106016100865679,
+      "target": "176795474884605178120649130",
+      "primitive": true,
+      "overshoot": 38766980862476,
+      "anchorsResieved": false,
+      "nontrivialLabels": 185,
+      "immediateNeighborLabels": 2,
+      "oneFactorReturns": [],
+      "testedPairs": 16992,
+      "pairRejectCount": 0,
+      "pairRejects": [],
+      "singleNeighborMismatch": true
+    }
+  ],
+  "additionalCanonicalTargets": {
+    "sides_01": {
+      "t": 8,
+      "target": 36,
+      "p": 13,
+      "left": {
+        "k": 3,
+        "side": 0,
+        "raw": 8,
+        "divisor": 4,
+        "prefix": 100,
+        "prime": 23,
+        "localSum": 59
+      },
+      "right": {
+        "k": 4,
+        "side": 1,
+        "raw": 9,
+        "divisor": 3,
+        "prefix": 129,
+        "prime": 29,
+        "localSum": 88
+      },
+      "difference": -12,
+      "numeratorMultiple": 72,
+      "localPrimes": [
+        13,
+        17,
+        19,
+        23,
+        29
+      ]
+    },
+    "sides_11": {
+      "t": 14,
+      "target": 105,
+      "p": 29,
+      "left": {
+        "k": -1,
+        "side": 1,
+        "raw": 15,
+        "divisor": 5,
+        "prefix": 100,
+        "prime": 23,
+        "localSum": 29
+      },
+      "right": {
+        "k": 1,
+        "side": 1,
+        "raw": 15,
+        "divisor": 5,
+        "prefix": 160,
+        "prime": 31,
+        "localSum": 31
+      },
+      "difference": 30,
+      "numeratorMultiple": 75,
+      "localPrimes": [
+        29,
+        31
+      ]
+    },
+    "sides_00": {
+      "t": 15,
+      "target": 120,
+      "p": 29,
+      "left": {
+        "k": -1,
+        "side": 0,
+        "raw": 15,
+        "divisor": 5,
+        "prefix": 100,
+        "prime": 23,
+        "localSum": 29
+      },
+      "right": {
+        "k": 1,
+        "side": 0,
+        "raw": 15,
+        "divisor": 5,
+        "prefix": 160,
+        "prime": 31,
+        "localSum": 31
+      },
+      "difference": 30,
+      "numeratorMultiple": 75,
+      "localPrimes": [
+        29,
+        31
+      ]
+    },
+    "fullFactors": {
+      "t": 53,
+      "target": 1431,
+      "p": 109,
+      "left": {
+        "k": -4,
+        "side": 0,
+        "raw": 53,
+        "divisor": 53,
+        "prefix": 1060,
+        "prime": 97,
+        "localSum": 420
+      },
+      "right": {
+        "k": -3,
+        "side": 1,
+        "raw": 54,
+        "divisor": 27,
+        "prefix": 1161,
+        "prime": 101,
+        "localSum": 319
+      },
+      "difference": -412,
+      "numeratorMultiple": 2862,
+      "localPrimes": [
+        101,
+        103,
+        107,
+        109
+      ]
+    },
+    "fullFactorsAt53": {
+      "t": 53,
+      "target": 1431,
+      "p": 109,
+      "left": {
+        "k": -4,
+        "side": 0,
+        "raw": 53,
+        "divisor": 53,
+        "prefix": 1060,
+        "prime": 97,
+        "localSum": 420
+      },
+      "right": {
+        "k": -3,
+        "side": 1,
+        "raw": 54,
+        "divisor": 27,
+        "prefix": 1161,
+        "prime": 101,
+        "localSum": 319
+      },
+      "difference": -412,
+      "numeratorMultiple": 2862,
+      "localPrimes": [
+        101,
+        103,
+        107,
+        109
+      ]
+    },
+    "sides_10": {
+      "t": 67,
+      "target": 2278,
+      "p": 151,
+      "left": {
+        "k": 1,
+        "side": 1,
+        "raw": 68,
+        "divisor": 34,
+        "prefix": 2584,
+        "prime": 157,
+        "localSum": 157
+      },
+      "right": {
+        "k": 2,
+        "side": 0,
+        "raw": 67,
+        "divisor": 67,
+        "prefix": 2747,
+        "prime": 163,
+        "localSum": 320
+      },
+      "difference": 722,
+      "numeratorMultiple": 4556,
+      "localPrimes": [
+        151,
+        157,
+        163
+      ]
+    }
+  }
+}
