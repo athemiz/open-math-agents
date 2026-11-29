@@ -1,0 +1,33 @@
+{
+  "J_exclusive": 4194304,
+  "maximum_delta": 32,
+  "forward_size_candidates": 543,
+  "reverse_lower_factors": 331717,
+  "survivors_before_F": [
+    {
+      "q": 19,
+      "beta": 3,
+      "eta": 1,
+      "gamma": 2,
+      "delta": 9,
+      "epsilon": -1,
+      "J": 152,
+      "L": 361,
+      "W": 512,
+      "F": "16/19"
+    },
+    {
+      "q": 113,
+      "beta": 5,
+      "eta": 1,
+      "gamma": 2,
+      "delta": 14,
+      "epsilon": -1,
+      "J": 3616,
+      "L": 12769,
+      "W": 16384,
+      "F": "8/113"
+    }
+  ],
+  "survivors_after_F": []
+}

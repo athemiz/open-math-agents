@@ -1,0 +1,260 @@
+{
+  "bound": 8388608,
+  "octaves": [
+    {
+      "octave": [
+        2,
+        4
+      ],
+      "primes": 1,
+      "intervalDiscrepancy": 1,
+      "maxWeyl16": 1,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        4,
+        8
+      ],
+      "primes": 2,
+      "intervalDiscrepancy": 0.57142857,
+      "maxWeyl16": 1,
+      "terminalDivisors": [
+        5
+      ],
+      "exact": []
+    },
+    {
+      "octave": [
+        8,
+        16
+      ],
+      "primes": 2,
+      "intervalDiscrepancy": 0.60839161,
+      "maxWeyl16": 0.99132496,
+      "terminalDivisors": [],
+      "exact": [
+        {
+          "p": 11,
+          "t": 7,
+          "B": 9,
+          "value": 28
+        }
+      ]
+    },
+    {
+      "octave": [
+        16,
+        32
+      ],
+      "primes": 5,
+      "intervalDiscrepancy": 0.60435572,
+      "maxWeyl16": 0.60638098,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        32,
+        64
+      ],
+      "primes": 7,
+      "intervalDiscrepancy": 0.36808124,
+      "maxWeyl16": 0.57134138,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        64,
+        128
+      ],
+      "primes": 13,
+      "intervalDiscrepancy": 0.31110756,
+      "maxWeyl16": 0.52648016,
+      "terminalDivisors": [
+        71
+      ],
+      "exact": []
+    },
+    {
+      "octave": [
+        128,
+        256
+      ],
+      "primes": 23,
+      "intervalDiscrepancy": 0.31089099,
+      "maxWeyl16": 0.40205206,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        256,
+        512
+      ],
+      "primes": 43,
+      "intervalDiscrepancy": 0.14894985,
+      "maxWeyl16": 0.17057386,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        512,
+        1024
+      ],
+      "primes": 75,
+      "intervalDiscrepancy": 0.10069162,
+      "maxWeyl16": 0.18812923,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        1024,
+        2048
+      ],
+      "primes": 137,
+      "intervalDiscrepancy": 0.10059143,
+      "maxWeyl16": 0.096685885,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        2048,
+        4096
+      ],
+      "primes": 255,
+      "intervalDiscrepancy": 0.053579564,
+      "maxWeyl16": 0.14772579,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        4096,
+        8192
+      ],
+      "primes": 464,
+      "intervalDiscrepancy": 0.045005864,
+      "maxWeyl16": 0.070207975,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        8192,
+        16384
+      ],
+      "primes": 872,
+      "intervalDiscrepancy": 0.03076721,
+      "maxWeyl16": 0.056812204,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        16384,
+        32768
+      ],
+      "primes": 1612,
+      "intervalDiscrepancy": 0.027278058,
+      "maxWeyl16": 0.034587608,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        32768,
+        65536
+      ],
+      "primes": 3030,
+      "intervalDiscrepancy": 0.021284689,
+      "maxWeyl16": 0.031447655,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        65536,
+        131072
+      ],
+      "primes": 5709,
+      "intervalDiscrepancy": 0.019479314,
+      "maxWeyl16": 0.030148437,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        131072,
+        262144
+      ],
+      "primes": 10749,
+      "intervalDiscrepancy": 0.010887936,
+      "maxWeyl16": 0.017312998,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        262144,
+        524288
+      ],
+      "primes": 20390,
+      "intervalDiscrepancy": 0.0066720452,
+      "maxWeyl16": 0.014544013,
+      "terminalDivisors": [
+        369119
+      ],
+      "exact": []
+    },
+    {
+      "octave": [
+        524288,
+        1048576
+      ],
+      "primes": 38635,
+      "intervalDiscrepancy": 0.0058435283,
+      "maxWeyl16": 0.0090819995,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        1048576,
+        2097152
+      ],
+      "primes": 73586,
+      "intervalDiscrepancy": 0.0035212963,
+      "maxWeyl16": 0.0085279815,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        2097152,
+        4194304
+      ],
+      "primes": 140336,
+      "intervalDiscrepancy": 0.0028515902,
+      "maxWeyl16": 0.0037712911,
+      "terminalDivisors": [],
+      "exact": []
+    },
+    {
+      "octave": [
+        4194304,
+        8388608
+      ],
+      "primes": 268216,
+      "intervalDiscrepancy": 0.0016895145,
+      "maxWeyl16": 0.0029189782,
+      "terminalDivisors": [],
+      "exact": []
+    }
+  ]
+}
