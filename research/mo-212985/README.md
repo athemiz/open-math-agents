@@ -382,3 +382,7 @@ Lean certifies the sifted sum 72,398,750,852,640,833 and therefore the exact pri
 ## Formal interval through 44,067,383,554,687,502
 
 The lower certificate classifies all integer cutoffs from 100,000,000 through 305,000,000 and isolates one triangular nonprime prefix. The certified jump in the prime sums skips it. The resulting theorem on the official sets extends past the final nonprime prefix to the next triangular boundary. [Theorem and reproduction](SingletonThrough305Million.md).
+
+## Translation-averaged coincidences and the estimate needed at zero shift
+
+The predicted density follows for an average over shifts of the two complementary prime masses. For the unshifted sequences a signed correlation with auxiliary primes below the square-root scale counts exact intersections up to controlled error. A uniform bound strictly below one would give eventual absence; proving that bound and obtaining an effective threshold remain open. [Translation average](DensityHeuristicAtExactPrimePrefixes.md) · [Two-form criterion and finite controls](TwoFormsAtSquareRootModuli.md).

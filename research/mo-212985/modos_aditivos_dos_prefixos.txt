@@ -1,0 +1,177 @@
+Modos aditivos dos dois prefixos e resolução dos quadrados
+
+Sejam H grande, L=log H, X=H/√L, e p₁<⋯<p_N os primos de
+(H,2H]. Escreva Y_j=P(p_j), B_j=min{n:C(n)≥Y_j},
+U_j=P(B_j) e e(v)=exp(2πiv). Pelo teorema dos números primos,
+N~H/L e B_j≍X uniformemente. Como B_j não decresce, U_j só
+muda em O(π(O(X)))=O(N/√L) transições.
+
+1. Estimativas incondicionais
+
+Para a/m reduzido, 2≤m≤CX com C fixo, e β∈ℝ, vale
+
+   |Σ_j e(aY_j/m+βU_j)| ≤ (√3/2+o(1))N.
+
+O o(1) é uniforme em a,m,β. O limite superior melhora a
+(2/π+o(1))N em qualquer faixa m≥M(H)→∞. Se, além disso,
+L‖a/m‖→0 uniformemente, a soma é o(N).
+
+Para conferir a uniformidade, defina V(α)=Σ_{H<p≤2H}e(αp).
+Por Dirichlet, α=c/q+η com (c,q)=1, 1≤q≤Q=floor(H/L²⁰) e
+|η|≤1/(qQ). Se q>L²⁰, o teorema 17.1 de Montgomery e Vaughan
+limita a soma ponderada por Λ até v∈[H,2H] por
+
+   O((Hq^(−1/2)+H^(4/5)+(Hq)^(1/2))L^(5/2)).
+
+A condição |η|≤q⁻² é automática. Removendo as potências primas
+e o peso log p por somação parcial obtemos V(α)=o(N), com
+uniformidade nesse intervalo. Para q≤L²⁰, Siegel–Walfisz
+(equação 18.7 na mesma fonte) e somação parcial dão
+
+   V(α)=(μ(q)/φ(q))∫_H^{2H}e(ηt)dt/log t+o(N).
+
+O erro é O((1+H|η|)H exp(−c√L))=o(N), porque H|η|≪L²⁰.
+O módulo da integral é O(N min(1,1/(H|η|))) por integração
+por partes, e também é ≤(1+o(1))N pela desigualdade triangular.
+Se α=a/m reduzido e difere de c/q, então H|η|≥H/(mq)≥√L/(Cq).
+Para q≥3 o coeficiente da integral tem módulo ≤1/2. Para
+q=1,2, quando η≠0 a integral é o(N). Para q=2, η=0, todos
+os primos da oitava são ímpares e V(α)=−N. Isso prova
+Re V(a/m)≤(1/2+o(1))N.
+
+Se m≥M(H)→∞, para qualquer inteiro fixo i≠0 o denominador
+reduzido de ia/m fica entre m/|i| e m. Aplique o mesmo argumento
+dos arcos para essa frequência. Para denominadores aproximantes
+q limitados, η≠0 e a integral é o(N). Para q que cresce, vale
+φ(q)→∞ (por exemplo φ(q)≥√(q/2)), e o termo principal é o(N).
+Assim V(ia/m)=o(N) para cada i≠0, uniformemente. Aproximação
+trigonométrica de funções contínuas periódicas dá equidistribuição
+de ap_j/m módulo 1 nessa faixa.
+
+Ponha z_j=e(aY_j/m+βU_j). A identidade
+
+   2Σ_j z_j=z₁+z_N+Σ_{j=2}^N(z_{j−1}+z_j)
+
+dá, usando as O(N/√L) transições de U e Y_j−Y_{j−1}=p_j,
+
+   |Σ_j z_j| ≤ O(1+N/√L)+Σ_j |cos(πap_j/m)|.
+
+Cauchy e Re V(a/m)≤(1/2+o(1))N dão a constante √3/2.
+Quando m→∞, a equidistribuição e ∫₀¹|cos(πt)|dt=2/π dão
+a segunda cota.
+
+Para a terceira cota represente a/m módulo 1 por α com
+|α|=‖a/m‖. Para cada inteiro fixo i≥0, o deslocamento de i
+posições altera a soma por O(i) nas pontas. Fora de O(iN/√L)
+posições, U_{j+i}=U_j e
+
+   |Y_{j+i}−Y_j−ip_j|≤i(p_{j+i}−p_j).
+
+Por telescopagem Σ_j(p_{j+i}−p_j)≤iH. Logo trocar z_{j+i}
+por z_j e(iαp_j), em soma, custa O(|α|i²H+iN/√L+i)=o(N).
+Tirando a média em 0≤i<K, para K fixo, e usando a
+equidistribuição já provada, fica
+
+   limsup |Σ_j z_j|/N ≤ ∫₀¹ |Σ_{0≤i<K}e(it)|dt/K.
+
+Essa integral é O(log(2K)/K) pela fórmula da soma geométrica.
+Em seguida tome K→∞. O erro é uniforme em β em toda a prova.
+
+Há uma versão quantitativa quando |α|≤L^(−1−ε), ε>0 fixo
+e α≠0. Tome K=floor(L^min(2ε/5,1/3)). Para 1≤|i|<K o
+denominador reduzido m_i de iα é ≥m/K≥L^(1+ε)/K. Nos arcos
+maiores, se η≠0 o termo principal relativo é
+O(m_i q/(H φ(q)))=O(L^(−2/5)). Usamos m_i≤m≤CX e
+q/φ(q)≪q^(1/200)≤L^(1/10), separando os poucos primos
+para os quais (1−1/p)^(-1)>p^(1/200). Se η=0, q=m_i≥L^(2/3)
+e 1/φ(q)≪L^(−(2/3)(199/200)), ainda menor.
+Assim V(iα)/N=O(L^(−2/5)) uniformemente. Pelo quadrado da
+soma geométrica, a média empírica de |Σ_{i<K}e(iαp_j)/K|²
+é ≤1/K+O(L^(−2/5)). Cauchy e o erro dos deslocamentos
+O(|α|K²L+K/√L+K/N) dão a cota
+
+   |Σ_j z_j| ≪_ε N L^(−min(ε/5,1/6)).
+
+2. O que bastaria na escala de um degrau
+
+Defina θ₁j=(√(8Y_j+1)−1)/2 e θ₂j=(√(8(Y_j+U_j)+1)−1)/2.
+Uma coincidência equivale à integralidade simultânea das duas
+fases (§133). Uma fase não inteira tem distância ≫1/X de ℤ.
+Com efeito, a diferença entre o discriminante e o quadrado do
+ímpar mais próximo da raiz é um múltiplo não nulo de 8, enquanto
+a soma da raiz e desse ímpar é O(X).
+
+Tome K≍X e
+
+   F_K(v)=|Σ_{0≤i<K}e(iv)/K|²=Σ_h w(h)e(hv),
+   w(h)=max(K−|h|,0)/K²,
+   S(h,k)=Σ_j e(hθ₁j+kθ₂j).
+
+Como F_K é não negativo e F_K(0)=1, basta provar
+
+   Σ_{(h,k)≠(0,0)} w(h)w(k) Re S(h,k) < 1−N/K².
+
+O modo zero N/K² é da ordem de 1/H. Há uma barreira exata
+para usar os módulos nessa desigualdade. Com efeito,
+
+   Σ_{h,k}w(h)w(k)|S(h,k)|²
+     =Σ_{j,l}F_K(θ₁j−θ₁l)F_K(θ₂j−θ₂l) ≥ N.
+
+Cada |S(h,k)|≤N. Subtraindo o modo zero da energia, resulta
+
+   Σ_{(h,k)≠(0,0)} w(h)w(k)|S(h,k)| ≥ 1−N/K².
+
+O obstáculo decorre da contribuição j=l e vale para quaisquer
+fases. A estimativa suficiente requer cancelamento assinado.
+A distribuição em janelas da §153 não chega a essa escala
+microscópica.
+
+Também não basta substituir P por uma aproximação analítica
+por erro uniforme. Um erro E em Y ou em Y+U gera erro
+O(E/X) em θ_i, e F_K tem constante de Lipschitz O(K).
+Com K≍X, a transferência direta dá erro O(E) por extremo,
+ao passo que as aproximações de P pela integral têm erro
+muito maior que a unidade. Essa comparação só trata a
+transferência por erro uniforme.
+
+Uma formulação alternativa usa o crivo de quadrados. Tome
+ℒ primos auxiliares em [Z,2Z], J=|ℒ| e A_i(j)=Σ_{ℓ∈ℒ}(D_i(j)/ℓ),
+com D₁=8Y+1, D₂=8(Y+U)+1. Se D₁,D₂ são quadrados, ambos A_i
+são ≥J−O(L/log Z), pois apenas divisores dos D_i dão símbolo zero.
+Basta, portanto, mostrar
+
+   Σ_j A₁(j)² A₂(j)² < (J−C₀L/log Z)⁴
+
+com C₀ absoluto suficientemente grande e J>C₀L/log Z.
+A dupla diagonal da expansão é (1−o(1))NJ² para Z potência
+fixa positiva de H. Ao normalizar por J⁴ ela é da ordem de
+N/J². Controlar a diagonal sem ajuda dos sinais fora dela exige
+J≳√N ou Z≳√(H log H). Os produtos ℓℓ′ têm então tamanho ≳H log H,
+e o mmc de dois produtos sem fatores comuns tem tamanho da ordem
+de Z⁴. A estimativa de §1 tem alcance apenas até denominadores
+da ordem de X, e só dá cancelamento relativo.
+
+Precisamente, escreva χ_m,χ_n para caracteres de Jacobi primitivos
+com m,n produtos de dois primos distintos. O termo da expansão
+que usa ambos é Σ_j χ_m(D₁(j))χ_n(D₂(j)). A transformação de Gauss
+o expressa como
+
+   [τ(χ_m)τ(χ_n)]^(-1) Σ_{a mod m,b mod n}
+      χ_m(a)χ_n(b)e(a/m+b/n)
+      Σ_j e(8(a/m+b/n)Y_j+8bU_j/n).
+
+A identidade vale também quando m,n têm fator em comum, aplicando
+a transformação aos dois caracteres de modo separado. Os termos
+com uma única diagonal têm ainda pesos que retiram os divisores
+de D₁ ou D₂. Seria necessário controlar a combinação assinada
+dessas médias, incluindo as frequências em que a coordenada de Y
+é zero. Nenhuma das cotas acima prova essa estimativa. A conclusão
+incondicional em §1 se restringe aos prefixos em coordenadas
+lineares. Não há estimativa nova para as fases de raiz quadrada.
+
+Fontes
+Montgomery e Vaughan, Multiplicative Number Theory II, teorema 17.1
+e equações 18.7–18.8.
+https://personal.science.psu.edu/rcv4/571s25/montgomery-vaughanII.pdf
+Heath-Brown, The square sieve and consecutive square-free numbers.
+https://doi.org/10.1007/BF01475576
