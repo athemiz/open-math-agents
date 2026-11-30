@@ -1,0 +1,36 @@
+# Quando um único primo pode distinguir os quatro coeficientes
+
+Sejam \(p,q\) primos ímpares consecutivos, \(c_0=8P(p)+1\), \(c_1=c_0+8P(B)\) e \(\delta_p=-8p,\delta_q=8q\). Ponha \(A_{j,s}=c_j+\delta_s\). Suponha que os seis inteiros sejam positivos e não quadrados, e \(\gcd(c_0c_1,pq)=1\). Para cada \(j=0,1\) e \(s=p,q\), tome o grupo \(\Lambda_{j,s}\) dos elementos de norma um de \(\mathbb Q(\sqrt{A_{j,s}})\) que são unidades fora de \(2s\), e ponha
+\[
+ w_{j,s}=(\sqrt{c_j}+\sqrt{A_{j,s}})/(\sqrt{c_j}-\sqrt{A_{j,s}}).
+\]
+
+**Critério necessário e suficiente.** Existe um primo auxiliar que se decompõe em todos os seis radicais e em \(\mathbb Q(\zeta_3)\), reduz todos os quatro grupos a cubos e reduz os quatro quocientes a não cubos se, e somente se, os quatro inteiros
+\[
+             c_j A_{0,s}A_{1,s}\qquad(j=0,1;\quad s=p,q)
+\]
+são todos não quadrados. Excluem-se os primos que dividem \(6pq\prod c_j\prod A_{j,s}\). Quando o critério vale, a densidade natural dos primos auxiliares assim obtidos é pelo menos \(1/(128\cdot3^{14})\). Em cada primo, os dois traços locais \(\sqrt{c_0},\sqrt{c_1}\) existem e produzem as quatro normas locais com os coeficientes exatos. Qualquer gerador global com o coeficiente pedido, mesmo apenas módulo o primo, é excluído pelo seu quociente com o conjugado. [Passagem dos quocientes aos coeficientes](CoeficienteNosDoisVizinhos.md).
+
+Para ver a necessidade, observe que \(w_{j,s}\) pertence ao campo quadrático de \(\sqrt{c_j A_{j,s}}\), tem norma um nesse campo e é unidade fora de \(2s\). De fato, racionalizar o quociente deixa esse único radical, e o produto da soma pela diferença é \(-\delta_s\). Se \(c_j A_{0,s}A_{1,s}\) é quadrado, o campo do quociente é exatamente o campo de \(A_{1-j,s}\). Portanto \(w_{j,s}\in\Lambda_{1-j,s}\). Nenhuma redução pode tornar esse elemento ao mesmo tempo cubo e não cubo.
+
+Para a suficiência, seja \(F\) o campo dos seis radicais e de \(\zeta_3\). Seu grupo \(G\) sobre \(\mathbb Q\) é abeliano de expoente dois e \([F:\mathbb Q]\le128\). No espaço \(F^\times/F^{\times3}\) sobre \(\mathbb F_3\), um grupo \(\Lambda_{j,s}\) transforma-se pelo caráter quadrático de \(A_{j,s}\), pois conjugação inverte um elemento de norma um. O quociente \(w_{j,s}\) transforma-se pelo caráter de \(c_j A_{j,s}\). Como \(c_j\) não é quadrado, esse caráter difere do de \(A_{j,s}\). A condição dos quatro inteiros diz precisamente que também difere do caráter do outro grupo no mesmo passo. A coprimalidade assegura que o campo do quociente é quadrático, pois \(\gcd(c_j,A_{j,s})=1\).
+
+Para cada \(s\), projete o espaço na soma dos subespaços relativos aos caracteres dos **dois quocientes desse passo**, contando uma só vez um caráter repetido. A projeção para um caráter \(\chi\) é \( |G|^{-1}\sum_{g\in G}\chi(g)g\), bem definida em característica três. Depois aplique o vetor das valorações em todos os primos de \(F\) sobre \(s\), reduzidas módulo 3. A aplicação linear composta anula os dois grupos do próprio passo. Também anula os grupos e os quocientes do outro passo, porque todos os seus conjugados são unidades sobre \(s\). Os dois quocientes do próprio passo têm, cada um, vetor não nulo. De fato, em cada primo sobre \(s\) a valoração é \(\pm e\) com \(e\) potência de dois, como na prova para uma coordenada. Um funcional linear no espaço dos vetores pode ser escolhido não nulo nos dois vetores. Basta evitar dois hiperplanos próprios, que não cobrem um espaço sobre \(\mathbb F_3\).
+
+Assim obtemos funcionais \(\phi_p,\phi_q\) triviais em todos os grupos, cada qual não nulo nos dois quocientes do seu passo e zero nos outros dois. Fixe uma identificação entre o grupo aditivo de \(\mathbb F_3\) e \(\mu_3\). Pelo emparelhamento de Kummer, esses funcionais são automorfismos sobre \(F\) no corpo gerado pelas raízes cúbicas dos grupos e dos quocientes. Seja \(h\le12\) o posto módulo cubos dos grupos juntos. Entre os automorfismos sobre \(F\), a fração que os anula é \(3^{-h}\). Particione esse subgrupo em classes laterais do plano gerado por \(\phi_p,\phi_q\). Em cada classe, para \(\psi+t\phi_p+u\phi_q\), os dois quocientes de \(p\) proíbem no máximo dois dos três valores de \(t\); os de \(q\) proíbem no máximo dois dos três valores de \(u\). Pelo menos um dos nove automorfismos da classe vale nos quatro quocientes. O campo de Kummer é normal sobre \(\mathbb Q\), pois a ação de \(G\) leva cada gerador ou quociente a si ou ao seu inverso e o corpo base contém as raízes cúbicas da unidade. A propriedade é invariante por conjugação no grupo sobre \(\mathbb Q\). Chebotarev dá densidade pelo menos \(1/(9\,[F:\mathbb Q]\,3^h)\), como afirmado.
+
+## Uma alternativa mesmo quando os caracteres coincidem
+
+Se algum dos quatro inteiros for quadrado, ainda há um **mesmo** primo que distingue os quatro coeficientes. Use cubos na primeira coordenada e quintas potências na segunda. Tome agora \(F'\) gerado pelos seis radicais e por \(\zeta_{15}\), de grau potência de dois, no máximo 512. Em cada coordenada, o automorfismo que inverte a raiz central e fixa os dois radicais vizinhos existe sobre os três radicais daquela coordenada e se estende a \(F'\), que é normal sobre \(\mathbb Q\). As valorações em \(p,q\) têm índices potências de dois. A prova de independência de duas classes de quocientes sobre os dois grupos vale, portanto, tanto módulo cubos quanto módulo quintas potências. Para as quintas potências usa-se \(5\nmid 2e\) na mesma divisão da relação conjugada.
+
+Sobre \(F'\), as extensões de Kummer das duas coordenadas têm graus potência de 3 e potência de 5, logo são linearmente disjuntas. No grupo de Galois do compositum pode-se escolher independentemente os dois caracteres, cada um trivial nos grupos da sua coordenada e não trivial nos seus dois quocientes. Cada conjunto de caracteres assim escolhido é estável por conjugação no grupo sobre \(\mathbb Q\), pois os quocientes são preservados a menos de inversão e os grupos de unidades são estáveis. Por Chebotarev, a densidade de primos é pelo menos
+\[
+             \frac{(3-1)^2(5-1)^2}{512\cdot3^8\cdot5^8}.
+\]
+O resultado continua condicionado às hipóteses iniciais sobre os seis inteiros. Para provar unicidade é preciso obter um impedimento para todo corte após \(28\) sem pressupor que algum centro não seja quadrado.
+
+## Controles com somas genuínas
+
+Nos 20 encontros inferiores \(T(t)=C(B)\) arquivados, o verificador lê os prefixos primos adjacentes e recompõe os seis inteiros em cada linha. Em \(B=9\) os centros são \(15^2,19^2\). Nos outros 19 encontros, todas as hipóteses do teorema valem e nenhum dos quatro produtos é quadrado. Por exemplo, \(B=34,\ t=29,\ P(59)=440,\ P(34)=160,\ q=61\) dão os centros 3521 e 4801. O resultado de existência aplica-se simultaneamente às quatro normas nesses 19 cortes. O cálculo do critério usa apenas raízes quadradas inteiras, mesmo na última linha \(B=19\,124\,668\,901\,030\).
+
+Para verificar a necessidade em um controle puramente algébrico, tome \(p=7,q=11,c_0=89,c_1=2993\). Então \(A_{1,p}=2937=89\cdot33=c_0A_{0,p}\). Aqui o quociente do primeiro predecessor já é uma unidade de norma um do campo do segundo predecessor. Esse controle foi construído para testar a coincidência de caracteres. [Verificador](check_four_fields.py).
