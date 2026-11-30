@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "interval": [
+    269000000000000,
+    269016000000000
+  ],
+  "start_sum": 1105833802029167679268712228,
+  "start_rank": 8355985498133,
+  "end_sum": 1105963344545043275489856480,
+  "end_rank": 8356467054503,
+  "prime_prefixes": 481556370,
+  "filtered_candidates": 364,
+  "fallback_prefixes": 17600582,
+  "hits": [],
+  "certified_segments": [
+    {
+      "interval": [
+        269000000000000,
+        269016000000000
+      ],
+      "start_sum": 1105833802029167679268712228,
+      "start_rank": 8355985498133,
+      "filtered": {
+        "first": 269000000000047,
+        "last": 269015999999953,
+        "primes": 481556370,
+        "t": 47031124684512,
+        "slack": 37225838824848,
+        "blocks": 472847,
+        "candidates": 364,
+        "fallbacks": 17600582,
+        "hit_count": 0,
+        "sum": 1105963344545043275489856480,
+        "hits": []
+      },
+      "filtered_seconds": 5.9119,
+      "direct_seconds": 6.5212
+    }
+  ]
+}
