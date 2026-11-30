@@ -1,0 +1,17 @@
+{
+  "start_exclusive": 269016000000000,
+  "end_inclusive": 269032000000000,
+  "prime_prefixes_examined": 481560981,
+  "triangular_prime_prefixes": 0,
+  "first_prime": 269016000000037,
+  "last_prime": 269031999999979,
+  "end_prime_sum": 1106092896006403146311833163,
+  "end_prime_rank": 8356948615484,
+  "prime_successor": 269032000000009,
+  "next_prime_sum": 1106092896006672178311833172,
+  "first_triangular_index_at_or_above_next_prime_sum": 47033879193761,
+  "first_triangular_value_at_or_above_next_prime_sum": 1106092896006675464630259441,
+  "prior_inclusive_value_bound": 1105963344545315656952103902,
+  "inclusive_value_bound": 1106092896006675464630259440,
+  "increase_in_inclusive_value_bound": 129551461359807678155538
+}
