@@ -1,0 +1,428 @@
+[
+  {
+    "B": 9,
+    "t": 7,
+    "m": 11,
+    "excess": 0,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 34,
+    "t": 29,
+    "m": 59,
+    "excess": 5,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 160,
+    "t": 143,
+    "m": 347,
+    "excess": 242,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 989,
+    "t": 911,
+    "m": 2467,
+    "excess": 446,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 1575,
+    "t": 1457,
+    "m": 4091,
+    "excess": 3845,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 3,
+        "failures": [
+          [
+            3,
+            1,
+            "negative_seven_nonsquare"
+          ],
+          [
+            3,
+            1,
+            "odd_sum_branch"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "B": 2923,
+    "t": 2721,
+    "m": 7937,
+    "excess": 3429,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 30808,
+    "t": 29210,
+    "m": 96731,
+    "excess": 26412,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 41653,
+    "t": 39547,
+    "m": 132911,
+    "excess": 54813,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 472830,
+    "t": 453621,
+    "m": 1686749,
+    "excess": 1597832,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 2,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 6,
+        "failures": [
+          [
+            3,
+            1,
+            "negative_seven_nonsquare"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "B": 1877617,
+    "t": 1808976,
+    "m": 7065041,
+    "excess": 5970549,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 2432340,
+    "t": 2345107,
+    "m": 9239887,
+    "excess": 1321324,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 11504355,
+    "t": 11133026,
+    "m": 46077943,
+    "excess": 183437,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 41577291,
+    "t": 40338012,
+    "m": 173297087,
+    "excess": 101317265,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 2,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 12,
+        "failures": [
+          [
+            2,
+            2,
+            "dyadic_sum_branch"
+          ],
+          [
+            3,
+            1,
+            "negative_seven_nonsquare"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "B": 58350828,
+    "t": 56646153,
+    "m": 245648639,
+    "excess": 141989543,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 255,
+        "failures": [
+          [
+            3,
+            1,
+            "negative_seven_nonsquare"
+          ],
+          [
+            5,
+            1,
+            "negative_seven_nonsquare"
+          ],
+          [
+            17,
+            1,
+            "negative_seven_nonsquare"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "B": 87388600,
+    "t": 84894510,
+    "m": 372208231,
+    "excess": 219530546,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 5,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 304770375,
+    "t": 296651209,
+    "m": 1343338849,
+    "excess": 1279653261,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 419791181,
+    "t": 408795555,
+    "m": 1865955979,
+    "excess": 283095735,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 663430730,
+    "t": 646460121,
+    "m": 2983842709,
+    "excess": 989163265,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 3,
+        "failures": [
+          [
+            3,
+            1,
+            "ramified_three"
+          ],
+          [
+            3,
+            1,
+            "odd_sum_branch"
+          ]
+        ]
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 17009850813,
+    "t": 16636712240,
+    "m": 82559408543,
+    "excess": 30898606924,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 1,
+        "failures": []
+      }
+    ]
+  },
+  {
+    "B": 19124668901030,
+    "t": 18804014192964,
+    "m": 106016100865679,
+    "excess": 38766980862476,
+    "branches": [
+      {
+        "sign": 1,
+        "common": 1,
+        "failures": []
+      },
+      {
+        "sign": -1,
+        "common": 3,
+        "failures": [
+          [
+            3,
+            1,
+            "negative_seven_nonsquare"
+          ],
+          [
+            3,
+            1,
+            "odd_sum_branch"
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "rho_interval": [
+    "127890827/2000000",
+    "1598635349/25000000"
+  ],
+  "log_B_interval": [
+    "65449323814751/1000000000000",
+    "16362331070011/250000000000"
+  ],
+  "cofactor_excluded_through": 8138,
+  "candidate_pairs_before_coprimality": 3,
+  "pairs_in_ratio_band": [
+    {
+      "c": 31,
+      "a0": 4401,
+      "b0": 278189,
+      "a0_primary_factors": [
+        27,
+        163
+      ],
+      "b0_primary_factors": [
+        283,
+        983
+      ],
+      "smallest_cofactor": 1245483
+    },
+    {
+      "c": 31,
+      "a0": 5285,
+      "b0": 334067,
+      "a0_primary_factors": [
+        5,
+        7,
+        151
+      ],
+      "b0_primary_factors": [
+        17,
+        43,
+        457
+      ],
+      "smallest_cofactor": 3863335
+    },
+    {
+      "c": 62,
+      "a0": 7697,
+      "b0": 973061,
+      "a0_primary_factors": [
+        43,
+        179
+      ],
+      "b0_primary_factors": [
+        23,
+        42307
+      ],
+      "smallest_cofactor": 177031
+    }
+  ],
+  "survivors": [],
+  "first_survivor_after_cofactor_bound": {
+    "c": 62,
+    "a0": 8139,
+    "b0": 1028939,
+    "a0_primary_factors": [
+      3,
+      2713
+    ],
+    "b0_primary_factors": [
+      1028939
+    ],
+    "smallest_cofactor": 8139
+  },
+  "candidate_pairs_in_first_survivor_replay": 4
+}
