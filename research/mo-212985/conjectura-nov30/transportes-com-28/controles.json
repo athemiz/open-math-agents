@@ -1,0 +1,174 @@
+{
+  "lower": [
+    {
+      "t": 7,
+      "B": 9,
+      "mass": 17,
+      "first_terms": 4,
+      "second_terms": 2,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 1
+    },
+    {
+      "t": 29,
+      "B": 34,
+      "mass": 129,
+      "first_terms": 10,
+      "second_terms": 4,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 3
+    },
+    {
+      "t": 143,
+      "B": 160,
+      "mass": 2127,
+      "first_terms": 34,
+      "second_terms": 14,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 13
+    },
+    {
+      "t": 911,
+      "B": 989,
+      "mass": 64615,
+      "first_terms": 156,
+      "second_terms": 68,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 67
+    },
+    {
+      "t": 1457,
+      "B": 1575,
+      "mass": 153178,
+      "first_terms": 231,
+      "second_terms": 101,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 100
+    },
+    {
+      "t": 2721,
+      "B": 2923,
+      "mass": 499624,
+      "first_terms": 397,
+      "second_terms": 177,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 176
+    },
+    {
+      "t": 29210,
+      "B": 30808,
+      "mass": 43634067,
+      "first_terms": 3176,
+      "second_terms": 1454,
+      "internal_matches": [
+        [
+          2370,
+          789,
+          23389093
+        ]
+      ],
+      "internal_second_boundaries_that_split_first": 1452
+    },
+    {
+      "t": 39547,
+      "B": 41653,
+      "mass": 77460125,
+      "first_terms": 4160,
+      "second_terms": 1908,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 1907
+    },
+    {
+      "t": 453621,
+      "B": 472830,
+      "mass": 8217032332,
+      "first_terms": 37979,
+      "second_terms": 17739,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 17738
+    },
+    {
+      "t": 1808976,
+      "B": 1877617,
+      "mass": 117705353220,
+      "first_terms": 135695,
+      "second_terms": 63856,
+      "internal_matches": [
+        [
+          17592,
+          902,
+          1632138651
+        ]
+      ],
+      "internal_second_boundaries_that_split_first": 63854
+    },
+    {
+      "t": 2345107,
+      "B": 2432340,
+      "mass": 194227210781,
+      "first_terms": 172558,
+      "second_terms": 81310,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 81309
+    }
+  ],
+  "upper": [
+    {
+      "t": 4,
+      "p": 5,
+      "mass": 5,
+      "first_terms": 2,
+      "second_terms": 1,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 0
+    },
+    {
+      "t": 7,
+      "p": 11,
+      "mass": 11,
+      "first_terms": 3,
+      "second_terms": 1,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 0
+    },
+    {
+      "t": 516,
+      "p": 1327,
+      "mass": 110838,
+      "first_terms": 419,
+      "second_terms": 120,
+      "internal_matches": [
+        [
+          249,
+          57,
+          40249
+        ]
+      ],
+      "internal_second_boundaries_that_split_first": 118
+    },
+    {
+      "t": 2904,
+      "p": 8539,
+      "mass": 3653741,
+      "first_terms": 2484,
+      "second_terms": 645,
+      "internal_matches": [
+        [
+          653,
+          81,
+          263955
+        ]
+      ],
+      "internal_second_boundaries_that_split_first": 643
+    },
+    {
+      "t": 328777,
+      "p": 1207429,
+      "mass": 49611946720,
+      "first_terms": 300471,
+      "second_terms": 65142,
+      "internal_matches": [],
+      "internal_second_boundaries_that_split_first": 65141
+    }
+  ]
+}
