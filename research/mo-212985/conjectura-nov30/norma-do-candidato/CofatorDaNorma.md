@@ -8,6 +8,8 @@ Escreva \(T(n)=n(n+1)/2\), \(P(n)=\sum_{p\le n,\ p\ {\rm primo}}p\) e \(C(n)=T(n
 
 seja quadrado. O argumento parte da fatoração já conhecida quando as classes são iguais. Aqui a faixa explícita da razão classifica as potências primas do cofator após a remoção de \(Dg^2\). O único valor possível é 31, e esse valor ainda exige que \(31U+16\) seja quadrado. [Fatoração anterior e cota assintótica](../../EqualClassesBeforeTheJump.md) · [Redução ao candidato](../../conjectura-nov29/candidato-terminal/CandidatoTerminal.md) · [Conjectura de origem](https://mathoverflow.net/questions/212985)
 
+A análise posterior do determinante exclui o valor 31 em ambos os vizinhos. Assim o cofator de todo vizinho cujo produto é quadrado possui pelo menos dois divisores primos distintos. [Demonstração da exclusão integral](../exclusao-31/ExclusaoIntegral.md)
+
 ## O produto cruzado
 
 Ponha \(x=2t+1,\ y=2B+1,\ g=\gcd(x,y)\) e \(D=\gcd(8W+1,U)\). Os dois fatores de \(H\) têm máximo divisor comum \(D\), pois são ímpares e diferem por \(8U\). Sendo quadrado o produto, existem ímpares positivos coprimos \(u<v\) tais que

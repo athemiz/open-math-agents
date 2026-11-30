@@ -1,0 +1,47 @@
+{
+  "denominators": 1428764391,
+  "odd_pairs": 1911417797,
+  "nonempty_integer_height": 1045963938,
+  "coprime_after_height": 821322998,
+  "progression_points": 4,
+  "needs_big_integer_replay": [],
+  "candidates": [],
+  "rejected_progression_points": [
+    {
+      "c": 2,
+      "a0": 18709,
+      "b0": 76297,
+      "sign": -1,
+      "p": 143821979927238896,
+      "q": "37074110072415352064",
+      "reason": "parity"
+    },
+    {
+      "c": 2,
+      "a0": 18709,
+      "b0": 76297,
+      "sign": 1,
+      "p": 143821979911301544,
+      "q": "37074110068307056916",
+      "reason": "parity"
+    },
+    {
+      "c": 31,
+      "a0": 4401,
+      "b0": 278189,
+      "sign": -1,
+      "p": 167684125848412778,
+      "q": "43225240928219820060",
+      "reason": "parity"
+    },
+    {
+      "c": 31,
+      "a0": 4401,
+      "b0": 278189,
+      "sign": 1,
+      "p": 167684125979337013,
+      "q": "43225240961969178102",
+      "reason": "terminal_divisibility"
+    }
+  ]
+}

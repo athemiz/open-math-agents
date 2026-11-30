@@ -74,11 +74,30 @@ theorem norm_trace {x y u v D m : ℤ}
     (x*y+D*u*v)^2 - D*(x*v+y*u)^2 = 64*m^2 := by
   linear_combination (y^2 - D*v^2)*hx + 8*m*hy
 
+/-- Once the exceptional value has been ruled out, two different primes
+divide the reduced lower mass. The exclusion of 31 is an explicit premise. -/
+theorem two_prime_divisors {a k n : ℕ} (pos : 0 < n) (cop : a.Coprime k)
+    (prod : a*k = 16*n) (lo : 29*a < 16*k) (hi : k < 2*a) (other : n ≠ 31) :
+    ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p ≠ q ∧ p ∣ n ∧ q ∣ n := by
+  have notpow (p j : ℕ) (hp : p.Prime) (eq : n = p^j) : False := by
+    have forced := prime_power_exception hp cop (eq ▸ prod) lo hi
+    exact other (eq.trans forced.2.2)
+  have none : n ≠ 1 := fun eq => notpow 2 0 Nat.prime_two (by simpa using eq)
+  let p := n.minFac
+  have hp : p.Prime := Nat.minFac_prime none
+  by_contra miss
+  have only : ∀ {d : ℕ}, d.Prime → d ∣ n → d = p := by
+    intro d hd div
+    by_contra diff
+    exact miss ⟨d, p, hd, hp, diff, div, Nat.minFac_dvd n⟩
+  exact notpow p _ hp (Nat.eq_prime_pow_of_unique_prime_dvd (Nat.ne_of_gt pos) only)
+
 #print axioms crossed_product
 #print axioms cofactor_product
 #print axioms extracted_divisor
 #print axioms denominator_bound
 #print axioms prime_power_exception
 #print axioms norm_trace
+#print axioms two_prime_divisors
 
 end MO212985.PreviousMass

@@ -1,0 +1,68 @@
+{
+  "P_min": 1,
+  "P_max": 50000000,
+  "continued_fractions": [
+    {
+      "c": 1,
+      "modular": 604888,
+      "primitive": 475522,
+      "cf_steps": 9578865,
+      "hits": []
+    },
+    {
+      "c": 2,
+      "modular": 604887,
+      "primitive": 475005,
+      "cf_steps": 9320278,
+      "hits": []
+    },
+    {
+      "c": 31,
+      "modular": 604890,
+      "primitive": 475471,
+      "cf_steps": 8178749,
+      "hits": []
+    },
+    {
+      "c": 62,
+      "modular": 604889,
+      "primitive": 474977,
+      "cf_steps": 9042625,
+      "hits": []
+    }
+  ],
+  "direct_congruence": [
+    {
+      "c": 1,
+      "modular": 604888,
+      "primitive": 475522,
+      "cf_steps": 0,
+      "direct_steps": 669966177,
+      "hits": []
+    },
+    {
+      "c": 2,
+      "modular": 604887,
+      "primitive": 475005,
+      "cf_steps": 0,
+      "direct_steps": 473435048,
+      "hits": []
+    },
+    {
+      "c": 31,
+      "modular": 604890,
+      "primitive": 475471,
+      "cf_steps": 0,
+      "direct_steps": 120309981,
+      "hits": []
+    },
+    {
+      "c": 62,
+      "modular": 604889,
+      "primitive": 474977,
+      "cf_steps": 0,
+      "direct_steps": 85020542,
+      "hits": []
+    }
+  ]
+}
