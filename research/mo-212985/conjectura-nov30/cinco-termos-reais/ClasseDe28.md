@@ -1,4 +1,6 @@
-# Na classe de 28, uma segunda solução exigiria denominador reduzido grande
+# A busca finita na classe de 28
+
+A descida elíptica posterior demonstrou que a única direção primitiva em toda altura é \((15,19)\). A exclusão de seus outros múltiplos está no fim desta nota. [Demonstração da unicidade na classe de 28](../descida-da-classe-28/ChabautyDaClasseDe28.md)
 
 Em \(28=P(11)=T(7)=C(9)\), a parte livre de quadrados dos [três fatores da diagonal](CincoTermos.md) é \(d=145\,337=23\cdot71\cdot89\). **Em toda altura, uma segunda solução com esse mesmo \(d\) teria de satisfazer**
 \[
@@ -32,4 +34,4 @@ Na direção \((15,19)\), a identidade necessária é \(P(B)=17g^2\) com \(2B+1=
 \[
        P(B)\le (B+5)^2/6+4 < 17(2B+1)^2/361 .
 \]
-Para a primeira desigualdade, complete até o próximo múltiplo de 6. Até \(6m\) a soma dos inteiros nas classes 1 e 5 módulo 6 vale \(6m^2\); retire o 1 e acrescente os primos 2 e 3. A segunda desigualdade equivale a \(47B^2-3202B-17587>0\), que vale em 100 e cresce daí em diante. Os únicos \(g\) ímpares positivos restantes são \(1,3,5,7,9\). Nos cinco cortes \(B=9,28,47,66,85\), as somas dos primos são \(17,100,328,501,874\), respectivamente. Só \(g=1\) satisfaz a igualdade. Logo o único múltiplo dessa direção que realiza o encontro inferior é o de 28. O argumento deixa em aberto direções de altura maior na mesma classe, assim como outros valores de \(d\).
+Para a primeira desigualdade, complete até o próximo múltiplo de 6. Até \(6m\) a soma dos inteiros nas classes 1 e 5 módulo 6 vale \(6m^2\); retire o 1 e acrescente os primos 2 e 3. A segunda desigualdade equivale a \(47B^2-3202B-17587>0\), que vale em 100 e cresce daí em diante. Os únicos \(g\) ímpares positivos restantes são \(1,3,5,7,9\). Nos cinco cortes \(B=9,28,47,66,85\), as somas dos primos são \(17,100,328,501,874\), respectivamente. Só \(g=1\) satisfaz a igualdade. Logo o único múltiplo dessa direção que realiza o encontro inferior é o de 28.
