@@ -1,0 +1,258 @@
+{
+  "diag": [
+    {
+      "B": 4,
+      "reference": "preceding",
+      "cassels": 0
+    },
+    {
+      "B": 414,
+      "reference": 5,
+      "cassels": 4
+    },
+    {
+      "B": 423,
+      "reference": "preceding",
+      "cassels": 0
+    },
+    {
+      "B": 142511,
+      "reference": 2,
+      "cassels": 0
+    },
+    {
+      "B": 164637,
+      "reference": 2,
+      "cassels": 0
+    },
+    {
+      "B": 4031808,
+      "reference": 19,
+      "cassels": 2
+    },
+    {
+      "B": 4878612,
+      "reference": "preceding",
+      "cassels": 0
+    },
+    {
+      "B": 14793444,
+      "reference": "preceding",
+      "cassels": 0
+    },
+    {
+      "B": 83961758,
+      "reference": 5,
+      "cassels": 2
+    },
+    {
+      "B": 77569266495,
+      "reference": 5,
+      "cassels": 2
+    },
+    {
+      "B": 310800308114,
+      "reference": 7,
+      "cassels": 0
+    },
+    {
+      "B": 499848655087,
+      "reference": "preceding",
+      "cassels": 0
+    }
+  ],
+  "lower": [
+    {
+      "B": 34,
+      "reference": 3,
+      "cassels": 2
+    },
+    {
+      "B": 160,
+      "reference": 2,
+      "cassels": 0
+    },
+    {
+      "B": 989,
+      "reference": 7,
+      "cassels": 0
+    },
+    {
+      "B": 1575,
+      "reference": 3,
+      "cassels": 2
+    },
+    {
+      "B": 2923,
+      "reference": "preceding",
+      "cassels": 0
+    },
+    {
+      "B": 30808,
+      "reference": 3,
+      "cassels": 0
+    },
+    {
+      "B": 41653,
+      "reference": 2,
+      "cassels": 0
+    },
+    {
+      "B": 472830,
+      "reference": "preceding",
+      "cassels": 2
+    },
+    {
+      "B": 1877617,
+      "reference": "preceding",
+      "cassels": 0
+    },
+    {
+      "B": 2432340,
+      "reference": 2,
+      "cassels": 0
+    },
+    {
+      "B": 11504355,
+      "reference": 3,
+      "cassels": 0
+    },
+    {
+      "B": 41577291,
+      "reference": 17,
+      "cassels": 0
+    },
+    {
+      "B": 58350828,
+      "reference": 29,
+      "cassels": 2
+    },
+    {
+      "B": 87388600,
+      "reference": 5,
+      "cassels": 2
+    },
+    {
+      "B": 304770375,
+      "reference": 2,
+      "cassels": 4
+    },
+    {
+      "B": 419791181,
+      "reference": 19,
+      "cassels": 2
+    },
+    {
+      "B": 663430730,
+      "reference": 5,
+      "cassels": 2
+    },
+    {
+      "B": 17009850813,
+      "reference": "preceding",
+      "cassels": 2
+    },
+    {
+      "B": 19124668901030,
+      "reference": "preceding",
+      "cassels": 2
+    }
+  ],
+  "adjacent": [
+    {
+      "B": 34,
+      "reference": "preceding",
+      "cassels": 2
+    },
+    {
+      "B": 160,
+      "reference": "preceding",
+      "cassels": 0
+    },
+    {
+      "B": 989,
+      "reference": 3,
+      "cassels": 0
+    },
+    {
+      "B": 1575,
+      "reference": 5,
+      "cassels": 0
+    },
+    {
+      "B": 2923,
+      "reference": 2,
+      "cassels": 0
+    },
+    {
+      "B": 30808,
+      "reference": 3,
+      "cassels": 2
+    },
+    {
+      "B": 41653,
+      "reference": "preceding",
+      "cassels": 4
+    },
+    {
+      "B": 472830,
+      "reference": 2,
+      "cassels": 0
+    },
+    {
+      "B": 1877617,
+      "reference": "preceding",
+      "cassels": 0
+    },
+    {
+      "B": 2432340,
+      "reference": "preceding",
+      "cassels": 2
+    },
+    {
+      "B": 11504355,
+      "reference": "preceding",
+      "cassels": 0
+    },
+    {
+      "B": 41577291,
+      "reference": "preceding",
+      "cassels": 2
+    },
+    {
+      "B": 58350828,
+      "reference": 2,
+      "cassels": 0
+    },
+    {
+      "B": 87388600,
+      "reference": "preceding",
+      "cassels": 0
+    },
+    {
+      "B": 304770375,
+      "reference": 5,
+      "cassels": 0
+    },
+    {
+      "B": 419791181,
+      "reference": 7,
+      "cassels": 2
+    },
+    {
+      "B": 663430730,
+      "reference": 3,
+      "cassels": 0
+    },
+    {
+      "B": 17009850813,
+      "reference": 11,
+      "cassels": 2
+    },
+    {
+      "B": 19124668901030,
+      "reference": "preceding",
+      "cassels": 2
+    }
+  ]
+}
